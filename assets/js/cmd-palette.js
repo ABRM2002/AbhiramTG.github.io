@@ -56,12 +56,13 @@ export function initCommandPalette() {
   const palette = document.getElementById('cmd-palette');
   const input = document.getElementById('cmd-input');
   const results = document.getElementById('cmd-results');
-  const hint = document.getElementById('cmd-hint');
+  const trigger = document.getElementById('nav-search');
   if (!palette || !input || !results) return;
 
   let index = -1;
 
   function open() {
+    if (document.querySelector('dialog[open]')) return; // a case file or report is on top
     palette.classList.add('open');
     palette.removeAttribute('inert');
     palette.setAttribute('aria-modal', 'true');
@@ -74,6 +75,7 @@ export function initCommandPalette() {
   }
 
   function close() {
+    if (trigger && palette.contains(document.activeElement)) trigger.focus({ preventScroll: true });
     palette.classList.remove('open');
     palette.setAttribute('inert', '');
     palette.removeAttribute('aria-modal');
@@ -132,8 +134,14 @@ export function initCommandPalette() {
     if (e.target === palette) close();
   });
 
+  if (trigger) trigger.addEventListener('click', (e) => { e.stopPropagation(); open(); });
+
   document.addEventListener('keydown', (e) => {
-    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+    const typing = e.target.closest && e.target.closest('input, textarea, select, [contenteditable]');
+    if (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      open();
+    } else if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
       e.preventDefault();
       palette.classList.contains('open') ? close() : open();
     } else if (e.key === 'Escape' && palette.classList.contains('open')) {

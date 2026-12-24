@@ -56,7 +56,7 @@
       <button type="button" id="theme-toggle" class="btn btn-ghost" aria-label="Switch to light theme" title="Toggle theme">
         <svg class="theme-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="currentColor"/></svg>
       </button>
-      <span class="cmd-hint" aria-hidden="true"><kbd>⌘</kbd>K</span>
+      <button type="button" class="nav-search" id="nav-search" aria-label="Search portfolio (Ctrl+K)" title="Search portfolio (Ctrl+K or /)" aria-haspopup="dialog" aria-controls="cmd-palette"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="nav-search-label">Search</span></button>
       <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
       </button>
@@ -125,7 +125,7 @@
       <label for="cmd-input" class="visually-hidden">Command search</label>
       <input id="cmd-input" class="cmd-input" type="search" autocomplete="off" placeholder="Type a command…" aria-autocomplete="list" aria-controls="cmd-results" aria-expanded="false">
       <div id="cmd-results" class="cmd-results" role="listbox"></div>
-      <div class="cmd-foot"><span>↑↓ navigate</span><span>Enter run</span><span>Esc close</span></div>
+      <div class="cmd-foot"><span>↑↓ navigate</span><span>Enter run</span><span>Esc close</span><span>Ctrl+K or / opens</span></div>
     </div>
   </div>
 

@@ -12,14 +12,13 @@ export function initMotion() {
   const ST = window.ScrollTrigger;
   if (!g) return;
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
   if (ST) g.registerPlugin(ST);
 
   initNav(ST);
   if (reduced) return;
 
   // ---- Lenis smooth scroll, synced to the gsap ticker ----
-  if (window.Lenis && finePointer) {
+  if (window.Lenis) {
     const lenis = new window.Lenis({ lerp: 0.1, smoothWheel: true });
     window.__lenis = lenis;
     if (ST) lenis.on("scroll", ST.update);
@@ -32,10 +31,8 @@ export function initMotion() {
     initReveals(g, ST);
   }
 
-  if (finePointer) {
-    initMagnetic(g);
-    initHeroGlow(g);
-  }
+  initMagnetic(g);
+  initHeroGlow(g);
 }
 
 function initNav(ST) {
@@ -100,6 +97,7 @@ function initMagnetic(g) {
     const qx = g.quickTo(btn, "x", { duration: 0.4, ease: "power3.out" });
     const qy = g.quickTo(btn, "y", { duration: 0.4, ease: "power3.out" });
     btn.addEventListener("pointermove", (e) => {
+      if (e.pointerType === "touch") return;
       const r = btn.getBoundingClientRect();
       qx((e.clientX - (r.left + r.width / 2)) * 0.22);
       qy((e.clientY - (r.top + r.height / 2)) * 0.28);

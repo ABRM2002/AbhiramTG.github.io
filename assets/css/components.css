@@ -316,23 +316,6 @@
 }
 .cmd-item:hover, .cmd-item.selected { background: var(--accent-soft); }
 .cmd-item kbd { font-family: var(--font-mono); font-size: var(--step--2); color: var(--text-dim); }
-.cmd-hint {
-  position: static;
-  display: inline-flex;
-  align-items: center;
-  gap: 2px;
-  margin-left: 0.5rem;
-  padding: 3px 8px;
-  border: var(--hairline) solid var(--border-strong);
-  border-radius: var(--r-sm);
-  font-family: var(--font-mono);
-  font-size: var(--step--2);
-  color: var(--text-dim);
-  pointer-events: none;
-  white-space: nowrap;
-}
-.cmd-hint kbd { font-family: inherit; }
-@media (max-width: 900px) { .cmd-hint { display: none; } }
 
 /* ==== Footer ==== */
 .footer {

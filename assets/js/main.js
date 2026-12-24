@@ -21,6 +21,7 @@
 })();
 
 import { initTheme } from "./theme.js";
+import { initPointer } from "./pointer.js";
 import { initCommandPalette } from "./cmd-palette.js";
 import { initMobileMenu } from "./mobile-menu.js";
 import { initSmoothScroll } from "./smooth-scroll.js";
@@ -38,6 +39,7 @@ import { initDeck } from "./deck.js";
 document.addEventListener("DOMContentLoaded", () => {
   // Order matters: theme first to avoid flash
   initTheme();
+  initPointer();
   initDeck();
   initMobileMenu();
   initSmoothScroll();

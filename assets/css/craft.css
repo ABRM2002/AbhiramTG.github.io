@@ -42,7 +42,7 @@ h1, h2, h3, .section-title, .hero-name { letter-spacing: -0.02em; }
 .attack-detail-sources { display: inline-flex; flex-wrap: wrap; gap: 0.3rem; }
 .source-chip { background: var(--accent); color: var(--bg); font-weight: 600; padding: 2px 12px; }
 #attack-clear { margin-left: auto; font: inherit; font-family: var(--font-mono); background: none; border: 0; color: var(--text-muted); cursor: pointer; padding: 2px 4px; white-space: nowrap; }
-.attack-detail-body.is-entering, .inv-card.is-entering { animation: enter var(--dur) var(--ease-out); }
+.attack-detail-body.is-entering { animation: enter var(--dur) var(--ease-out); }
 @keyframes enter { from { opacity: 0; translate: 0 6px; } }
 
 /* tactile cards: a hairline of light that follows the pointer round the border */
@@ -50,7 +50,6 @@ h1, h2, h3, .section-title, .hero-name { letter-spacing: -0.02em; }
   background: radial-gradient(220px circle at var(--mx, 50%) var(--my, 0%), color-mix(in srgb, var(--accent) 90%, white), transparent 70%);
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
   mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); mask-composite: exclude; }
-.inv-card:hover .inv-front, .inv-card:focus-within .inv-front { box-shadow: 0 14px 30px -20px rgba(0, 0, 0, 0.8); }
 
 /* incident report: entrance, sticky jump strip, reading measure */
 .report[open] { opacity: 1; translate: 0 0; transition: opacity var(--dur) var(--ease-out), translate var(--dur) var(--ease-out); }

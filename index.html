@@ -106,7 +106,7 @@
       <button type="button" id="theme-toggle" class="btn btn-ghost" aria-label="Switch to light theme" title="Toggle theme">
         <svg class="theme-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="currentColor"/></svg>
       </button>
-      <span class="cmd-hint" aria-hidden="true"><kbd>⌘</kbd>K</span>
+      <button type="button" class="nav-search" id="nav-search" aria-label="Search portfolio (Ctrl+K)" title="Search portfolio (Ctrl+K or /)" aria-haspopup="dialog" aria-controls="cmd-palette"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="nav-search-label">Search</span></button>
       <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
       </button>
@@ -216,6 +216,7 @@
             <p class="project-line">Automated triage and L1–L3 escalation for Logons, Failed Logons, Process Creation, Scheduled Tasks and Account Creation.</p>
             <p class="project-stack"><span class="tag">Wazuh</span><span class="tag">Shuffle</span><span class="tag">DFIR-IRIS</span><span class="tag">Python</span><span class="tag">VirusTotal API</span></p>
             <p class="project-link" aria-hidden="true">Read the write-up →</p>
+            <button type="button" class="open-btn" aria-haspopup="dialog" aria-label="Open project: SOAR Automation Lab" hidden><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-9-1.5v14c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5v-14c-4-.5-7 0-9 1.5zM12 6v14"/></svg>Open</button>
           </article>
           <article class="project-card" id="proj-nids" tabindex="-1">
             <p class="project-badge">Home Lab · In Progress</p>
@@ -223,6 +224,7 @@
             <p class="project-line">Moving from Shuffle to n8n, with a RAG triage assistant and MITRE-mapped Suricata signatures.</p>
             <p class="project-stack"><span class="tag">Python</span><span class="tag">RAG</span><span class="tag">n8n</span><span class="tag">Suricata</span></p>
             <p class="project-link" aria-hidden="true">Read the write-up →</p>
+            <button type="button" class="open-btn" aria-haspopup="dialog" aria-label="Open project: Hybrid NIDS &amp; AI Triage" hidden><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-9-1.5v14c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5v-14c-4-.5-7 0-9 1.5zM12 6v14"/></svg>Open</button>
           </article>
           <article class="project-card" id="proj-dfir" tabindex="-1">
             <p class="project-badge">Cyber Lancers</p>
@@ -230,6 +232,7 @@
             <p class="project-line">10 investigation scenarios and 100 challenges, with Python-generated evidence and SHA-256 checks.</p>
             <p class="project-stack"><span class="tag">Autopsy</span><span class="tag">Wireshark</span><span class="tag">Volatility</span><span class="tag">FTK Imager</span></p>
             <p class="project-link" aria-hidden="true">Read the write-up →</p>
+            <button type="button" class="open-btn" aria-haspopup="dialog" aria-label="Open project: DFIR CTF Platform" hidden><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-9-1.5v14c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5v-14c-4-.5-7 0-9 1.5zM12 6v14"/></svg>Open</button>
           </article>
           <article class="project-card" id="proj-soc" tabindex="-1">
             <p class="project-badge">Ongoing</p>
@@ -237,6 +240,7 @@
             <p class="project-line">Case notes, IOC enrichment, evidence-backed verdicts and L1-to-L2 handovers.</p>
             <p class="project-stack"><span class="tag">LetsDefend</span><span class="tag">Hack The Box</span><span class="tag">CyberDefenders</span><span class="tag">Blue Team Labs Online</span><span class="tag">KC7</span></p>
             
+            <button type="button" class="open-btn" aria-haspopup="dialog" aria-label="Open project: SOC Analyst Labs" hidden><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-9-1.5v14c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5v-14c-4-.5-7 0-9 1.5zM12 6v14"/></svg>Open</button>
           </article>
         </div>
       </div>
@@ -250,7 +254,7 @@
         <header class="section-header">
           <span class="section-label" aria-hidden="true">03</span>
           <h2 id="investigations-title" class="section-title">Incident Investigations</h2>
-          <p class="section-subtitle">Selected lab investigations. Flip a card for the summary, then open the incident report.</p>
+          <p class="section-subtitle">Selected lab investigations. Open a case for the summary, then read the incident report.</p>
         </header>
         <div class="deck-bar">
           <div class="deck-filters" role="group" aria-label="Filter cases"><button type="button" class="filter" data-filter="all" aria-pressed="true">All</button><button type="button" class="filter" data-filter="linux" aria-pressed="false">Linux Logs</button><button type="button" class="filter" data-filter="network" aria-pressed="false">Network/PCAP</button><button type="button" class="filter" data-filter="windows" aria-pressed="false">Windows/Sysmon</button></div>
@@ -268,7 +272,7 @@
                 <p class="seal">Hack The Box Sherlocks</p>
                 <div class="inv-foot">
                 <ul class="tech-chips" aria-label="Key techniques"><li>Password Guessing</li><li>Local Accounts</li><li>Account Persistence</li><li class="more">+3 more</li></ul>
-                <button type="button" class="flip-btn" aria-label="Flip card: SSH Brute Force &amp; Root Persistence">Flip</button>
+                <button type="button" class="open-btn" aria-haspopup="dialog" aria-label="Open case: SSH Brute Force &amp; Root Persistence"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-9-1.5v14c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5v-14c-4-.5-7 0-9 1.5zM12 6v14"/></svg>Open</button>
                 </div>
               </div>
               <div class="inv-back">
@@ -276,7 +280,6 @@
                 <dl><div><dt>Signal</dt><dd>48 failed SSH logins in about 11 seconds, then a root login and a new sudo account.</dd></div><div><dt>Verdict</dt><dd>True Positive: root compromise confirmed. Escalated to L2 (simulated).</dd></div><div><dt>Key Tools</dt><dd>auth.log, wtmp, utmpdump, VirusTotal, AbuseIPDB</dd></div></dl>
                 <p class="map-head">MITRE ATT&amp;CK</p>
                 <ul class="map-list"><li><span class="map-name">Credential Access — Password Guessing</span> <span class="map-id">T1110.001</span></li><li><span class="map-name">Initial Access, Persistence, Privilege Escalation &amp; Stealth — Valid Local Accounts</span> <span class="map-id">T1078.003</span></li><li><span class="map-name">Persistence — Create Local Account</span> <span class="map-id">T1136.001</span></li><li><span class="map-name">Persistence &amp; Privilege Escalation — Add Account to Privileged Group</span> <span class="map-id">T1098.007</span></li><li><span class="map-name">Credential Access — Shadow File Access (Attempted)</span> <span class="map-id">T1003.008</span></li><li><span class="map-name">Command &amp; Control — Tool Download (Attempted)</span> <span class="map-id">T1105</span></li></ul>
-                <p class="back-actions"><button type="button" class="btn btn-primary open-report">View Incident Report</button><button type="button" class="btn btn-secondary unflip">Turn back</button></p>
               </div>
             </div>
             <details class="report-src">
@@ -365,7 +368,7 @@ level: high</code></pre><p class="rule-actions"><button type="button" class="btn
                 <p class="seal">CyberDefenders</p>
                 <div class="inv-foot">
                 <ul class="tech-chips" aria-label="Key techniques"><li>JavaScript Loader</li><li>Obfuscation</li><li>Encrypted C2</li><li class="more">+4 more</li></ul>
-                <button type="button" class="flip-btn" aria-label="Flip card: DanaBot Loader &amp; Encrypted C2">Flip</button>
+                <button type="button" class="open-btn" aria-haspopup="dialog" aria-label="Open case: DanaBot Loader &amp; Encrypted C2"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-9-1.5v14c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5v-14c-4-.5-7 0-9 1.5zM12 6v14"/></svg>Open</button>
                 </div>
               </div>
               <div class="inv-back">
@@ -373,7 +376,6 @@ level: high</code></pre><p class="rule-actions"><button type="button" class="btn
                 <dl><div><dt>Signal</dt><dd>A web download delivered an obfuscated script that fetched a DLL, followed by encrypted traffic and an upload of about 923 KB.</dd></div><div><dt>Verdict</dt><dd>True Positive: DanaBot infection and active C2 confirmed. Escalated to L2 (simulated).</dd></div><div><dt>Key Tools</dt><dd>Wireshark, JavaScript deobfuscation, VirusTotal, AbuseIPDB</dd></div></dl>
                 <p class="map-head">MITRE ATT&amp;CK</p>
                 <ul class="map-list"><li><span class="map-name">Execution — Malicious File Execution (Likely)</span> <span class="map-id">T1204.002</span></li><li><span class="map-name">Execution — JavaScript Execution</span> <span class="map-id">T1059.007</span></li><li><span class="map-name">Stealth — Obfuscated Payload</span> <span class="map-id">T1027</span></li><li><span class="map-name">Command &amp; Control — Payload Download</span> <span class="map-id">T1105</span></li><li><span class="map-name">Stealth — Rundll32 Proxy Execution (Inferred)</span> <span class="map-id">T1218.011</span></li><li><span class="map-name">Command &amp; Control — Encrypted C2 Channel</span> <span class="map-id">T1573</span></li><li><span class="map-name">Exfiltration — Exfiltration Over C2 (Suspected)</span> <span class="map-id">T1041</span></li></ul>
-                <p class="back-actions"><button type="button" class="btn btn-primary open-report">View Incident Report</button><button type="button" class="btn btn-secondary unflip">Turn back</button></p>
               </div>
             </div>
             <details class="report-src">
@@ -396,7 +398,7 @@ alert tcp $HOME_NET any -&gt; [195.133.88.98,91.201.67.85,62.173.146.41] 443 (ms
                 <p class="seal">LetsDefend</p>
                 <div class="inv-foot">
                 <ul class="tech-chips" aria-label="Key techniques"><li>UAC Bypass</li><li>PowerShell</li><li>Credential-Theft Tooling</li><li class="more">+3 more</li></ul>
-                <button type="button" class="flip-btn" aria-label="Flip card: UAC Bypass &amp; Credential Tooling">Flip</button>
+                <button type="button" class="open-btn" aria-haspopup="dialog" aria-label="Open case: UAC Bypass &amp; Credential Tooling"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-9-1.5v14c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5v-14c-4-.5-7 0-9 1.5zM12 6v14"/></svg>Open</button>
                 </div>
               </div>
               <div class="inv-back">
@@ -404,7 +406,6 @@ alert tcp $HOME_NET any -&gt; [195.133.88.98,91.201.67.85,62.173.146.41] 443 (ms
                 <dl><div><dt>Signal</dt><dd>A disguised executable bypassed UAC, ran Mimikatz and launched a hidden second-stage program.</dd></div><div><dt>Verdict</dt><dd>True Positive: UAC bypass, credential tooling and second stage confirmed. Escalated to L2 (simulated).</dd></div><div><dt>Key Tools</dt><dd>Windows Event Viewer, Sysmon logs, MITRE ATT&amp;CK</dd></div></dl>
                 <p class="map-head">MITRE ATT&amp;CK</p>
                 <ul class="map-list"><li><span class="map-name">Privilege Escalation — UAC Bypass</span> <span class="map-id">T1548.002</span></li><li><span class="map-name">Execution — PowerShell Execution</span> <span class="map-id">T1059.001</span></li><li><span class="map-name">Execution — Windows Command Shell</span> <span class="map-id">T1059.003</span></li><li><span class="map-name">Credential Access — Credential Dumping Tooling (Tool Run; Dump Unobserved)</span> <span class="map-id">T1003</span></li><li><span class="map-name">Lateral Movement — Pass the Hash (Inferred)</span> <span class="map-id">T1550.002</span></li><li><span class="map-name">Command &amp; Control — Second-Stage Download</span> <span class="map-id">T1105</span></li></ul>
-                <p class="back-actions"><button type="button" class="btn btn-primary open-report">View Incident Report</button><button type="button" class="btn btn-secondary unflip">Turn back</button></p>
               </div>
             </div>
             <details class="report-src">
@@ -452,7 +453,7 @@ level: high</code></pre><p class="rule-actions"><button type="button" class="btn
                 <p class="seal">CyberDefenders</p>
                 <div class="inv-foot">
                 <ul class="tech-chips" aria-label="Key techniques"><li>SMB Admin Shares</li><li>Valid Accounts</li><li>Lateral Tool Transfer</li><li class="more">+2 more</li></ul>
-                <button type="button" class="flip-btn" aria-label="Flip card: PsExec SMB Lateral Movement">Flip</button>
+                <button type="button" class="open-btn" aria-haspopup="dialog" aria-label="Open case: PsExec SMB Lateral Movement"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-9-1.5v14c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5v-14c-4-.5-7 0-9 1.5zM12 6v14"/></svg>Open</button>
                 </div>
               </div>
               <div class="inv-back">
@@ -460,7 +461,6 @@ level: high</code></pre><p class="rule-actions"><button type="button" class="btn
                 <dl><div><dt>Signal</dt><dd>One workstation used SMB admin shares to place the PsExec service on another. A second attempt failed to log on.</dd></div><div><dt>Verdict</dt><dd>True Positive: lateral movement confirmed. Escalated to L2 (simulated).</dd></div><div><dt>Key Tools</dt><dd>Wireshark: SMB filters, TCP streams, NTLM details</dd></div></dl>
                 <p class="map-head">MITRE ATT&amp;CK</p>
                 <ul class="map-list"><li><span class="map-name">Lateral Movement — SMB/Windows Admin Shares</span> <span class="map-id">T1021.002</span></li><li><span class="map-name">Initial Access, Persistence, Privilege Escalation &amp; Stealth — Valid Accounts</span> <span class="map-id">T1078</span></li><li><span class="map-name">Lateral Movement — Lateral Tool Transfer</span> <span class="map-id">T1570</span></li><li><span class="map-name">Execution — Remote Service Execution (Supported)</span> <span class="map-id">T1569.002</span></li><li><span class="map-name">Software — PsExec</span> <span class="map-id">S0029</span></li></ul>
-                <p class="back-actions"><button type="button" class="btn btn-primary open-report">View Incident Report</button><button type="button" class="btn btn-secondary unflip">Turn back</button></p>
               </div>
             </div>
             <details class="report-src">
@@ -757,7 +757,7 @@ level: high</code></pre><p class="rule-actions"><button type="button" class="btn
       <label for="cmd-input" class="visually-hidden">Command search</label>
       <input id="cmd-input" class="cmd-input" type="search" autocomplete="off" placeholder="Type a command…" aria-autocomplete="list" aria-controls="cmd-results" aria-expanded="false">
       <div id="cmd-results" class="cmd-results" role="listbox"></div>
-      <div class="cmd-foot"><span>↑↓ navigate</span><span>Enter run</span><span>Esc close</span></div>
+      <div class="cmd-foot"><span>↑↓ navigate</span><span>Enter run</span><span>Esc close</span><span>Ctrl+K or / opens</span></div>
     </div>
   </div>
 

@@ -1,50 +1,74 @@
-// deck.js — Investigation cards: flip, tilt, filters, fan/grid, incident report dialog, card art,
-// and ATT&CK map cross-highlighting. Without JS every card face and report stays readable.
+// deck.js — Investigation cards: pointer light and tilt, filters, fan/grid, incident report dialog, card art,
+// and cross-highlighting. Without JS every card face and report stays readable.
+import { initFolio } from "./folio.js";
+
 export function initDeck() {
   const deck = document.getElementById("deck");
   if (!deck) return;
   const cards = [...deck.querySelectorAll(".inv-card")];
   const status = document.getElementById("deck-status");
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
   deck.classList.add("is-live");
 
-  // ---- flip ----
-  function setFlip(card, on, moveFocus) {
-    const front = card.querySelector(".inv-front");
-    const back = card.querySelector(".inv-back");
-    card.classList.toggle("is-flipped", on);
-    front.inert = on;
-    back.inert = !on;
-    if (moveFocus) card.querySelector(on ? ".open-report" : ".flip-btn").focus({ preventScroll: true });
-  }
+  // ---- open the case file, pointer light and tilt ----
+  const openFolio = initFolio({ openReport: (card, from) => openReport(card, from) });
   cards.forEach((card) => {
-    setFlip(card, false);
+    const openBtn = card.querySelector(".open-btn");
     card.querySelector(".inv-inner").addEventListener("click", (e) => {
-      const keyboard = e.detail === 0;
-      if (e.target.closest(".open-report")) return openReport(card);
       if (e.target.closest("a")) return;
-      setFlip(card, !card.classList.contains("is-flipped"), keyboard);
+      openFolio(card, openBtn);
     });
-    if (!fine || reduced) return;
-    const inner = card.querySelector(".inv-inner");
-    card.addEventListener("pointermove", (e) => {
-      const r = card.getBoundingClientRect();
-      const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-      inner.style.setProperty("--ry", ((x - 0.5) * 10).toFixed(2) + "deg");
-      inner.style.setProperty("--rx", ((0.5 - y) * 10).toFixed(2) + "deg");
-      inner.style.setProperty("--mx", (x * 100).toFixed(1) + "%");
-      inner.style.setProperty("--my", (y * 100).toFixed(1) + "%");
-    });
-    card.addEventListener("pointerleave", () => ["--rx", "--ry", "--mx", "--my"].forEach((p) => inner.style.removeProperty(p)));
+    tilt(card, card.querySelector(".inv-inner"));
   });
+
+  // project cards behave the same way; the title link stays a real link for keyboard and new-tab use
+  const grid = document.querySelector(".project-grid");
+  if (grid) grid.classList.add("is-live");
+  document.querySelectorAll(".project-card").forEach((card) => {
+    const openBtn = card.querySelector(".open-btn");
+    openBtn.hidden = false;
+    card.addEventListener("click", (e) => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      if (e.target.closest("a") && e.detail === 0) return;
+      e.preventDefault();
+      openFolio(card, openBtn);
+    });
+    tilt(card, card);
+  });
+
+  // pointer light and a 4 degree tilt, updated once per frame
+  function tilt(card, target) {
+    if (reduced) return;
+    let frame = 0, px = 0, py = 0;
+    card.addEventListener("pointermove", (e) => {
+      if (e.pointerType === "touch") return;
+      px = e.clientX; py = e.clientY;
+      if (frame) return;
+      frame = requestAnimationFrame(() => {
+        frame = 0;
+        const r = card.getBoundingClientRect();
+        const x = (px - r.left) / r.width, y = (py - r.top) / r.height;
+        target.style.setProperty("--ry", ((x - 0.5) * 8).toFixed(2) + "deg");
+        target.style.setProperty("--rx", ((0.5 - y) * 8).toFixed(2) + "deg");
+        target.style.setProperty("--mx", (x * 100).toFixed(1) + "%");
+        target.style.setProperty("--my", (y * 100).toFixed(1) + "%");
+      });
+    });
+    // the light stays where it was and fades out; only the tilt returns to rest
+    card.addEventListener("pointerleave", () => {
+      cancelAnimationFrame(frame);
+      frame = 0;
+      target.style.removeProperty("--rx");
+      target.style.removeProperty("--ry");
+    });
+  }
 
   // ---- incident report ----
   const dialog = document.getElementById("report");
   const content = document.getElementById("report-content");
   let opener = null;
-  function openReport(card) {
-    opener = card.querySelector(".open-report");
+  function openReport(card, from) {
+    opener = from;
     document.getElementById("report-title").textContent = card.querySelector(".inv-name").textContent;
     content.replaceChildren(card.querySelector(".report-body").cloneNode(true));
     dialog.showModal();
@@ -55,7 +79,8 @@ export function initDeck() {
   document.getElementById("report-close").addEventListener("click", () => dialog.close());
   dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
   dialog.addEventListener("close", () => {
-    if (window.__lenis) window.__lenis.start();
+    // the page stays frozen while the case file is still open underneath
+    if (window.__lenis && !document.querySelector("#case-folio-stage[open]")) window.__lenis.start();
     if (opener) opener.focus({ preventScroll: true });
   });
 
@@ -83,20 +108,23 @@ export function initDeck() {
     refresh();
   }));
 
-  // ---- filters ----
+  // ---- filters: matching cards light up, the rest dim ----
   const filters = [...document.querySelectorAll(".deck-filters [data-filter]")];
-  function filter(key) {
-    filters.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.filter === key)));
-    cards.forEach((c) => {
-      c.hidden = !(key === "all" || c.dataset.cats.split(" ").includes(key));
-      if (window.gsap) window.gsap.set(c, { clearProps: "opacity,transform" });
+  const pressFilter = (key) => filters.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.filter === key)));
+  const mark = (ids) => cards.forEach((c) => {
+    c.classList.remove("is-pulse");
+    c.classList.toggle("is-match", ids.includes(c.id));
+    c.classList.toggle("is-dim", ids.length > 0 && !ids.includes(c.id));
+  });
+  const markProjects = (ids) => {
+    const all = [...document.querySelectorAll(".project-card")];
+    const any = all.some((p) => ids.includes(p.id));
+    all.forEach((p) => {
+      p.classList.remove("is-pulse");
+      p.classList.toggle("is-match", ids.includes(p.id));
+      p.classList.toggle("is-dim", any && !ids.includes(p.id));
     });
-    fan();
-    cards.filter((c) => !c.hidden).forEach((c) => { c.classList.remove("is-entering"); void c.offsetWidth; c.classList.add("is-entering"); });
-    status.textContent = cards.filter((c) => !c.hidden).length + " cases shown";
-    refresh();
-  }
-  filters.forEach((b) => b.addEventListener("click", () => filter(b.dataset.filter)));
+  };
   fan();
 
   // ---- incident report: copy detection rule ----
@@ -116,19 +144,20 @@ export function initDeck() {
   const sources = {};
   document.querySelectorAll("[data-src]").forEach((s) => { sources[s.dataset.src] = { label: s.dataset.label, target: s.dataset.target }; });
   const pairs = (v) => Object.fromEntries(v.split("|").filter(Boolean).map((x) => [x.slice(0, x.indexOf(":")), x.slice(x.indexOf(":") + 1)]));
-  const mark = (ids) => cards.forEach((c) => {
-    c.classList.toggle("is-match", ids.includes(c.id));
-    c.classList.toggle("is-dim", ids.length > 0 && !ids.includes(c.id));
-  });
   function jump(id) {
     const el = document.getElementById(id);
     if (!el) return;
-    if (el.classList.contains("inv-card")) { filter("all"); mark([id]); }
-    document.querySelectorAll(".project-card").forEach((p) => p.classList.toggle("is-match", p === el));
+    if (el.classList.contains("inv-card")) {
+      pressFilter("all");
+      mark([id]);
+    }
+    markProjects([id]);
+    void el.offsetWidth; // restart the pulse on a repeat jump
+    el.classList.add("is-pulse");
     const nav = document.querySelector(".nav");
     const top = Math.max(0, el.getBoundingClientRect().top + window.scrollY - (nav ? nav.offsetHeight : 64) - 16);
     if (window.__lenis) window.__lenis.scrollTo(top); else window.scrollTo({ top, behavior: reduced ? "auto" : "smooth" });
-    (el.querySelector(".flip-btn") || el).focus({ preventScroll: true });
+    (el.querySelector(".open-btn") || el).focus({ preventScroll: true });
   }
   function select(pill) {
     if (!panel) return;
@@ -136,10 +165,13 @@ export function initDeck() {
     pills.forEach((p) => p.setAttribute("aria-pressed", String(p === on)));
     panel.querySelector(".attack-detail-empty").hidden = !!on;
     panel.querySelector(".attack-detail-body").hidden = !on;
-    if (!on) { mark([]); return; }
+    pressFilter("all");
+    if (!on) { mark([]); markProjects([]); return; }
     const list = on.dataset.sources.split(" ");
     const quals = pairs(on.dataset.quals), hints = pairs(on.dataset.hints);
-    mark(list.map((k) => sources[k].target).filter((id) => id.startsWith("card-")));
+    const targets = list.map((k) => sources[k].target);
+    mark(targets.filter((id) => id.startsWith("card-")));
+    markProjects(targets);
     panel.querySelector(".attack-detail-title").textContent = on.querySelector(".tq-name").textContent;
     panel.querySelector(".attack-detail-meta").textContent =
       on.dataset.tech + " · " + on.dataset.tactics + (on.dataset.event ? " · Event ID " + on.dataset.event : "");
@@ -164,7 +196,7 @@ export function initDeck() {
   // skill "Used in" links: clear any card filter first, so the target case is never hidden
   document.querySelectorAll('.skill-proof a[href^="#card-"]').forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); jump(a.hash.slice(1)); }));
   const clear = document.getElementById("attack-clear");
-  if (clear) clear.addEventListener("click", () => select(null));
+  if (clear) clear.addEventListener("click", () => reset());
   // hover or focus previews a source, click locks it; the tactic bars recount to match
   const srcButtons = [...document.querySelectorAll(".swim-filters [data-source]")];
   const swimRows = [...document.querySelectorAll(".swim-row")];
@@ -178,12 +210,43 @@ export function initDeck() {
       row.querySelectorAll(".swim-bar rect").forEach((r, i) => r.setAttribute("class", i < n ? "on" : "off"));
     });
   }
+  function lockSource(key) {
+    locked = key;
+    srcButtons.forEach((o) => o.setAttribute("aria-pressed", String(o.dataset.source === key)));
+    paint(key);
+  }
+  // one way back to the resting state: Clear, All, or Esc
+  function reset() {
+    select(null);
+    lockSource("all");
+    pressFilter("all");
+    mark([]);
+    markProjects([]);
+    status.textContent = "Highlighting cleared";
+  }
+  filters.forEach((b) => b.addEventListener("click", () => {
+    const key = b.dataset.filter;
+    if (key === "all") return reset();
+    reset();
+    pressFilter(key);
+    const ids = cards.filter((c) => c.dataset.cats.split(" ").includes(key)).map((c) => c.id);
+    mark(ids);
+    status.textContent = ids.length + " cases highlighted";
+  }));
+  document.addEventListener("keydown", (e) => {
+    // Esc belongs to whatever is on top first: dialogs, the search palette, the mobile menu
+    if (e.key !== "Escape" || e.defaultPrevented || document.querySelector("dialog[open], .cmd-palette.open, .nav-links.open")) return;
+    reset();
+  });
   srcButtons.forEach((b) => {
     const key = b.dataset.source;
     b.addEventListener("click", () => {
-      locked = key;
-      srcButtons.forEach((o) => o.setAttribute("aria-pressed", String(o === b)));
-      paint(key);
+      if (key === "all") return reset();
+      select(null);
+      lockSource(key);
+      const target = sources[key].target;
+      mark(target.startsWith("card-") ? [target] : []);
+      markProjects([target]);
     });
     b.addEventListener("pointerenter", () => paint(key));
     b.addEventListener("focus", () => paint(key));
