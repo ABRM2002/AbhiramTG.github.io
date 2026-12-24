@@ -162,7 +162,8 @@
 @media print {
   .deck.is-live .inv-inner, .deck.is-live .inv-front, .deck.is-live .inv-back { transform: none !important; transform-style: flat !important; backface-visibility: visible !important; -webkit-backface-visibility: visible !important; transition: none !important; will-change: auto !important; }
   .project-link { display: none !important; }
-  .project-card { break-inside: avoid; }
+  .project-card, .swim-row, .skill-group, .edu-card, .contact-card, .section-header, .inv-card, .timeline-content { break-inside: avoid; page-break-inside: avoid; }
+  h2, h3, .section-header, .swim-top { break-after: avoid; page-break-after: avoid; }
   :root, :root:not([data-theme="light"]) { --bg: #fff; --bg-raised: #fff; --bg-elevated: #fff; --surface: #fff; --text: #000; --text-muted: #222; --text-dim: #444; --border: #bbb; --border-strong: #999; --accent: #0B4F66; }
   .nav, .footer, .marquee, canvas, .cmd-palette, .deck-bar, .cta-group, .hero-visual, .inv-art, .flip-btn, .back-actions, .scroll-progress, .hero-glow, .attack-detail, .domain-strip { display: none !important; }
   main * { opacity: 1 !important; transform: none !important; box-shadow: none !important; }

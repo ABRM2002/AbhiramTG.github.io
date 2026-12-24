@@ -540,7 +540,7 @@
 /* ---- Contact ---- */
 .contact-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 1rem;
 }
 .contact-card {
@@ -555,6 +555,20 @@
 .contact-card a, .contact-card p { color: var(--text-muted); font-size: var(--step--1); }
 .contact-card small { color: var(--text-dim); font-size: var(--step--2); }
 .copy-email { width: 100%; justify-content: center; }
+/* three over two; addresses stay on one line */
+.contact-card { grid-column: span 2; min-width: 0; }
+.contact-card:nth-child(n+4) { grid-column: span 3; }
+.contact-card a, .copy-email { white-space: nowrap; }
+@media (max-width: 960px) {
+  .contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .contact-card, .contact-card:nth-child(n+4) { grid-column: auto; }
+  .contact-card:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 700px) {
+  .contact-grid { grid-template-columns: minmax(0, 1fr); }
+  .contact-card a, .copy-email { white-space: normal; overflow-wrap: anywhere; }
+}
+.nowrap, .timeline-duration { white-space: nowrap; }
 
 /* ---- Footer ---- */
 .footer-social { display: flex; gap: 0.75rem; justify-content: center; margin-bottom: 1rem; }
@@ -624,8 +638,8 @@
   color: var(--text-muted);
   margin-bottom: 2rem;
 }
-/* Long handles (e.g. profile URLs) must wrap on narrow screens */
-.contact-card, .contact-card a { overflow-wrap: anywhere; min-width: 0; }
+/* Contact links may shrink inside their card */
+.contact-card a { min-width: 0; }
 
 /* ---- Writing: compact "More writing" list ---- */
 .writing-more-title { font-family: var(--font-mono); font-size: var(--step--1); font-weight: 500; color: var(--text-muted); margin: 2rem 0 0.75rem; }

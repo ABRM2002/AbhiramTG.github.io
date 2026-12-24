@@ -72,3 +72,5 @@ h1, h2, h3, .section-title, .hero-name { letter-spacing: -0.02em; }
   mask-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, 0.45) 24%, rgba(0, 0, 0, 0.45) 76%, #000 100%); }
 [data-theme="light"] .bg-rain { opacity: 0.14; }
 @media print { .bg-rain { display: none; } }
+/* the pointer-light ring relies on a mask that print ignores, which would paint over the card front */
+@media print { .inv-front::after { display: none; } }

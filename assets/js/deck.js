@@ -161,6 +161,8 @@ export function initDeck() {
     }));
   }
   pills.forEach((p) => p.addEventListener("click", () => select(p)));
+  // skill "Used in" links: clear any card filter first, so the target case is never hidden
+  document.querySelectorAll('.skill-proof a[href^="#card-"]').forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); jump(a.hash.slice(1)); }));
   const clear = document.getElementById("attack-clear");
   if (clear) clear.addEventListener("click", () => select(null));
   // hover or focus previews a source, click locks it; the tactic bars recount to match
