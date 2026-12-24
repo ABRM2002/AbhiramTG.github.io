@@ -1,0 +1,42 @@
+/* main.css — utilities. The other stylesheets are linked directly from each page so they load in parallel. */
+
+/* ---- Utility classes ---- */
+.hidden { display: none !important; }
+.block { display: block !important; }
+.inline { display: inline !important; }
+.flex { display: flex !important; }
+.grid { display: grid !important; }
+
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.justify-between { justify-content: space-between; }
+.justify-center { justify-content: center; }
+.justify-start { justify-content: flex-start; }
+.justify-end { justify-content: flex-end; }
+
+.items-center { align-items: center; }
+.items-start { align-items: flex-start; }
+.items-end { align-items: flex-end; }
+
+.absolute { position: absolute; }
+.fixed { position: fixed; }
+.relative { position: relative; }
+.relative-fixed { position: relative; }
+
+/* ---- Theme toggle classes ---- */
+[data-theme="dark"] { }  /* already default from tokens */
+[data-theme="light"] { }
+
+/* ---- Skeleton placeholders (for loading states) ---- */
+.skeleton {
+  background: linear-gradient(90deg, var(--bg-raised) 25%, var(--surface) 50%, var(--bg-raised) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.6s ease-in-out infinite;
+  border-radius: var(--r);
+}
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}

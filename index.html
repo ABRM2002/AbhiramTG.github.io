@@ -1,676 +1,776 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abhiram TG - Cybersecurity Analyst | SOC Operations & Threat Detection</title>
-    <meta name="description" content="Professional Cybersecurity Analyst specializing in SOC Operations, Threat Detection, and Incident Response. CompTIA Security+ certified with expertise in SIEM, EDR, and penetration testing.">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SOC and DFIR analyst with CompTIA Security+ and 2 years building and teaching incident response, security investigation, and digital forensics.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0A0C0F" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F6F7F4" media="(prefers-color-scheme: light)">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; object-src 'none'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self';">
+  <title>Abhiram T.G · SOC Analyst · Detection Engineering · DFIR</title>
+  <link rel="canonical" href="https://abrm2002.github.io/AbhiramTG.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Abhiram T.G">
+  <meta property="og:title" content="Abhiram T.G · SOC Analyst · Detection Engineering · DFIR">
+  <meta property="og:description" content="SOC and DFIR analyst with CompTIA Security+ and 2 years building and teaching incident response, security investigation, and digital forensics.">
+  <meta property="og:url" content="https://abrm2002.github.io/AbhiramTG.github.io/">
+  <meta property="og:image" content="https://abrm2002.github.io/AbhiramTG.github.io/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Abhiram T.G, SOC and DFIR analyst">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Abhiram T.G · SOC Analyst · Detection Engineering · DFIR">
+  <meta name="twitter:description" content="SOC and DFIR analyst with CompTIA Security+ and 2 years building and teaching incident response, security investigation, and digital forensics.">
+  <meta name="twitter:image" content="https://abrm2002.github.io/AbhiramTG.github.io/assets/img/og-image.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Abhiram T.G",
+  "url": "https://abrm2002.github.io/AbhiramTG.github.io/",
+  "image": "https://abrm2002.github.io/AbhiramTG.github.io/assets/img/profile.webp",
+  "jobTitle": "SOC & DFIR Analyst",
+  "description": "SOC and DFIR analyst with CompTIA Security+ and 2 years building and teaching incident response, security investigation, and digital forensics.",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Cyber Lancers Pvt. Ltd"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Maharaja Institute of Technology, Mysore"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Mysore",
+    "addressRegion": "Karnataka",
+    "addressCountry": "IN"
+  },
+  "knowsAbout": [
+    "Incident response",
+    "Digital forensics",
+    "Threat intelligence",
+    "Security automation (SOAR)",
+    "MITRE ATT&CK",
+    "Wazuh",
+    "Splunk",
+    "Suricata"
+  ],
+  "sameAs": [
+    "https://linkedin.com/in/tgabhiram",
+    "https://github.com/ABRM2002"
+  ]
+}
+  </script>
+
+  <!-- Font preloads (SRI pinned) -->
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2"
+    integrity="sha384-uyaHkKeULpfVW46F7eUkZGPNUxm+BseEt3CcmX6oGqGKmwqTZ10DMrLIbooBMJ9L">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="assets/fonts/ibm-plex-sans-latin-700-normal.woff2"
+    integrity="sha384-lpjJoqpHVQz/5PKo+n70B5dFg+UP83qphHWXahqJuoiykMljr404Kskt2hji/8aS">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="assets/fonts/ibm-plex-mono-latin-500-normal.woff2"
+    integrity="sha384-b+Uo6pJeKR/A/YwE+Ccs8iif7IiYFHIC2IwDufvhPOFzZ7a5QWUIcCnbDPqNAad4">
+
+
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="icon" type="image/svg+xml" href="assets/img/monogram.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
 </head>
 <body>
- <!-- Hacker Simulation Loading Screen -->
-<div id="loadingScreen" class="loading-screen">
-    <div class="loading-container">
-        <div class="loading-title">Amateurs-Hack-Systems.Professionals-Hack-People.</div>
-        <div class="loading-subtitle">Initializing secure connection...</div>
-        <div class="terminal" id="terminal">
-            <pre id="hackerText"></pre>
-            <span class="cursor">|</span>
-        </div>
-        <div class="progress-container">
-            <div class="progress-bar">
-                <div id="progressBar" class="progress-fill"></div>
-            </div>
-        </div>
+<!-- Navigation -->
+  <header class="nav" role="banner">
+    <div class="nav-inner container">
+      <a href="./" class="nav-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true" width="32" height="32">
+          <rect width="200" height="200" rx="28" fill="#0A0C0F"/>
+          <rect x="10" y="10" width="180" height="180" rx="22" fill="none" stroke="#3DDC97" stroke-width="2" opacity="0.9"/>
+          <text x="100" y="128" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-weight="700" font-size="118" letter-spacing="-6" fill="#3DDC97">AT</text>
+        </svg>
+        <span>Abhiram TG</span>
+      </a>
+      <nav class="nav-links" id="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="#hero" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#investigations" class="nav-link">Investigations</a>
+        <a href="#attack-map" class="nav-link">ATT&amp;CK</a>
+        <a href="#education" class="nav-link">Certifications</a>
+        <a href="assets/Abhiram_T_G_Resume.pdf" class="nav-link" download>Resume</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button type="button" id="theme-toggle" class="btn btn-ghost" aria-label="Switch to light theme" title="Toggle theme">
+        <svg class="theme-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="currentColor"/></svg>
+      </button>
+      <span class="cmd-hint" aria-hidden="true"><kbd>⌘</kbd>K</span>
+      <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
     </div>
-</div>
+  </header>
 
+  <main id="main">
+    <!-- ===== HERO ===== -->
+    <section id="hero" class="section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-id">
+            <figure class="hero-photo"><img src="assets/img/profile.webp" width="256" height="256" alt="Portrait of Abhiram T.G" fetchpriority="high" decoding="async"></figure>
+            <span class="hero-badge" aria-live="polite">Open to IR / SOC roles · Remote/Hybrid</span>
+          </div>
+          <h1 id="hero-title" class="hero-name">Abhiram T.G</h1>
+          <p class="hero-role">SOC Analyst · Detection Engineering · DFIR</p>
+          <p class="hero-value">SOC and DFIR analyst with CompTIA Security+ and 2 years building and teaching incident response, security investigation, and digital forensics. Automating triage, enrichment, and escalation with SOAR workflows, and building an AI triage assistant.</p>
 
-    <!-- Main Content -->
-    <div class="main-content" id="mainContent">
-        <!-- Animated Background -->
-        <div class="bg-animation"></div>
-
-        <!-- Navigation -->
- <!-- Replace your entire <nav> section in index.html with this -->
-<nav id="navbar">
-    <div class="nav-container">
-        <a href="#home" class="logo">
-            <img src="Logo.jpg" alt="Your Logo">
-        </a>
-        
-        <ul class="nav-links">
-            <li><a href="#home" class="nav-link active">Home</a></li>
-            <li><a href="#about" class="nav-link">About</a></li>
-            <li><a href="#skills" class="nav-link">Skills</a></li>
-            <li><a href="#experience" class="nav-link">Experience</a></li>
-            <li><a href="#projects" class="nav-link">Projects</a></li>
-            <li><a href="#certifications" class="nav-link">Certifications</a></li>
-            <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-        
-        <!-- Mobile Menu Toggle Button -->
-        <div class="mobile-menu-toggle">
-            <span></span>
-            <span></span>
-            <span></span>
+          <div class="cta-group">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            <a href="assets/Abhiram_T_G_Resume.pdf" class="btn btn-secondary" download>Download Resume</a>
+          </div>
         </div>
-        
-        <!-- Theme Toggle Button -->
-        <button id="theme-toggle" aria-label="Toggle Theme">🌙</button>
+
+        <div class="hero-visual">
+          <figure class="pipeline" id="hero-pipeline" aria-labelledby="pipeline-cap">
+            <ol class="pipeline-steps">
+              <li data-short="ALERT"><strong>Alert</strong>: Wazuh raises an alert from endpoint telemetry, such as failed logons (Event ID 4625).</li>
+              <li data-short="NORMALISE"><strong>Normalise</strong>: the alert is parsed into consistent fields and the IOCs are pulled out for lookup.</li>
+              <li data-short="ENRICH"><strong>Enrich</strong>: IOCs are checked against threat intelligence (VirusTotal API) for classification and threat labelling.</li>
+              <li data-short="SCORE"><strong>Score</strong>: the enrichment verdict sets the severity, which picks the notification tier.</li>
+              <li data-short="CASE"><strong>Case</strong>: a case is opened in DFIR-IRIS, with timeline and asset tracking.</li>
+              <li data-short="NOTIFY"><strong>Notify</strong>: 4-tier notification (critical, clean file, containment, failed response) to the team by Telegram bot and email.</li>
+              <li data-short="APPROVE"><strong>Approve</strong>: an analyst reviews the case before action is taken; escalation runs L1 to L3 in IRIS.</li>
+              <li data-short="CONTAIN"><strong>Contain</strong>: containment runs and its outcome is reported through the containment and failed-response tiers.</li>
+              <li data-short="CLOSE"><strong>Close</strong>: the case record, timeline and notes are finalised in IRIS.</li>
+            </ol>
+            <figcaption id="pipeline-cap" class="pipeline-caption">SOAR home-lab lifecycle, illustrated. Hover or focus a step; arrow keys move between steps.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+
+    <div class="marquee" role="region" aria-label="Tools and platforms I work with">
+      <div class="marquee-track"><ul><li>Wazuh</li><li>Splunk</li><li>Suricata</li><li>Sysmon</li><li>Wireshark</li><li>Zeek</li><li>Nmap</li><li>Shuffle</li><li>n8n</li><li>Python</li><li>DFIR-IRIS</li><li>VirusTotal</li><li>Autopsy</li><li>FTK Imager</li><li>Volatility</li><li>Sleuth Kit</li><li>MITRE ATT&amp;CK</li></ul><ul aria-hidden="true"><li>Wazuh</li><li>Splunk</li><li>Suricata</li><li>Sysmon</li><li>Wireshark</li><li>Zeek</li><li>Nmap</li><li>Shuffle</li><li>n8n</li><li>Python</li><li>DFIR-IRIS</li><li>VirusTotal</li><li>Autopsy</li><li>FTK Imager</li><li>Volatility</li><li>Sleuth Kit</li><li>MITRE ATT&amp;CK</li></ul></div>
     </div>
-</nav>
 
-        <!-- Hero Section -->
-        <section id="home" class="hero">
-            <div class="hero-container">
-                <div class="hero-content">
-                    <h1>Hi I'm Abhiram T.G</h1>    
-                    <p class="subtitle">Cybersecurity Analyst | SOC Operations Level 1</p>
-                    <p class="description">
-                        I help organizations detect, investigate, and contain threats—fast. As a SOC-focused Cyber Security Analyst, 
-                        I turn noisy logs into clear stories, map activity to MITRE ATT&CK, and automate the repetitive with Python & Bash. 
-                        Blue Team at heart, Red Team curious.
-                    </p>
-                    
-                    <div class="hero-stats">
-                        <div class="stat-item">
-                            <span class="stat-number">6+</span>
-                            <span class="stat-label">Certifications</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number">10+</span>
-                            <span class="stat-label">Months Experience</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number">15+</span>
-                            <span class="stat-label">Security Tools</span>
-                        </div>
-                    </div>
-                    
-                    <div class="cta-buttons">
-                        <a href="#contact" class="btn btn-secondary">
-                            <i class="fas fa-envelope"></i>
-                            Get In Touch
-                        </a>
-                        <a href="#projects" class="btn btn-secondary">
-                            <i class="fas fa-code"></i>
-                            View Projects
-                        </a>
-                        <a href="AbhiramT.G.pdf"
-                        class="btn btn-secondary" 
-                        download 
-                        id="downloadResumeBtn">
-                        <i class="fas fa-file-download"></i>
-                        Download Resume
-                        </a>
-                    </div>
-                </div>
-                
-                <div class="hero-visual">
-                    <div class="profile-card">
-                        <div class="photo-upload">
-                            <div class="profile-image">
-                            
-                                <img id="profileImage" src="profile.png" alt="Abhiram TG">
-                            </div>
-                        
-                        </div>
-                        <h3>Cybersecurity Analyst</h3>
-                        <p>SOC Operations & Threat Detection</p>
-                        <div class="certifications-mini">
-                            <span class="cert-badge-mini">CompTIA Security+</span>
-                            <span class="cert-badge-mini">Google Cybersecurity</span>
-                            <span class="cert-badge-mini">ArcX Threat-Intelligence</span>
-                        </div>
-                    </div>
-                </div>
+    <!-- ===== EXPERIENCE ===== -->
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label" aria-hidden="true">01</span>
+          <h2 id="experience-title" class="section-title">Experience</h2>
+          <p class="section-subtitle">2 years building and teaching incident response, security investigation and digital forensics</p>
+        </header>
+        <div class="timeline" role="group" aria-label="Experience timeline">
+          <article class="timeline-item">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-content">
+              <h3 class="timeline-role">Cyber Security Analyst &amp; DFIR Trainer</h3>
+              <p class="timeline-company">Cyber Lancers Pvt. Ltd (Cyberverse Foundation)</p>
+              <p class="timeline-duration">Feb 2025 – Present</p>
+              <ul class="timeline-bullets">
+                <li>Triaged &amp; investigated simulated SIEM, endpoint, and PCAP alerts (SSH brute force, malware delivery, UAC bypass, lateral movement) with evidence-backed true/false positive verdicts and severity ratings.</li>
+                <li>Enriched alerts &amp; validated IOCs (VirusTotal, AbuseIPDB), mapped to MITRE ATT&amp;CK, logged confirmed facts, unknowns, and SHA-256 evidence hashes per case.</li>
+                <li>Wrote incident reports and L1-to-L2 escalation handovers (timeline, findings, containment recommendations) using a standard case-notes template.</li>
+                <li>Designed &amp; deployed a DFIR CTF platform with 10 scenario-based investigations and 100 analytical challenges (phishing, unauthorized data exfiltration, persistence, memory injection, network attacks) using Autopsy, Wireshark, Volatility, FTK Imager, and Splunk workflows.</li>
+                <li>Developed evidence-driven investigations (PCAP, Windows Registry, memory artifacts, IOC extraction, multi-source correlation) and automated evidence generation, SHA-256 integrity verification, and challenge validation in Python.</li>
+              </ul>
+              <p class="timeline-sub">Promoted from SOC Trainee (Feb–Aug 2025) — progression: triage &amp; escalation → detection engineering &amp; rule tuning → building labs &amp; teaching.</p>
             </div>
-        </section>
-
-       <!-- About Section -->
-<section id="about" class="section">
-    <div class="section-container">
-        <div class="section-header">
-            <h2 class="section-title">About Me</h2>
-            <p class="section-subtitle">
-                Dedicated cybersecurity professional with a passion for protecting digital assets and ensuring organizational resilience
-            </p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-content">
+              <h3 class="timeline-role">Cyber Security Intern</h3>
+              <p class="timeline-company">Future Interns</p>
+              <p class="timeline-duration">Jan 2025 – Feb 2025</p>
+              <ul class="timeline-bullets">
+                <li>Web application security testing (SQLi, XSS, auth flaws)</li>
+                <li>Built Password Strength Analyzer in Python with algorithm documentation</li>
+                <li>Simulated incident analysis &amp; IR reporting with Splunk &amp; Wireshark</li>
+              </ul>
+              <p class="timeline-sub">Letter of Recommendation received.</p>
+            </div>
+          </article>
         </div>
-        
-        <div class="about-content">
-            <div class="about-image">
-                <div class="photo-upload">
-                    <img class="about-photo" id="aboutPhoto" src="profile.png" alt="Abhiram TG Professional Photo" style="display: block;">
-                </div>
-            </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <!-- PROJECTS:START (generated by build_deck.py) -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label" aria-hidden="true">02</span>
+          <h2 id="projects-title" class="section-title">Projects</h2>
+          <p class="section-subtitle">Home lab and Cyber Lancers engineering work</p>
+        </header>
+        <div class="project-grid">
+          <article class="project-card" id="proj-soar" tabindex="-1">
+            <p class="project-badge">In Progress</p>
+            <h3 class="project-title vt-soar"><a href="work/soar-ir-automation.html">SOAR Automation Lab</a></h3>
+            <p class="project-line">Automated triage and L1–L3 escalation for Logons, Failed Logons, Process Creation, Scheduled Tasks and Account Creation.</p>
+            <p class="project-stack"><span class="tag">Wazuh</span><span class="tag">Shuffle</span><span class="tag">DFIR-IRIS</span><span class="tag">Python</span><span class="tag">VirusTotal API</span></p>
+            <p class="project-link" aria-hidden="true">Read the write-up →</p>
+          </article>
+          <article class="project-card" id="proj-nids" tabindex="-1">
+            <p class="project-badge">Home Lab · In Progress</p>
+            <h3 class="project-title vt-nids"><a href="work/ai-l1-triage-nids.html">Hybrid NIDS &amp; AI Triage</a></h3>
+            <p class="project-line">Moving to n8n, with a RAG triage assistant and MITRE-mapped Suricata signatures.</p>
+            <p class="project-stack"><span class="tag">Python</span><span class="tag">RAG</span><span class="tag">n8n</span><span class="tag">Suricata</span></p>
+            <p class="project-link" aria-hidden="true">Read the write-up →</p>
+          </article>
+          <article class="project-card" id="proj-dfir" tabindex="-1">
+            <p class="project-badge">Cyber Lancers</p>
+            <h3 class="project-title vt-dfir"><a href="work/dfir-lab-suite.html">DFIR CTF Platform</a></h3>
+            <p class="project-line">10 investigation scenarios and 100 challenges, with Python-generated evidence and SHA-256 checks.</p>
+            <p class="project-stack"><span class="tag">Autopsy</span><span class="tag">Wireshark</span><span class="tag">Volatility</span><span class="tag">FTK Imager</span></p>
+            <p class="project-link" aria-hidden="true">Read the write-up →</p>
+          </article>
+          <article class="project-card" id="proj-soc" tabindex="-1">
+            <p class="project-badge">Ongoing</p>
+            <h3 class="project-title ">SOC Analyst Labs</h3>
+            <p class="project-line">Case notes, IOC enrichment, evidence-backed verdicts and L1-to-L2 handovers.</p>
+            <p class="project-stack"><span class="tag">LetsDefend</span><span class="tag">Hack The Box</span><span class="tag">CyberDefenders</span><span class="tag">Blue Team Labs Online</span><span class="tag">KC7</span></p>
             
-            <div>
-                <p class="about-text">
-                    As a Computer Science graduate turned cybersecurity specialist, I bring a unique blend of technical expertise 
-                    and analytical thinking to the field of information security. My journey spans SOC operations, threat hunting, 
-                    and incident response, with hands-on experience in industry-leading security tools and frameworks.
-                </p>
-                <p class="about-text">
-                    Currently serving as a Cyber Security Analyst at CyberLancers Pvt Ltd, I specialize in SOC L1/L2 monitoring, 
-                    incident response, and detection engineering. My approach combines Blue Team defense strategies with Red Team 
-                    curiosity, enabling me to validate defenses and improve security postures effectively.
-                </p>
-                <p class="about-text">
-                    I'm passionate about transforming complex security data into actionable intelligence, helping organizations 
-                    stay ahead of evolving cyber threats through continuous learning and practical application of cybersecurity frameworks.
-                </p>
-            </div>
+          </article>
         </div>
-        
-        <div class="about-highlights">
-            <div class="highlight-item">
-                <h4>Mindset</h4>
-                <p>Signal over noise, measurable outcomes</p>
-            </div>
-            <div class="highlight-item">
-                <h4>Approach</h4>
-                <p>Documentation-first, continuous learning</p>
-            </div>
-            <div class="highlight-item">
-                <h4>Focus</h4>
-                <p>Blue team defense, red team curiosity</p>
-            </div>
-            <div class="highlight-item">
-                <h4>Location</h4>
-                <p>Mysuru, Karnataka | Remote/Hybrid Friendly</p>
-            </div>
+      </div>
+    </section>
+    <!-- PROJECTS:END -->
+
+    <!-- ===== INVESTIGATIONS ===== -->
+    <!-- DECK:START (generated by build_deck.py) -->
+    <section id="investigations" class="section" aria-labelledby="investigations-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label" aria-hidden="true">03</span>
+          <h2 id="investigations-title" class="section-title">Incident Investigations</h2>
+          <p class="section-subtitle">Selected lab investigations. Flip a card for the summary, then open the incident report.</p>
+        </header>
+        <div class="deck-bar">
+          <div class="deck-filters" role="group" aria-label="Filter cases"><button type="button" class="filter" data-filter="all" aria-pressed="true">All</button><button type="button" class="filter" data-filter="linux" aria-pressed="false">Linux Logs</button><button type="button" class="filter" data-filter="network" aria-pressed="false">Network/PCAP</button><button type="button" class="filter" data-filter="windows" aria-pressed="false">Windows/Sysmon</button></div>
+          <div class="deck-views" role="group" aria-label="Card layout"><button type="button" class="view" data-view="grid" aria-pressed="true">Grid</button><button type="button" class="view" data-view="fan" aria-pressed="false">Fan</button></div>
         </div>
+        <p class="visually-hidden" id="deck-status" role="status"></p>
+        <div class="deck" id="deck" data-view="grid">
+          <article class="inv-card" id="card-brutus" data-short="SSH Brute Force" data-cats="linux" data-mitre="T1110.001 T1078.003 T1136.001 T1098.007 T1003.008 T1105" data-quals="T1003.008:attempted|T1105:attempted" data-art="card-brutus.webp">
+            <div class="inv-inner">
+              <div class="inv-front">
+                <p class="inv-eyebrow">Linux Auth Analysis</p>
+                <div class="inv-art"><svg class="rune" viewBox="0 0 120 120" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1"><circle cx="60" cy="60" r="52"/><circle cx="60" cy="60" r="38" stroke-dasharray="6 4"/><polygon points="60.0,24.0 91.2,78.0 28.8,78.0"/><polygon points="80.8,48.0 60.0,84.0 39.2,48.0"/><circle cx="60" cy="60" r="7"/></svg></div>
+                <h3 class="inv-name">SSH Brute Force &amp; Root Persistence</h3>
+                <p class="inv-id">CASE-001 · Brutus</p>
+                <p class="seal">Hack The Box Sherlocks</p>
+                <div class="inv-foot">
+                <ul class="tech-chips" aria-label="Key techniques"><li>Password Guessing</li><li>Local Accounts</li><li>Account Persistence</li><li class="more">+3 more</li></ul>
+                <button type="button" class="flip-btn" aria-label="Flip card: SSH Brute Force &amp; Root Persistence">Flip</button>
+                </div>
+              </div>
+              <div class="inv-back">
+                <p class="inv-back-title">SSH Brute Force &amp; Root Persistence</p>
+                <dl><div><dt>Signal</dt><dd>48 failed SSH logins in about 11 seconds, then a root login and a new sudo account.</dd></div><div><dt>Verdict</dt><dd>True Positive: root compromise confirmed. Escalated to L2 (simulated).</dd></div><div><dt>Key Tools</dt><dd>auth.log, wtmp, utmpdump, VirusTotal, AbuseIPDB</dd></div></dl>
+                <p class="map-head">MITRE ATT&amp;CK</p>
+                <ul class="map-list"><li><span class="map-name">Credential Access — Password Guessing</span> <span class="map-id">T1110.001</span></li><li><span class="map-name">Initial Access, Persistence, Privilege Escalation &amp; Stealth — Valid Local Accounts</span> <span class="map-id">T1078.003</span></li><li><span class="map-name">Persistence — Create Local Account</span> <span class="map-id">T1136.001</span></li><li><span class="map-name">Persistence &amp; Privilege Escalation — Add Account to Privileged Group</span> <span class="map-id">T1098.007</span></li><li><span class="map-name">Credential Access — Shadow File Access (Attempted)</span> <span class="map-id">T1003.008</span></li><li><span class="map-name">Command &amp; Control — Tool Download (Attempted)</span> <span class="map-id">T1105</span></li></ul>
+                <p class="back-actions"><button type="button" class="btn btn-primary open-report">View Incident Report</button><button type="button" class="btn btn-secondary unflip">Turn back</button></p>
+              </div>
+            </div>
+            <details class="report-src">
+              <summary>Incident Report: SSH Brute Force &amp; Root Persistence</summary>
+              <div class="report-body"><p class="report-meta">CASE-001 (IR-001) · Hack The Box Sherlocks · 22 Nov 2026 (IR-001 v2.0) · Linux Log Analysis</p><h4>Executive Summary</h4><ul><li>True Positive: confirmed root compromise (Critical, lab convention). Escalated to L2 (simulated).</li><li>Tools: auth.log, wtmp, utmpdump, grep/sort/uniq, ipinfo.io, VirusTotal, AbuseIPDB, WSL.</li></ul><h4>Attack Timeline (UTC)</h4><ul><li>06:19:54: root from 203[.]101[.]190[.]9 (pts/0, session 6; recurring admin IP, unattributed, auth unverified)</li><li>06:31:31–42: 48 failed logins across 5 users (server_adm 12, svc_account 11, admin 10, backup 9, root 6)</li><li>06:31:40: root auth (session 34, instant close, no wtmp)</li><li>06:32:44–45: root session 37 on pts/1 (confirmed in wtmp after IST to UTC conversion), closed 06:37:24</li><li>06:34:18–06:35:15: cyberjunkie (UID 1002) created, password set, added to sudo</li><li>06:37:34–35: cyberjunkie interactive login (session 49)</li><li>06:37:57: sudo cat /etc/shadow (attempt)</li><li>06:39:38: sudo curl linper[.]sh (attempt)</li></ul><h4>Indicators of Compromise</h4><ul><li>65[.]2[.]161[.]68 (AWS AS16509; VirusTotal 0/92, AbuseIPDB 0% at Nov 2026 lookup. A clean reputation did not clear hostile behavior.)</li><li>cyberjunkie (UID 1002)</li><li>hxxps://raw[.]githubusercontent[.]com/montysecurity/linper/main/linper[.]sh</li></ul><h4>Evidence &amp; Hashes</h4><ul><li>SHA-256 (truncated).</li><li>Original_HTB_Evidence.zip: dd774237...b8c46b2d</li><li>auth.log: 66bdba9f...60f58b9e</li><li>wtmp: dddc32ea...40458576</li><li>utmp.py: 561f0d4e...ca3004ce</li></ul><h4>Assessment Confidence</h4><ul><li>Confirmed: interactive root access and sudo backdoor.</li><li>Unknown: whether /etc/shadow was exfiltrated, whether linper.sh downloaded or ran (auth.log omits command output), authorization of 203[.]101[.]190[.]9.</li></ul><p><strong>Why not dismissed as a false positive:</strong> A failure burst was followed by a successful root login and a new sudo account. Routine administration does not explain that sequence, and the source&#x27;s clean reputation did not change the behavior.</p><h4>Detection &amp; Tuning</h4><p>Custom lab rule, <code>status: experimental</code>.</p><pre class="rule" tabindex="0" aria-label="case-001-brutus-ssh.yml"><code># Lab rule, CASE-001. Sigma with correlation rules. Experimental: not tested against a live SIEM.
+# The pipeline must extract src_ip and hostname from auth.log for the group-by fields.
+title: SSH Failed Password
+id: 759831ca-063e-4e4d-b5ae-c7afe22fc4e7
+name: lab_ssh_failed_password
+status: experimental
+logsource:
+    product: linux
+    service: auth
+detection:
+    keywords:
+        - &#x27;Failed password for&#x27;
+    condition: keywords
+level: low
+---
+title: SSH Password Login Accepted for root
+id: 63446f2e-dfb5-417c-9c65-1d0f30055d4d
+name: lab_ssh_root_login
+status: experimental
+logsource:
+    product: linux
+    service: auth
+detection:
+    keywords:
+        - &#x27;Accepted password for root from&#x27;
+    condition: keywords
+level: low
+---
+title: Local User Created or Added to sudo
+id: 92c06583-1e60-47ca-ac2e-4a62abcd2c31
+name: lab_linux_account_change
+status: experimental
+logsource:
+    product: linux
+    service: auth
+detection:
+    keywords:
+        - &#x27;new user: name=&#x27;
+        - &quot;to group &#x27;sudo&#x27;&quot;
+    condition: keywords
+level: low
+---
+title: SSH Authentication Failure Burst
+id: 41901269-52a1-4104-b395-8d88bc229962
+name: lab_ssh_failure_burst
+status: experimental
+correlation:
+    type: event_count
+    rules:
+        - lab_ssh_failed_password
+    group-by:
+        - src_ip
+    timespan: 1m
+    condition:
+        gte: 10
+level: medium
+---
+title: SSH Failure Burst, root Login, then New Privileged Account
+id: 6b939b47-ad4f-47de-81b9-3714be8dc0cc
+status: experimental
+correlation:
+    type: temporal_ordered
+    rules:
+        - lab_ssh_failure_burst
+        - lab_ssh_root_login
+        - lab_linux_account_change
+    group-by:
+        - hostname
+    timespan: 10m
+falsepositives:
+    - Provisioning jobs that create accounts shortly after a noisy login period
+level: high</code></pre><p class="rule-actions"><button type="button" class="btn btn-secondary copy-rule">Copy Rule</button> <a class="btn btn-secondary" href="assets/detections/case-001-brutus-ssh.yml" download>Download Rule</a> <span class="rule-status" role="status"></span></p><p><strong>False-positive tuning:</strong> Backup or monitoring jobs with stale credentials can cause failure bursts. Exclude known management source addresses from the burst rule only, never from the full burst, root login and new account sequence.</p><h4>ATT&amp;CK Mapping</h4><ul class="map-list"><li><span class="map-name">Credential Access — Password Guessing</span> <span class="map-id">T1110.001</span></li><li><span class="map-name">Initial Access, Persistence, Privilege Escalation &amp; Stealth — Valid Local Accounts</span> <span class="map-id">T1078.003</span></li><li><span class="map-name">Persistence — Create Local Account</span> <span class="map-id">T1136.001</span></li><li><span class="map-name">Persistence &amp; Privilege Escalation — Add Account to Privileged Group</span> <span class="map-id">T1098.007</span></li><li><span class="map-name">Credential Access — Shadow File Access (Attempted)</span> <span class="map-id">T1003.008</span></li><li><span class="map-name">Command &amp; Control — Tool Download (Attempted)</span> <span class="map-id">T1105</span></li></ul><h4>Containment Actions</h4><p>Restrict SSH and block 65[.]2[.]161[.]68, disable cyberjunkie and remove from sudo, reset passwords, disable root and password SSH, hunt persistence (cron, systemd, profiles, authorized_keys).</p><h4>L2 Escalation Notes</h4><p>Escalated to L2 (simulated).</p><h4>What I&#x27;d Do Differently</h4><p>Set the analysis host to UTC, or note its offset, before parsing wtmp, and record where the parsing script came from along with its hash at the start.</p><h4>Scope &amp; Limitations</h4><ul><li>Host: ip-172-31-35-28 (AWS Linux Confluence server).</li><li>Window: 2024-03-06 06:31:31–06:39:38 UTC.</li><li>auth.log omits command output.</li><li>Case notes, IR-001 and walkthrough complete.</li></ul></div>
+            </details>
+          </article>
+          <article class="inv-card" id="card-danabot" data-short="DanaBot" data-cats="network" data-mitre="T1204.002 T1059.007 T1027 T1105 T1218.011 T1573 T1041" data-quals="T1204.002:likely|T1218.011:inferred|T1041:suspected" data-art="card-danabot.webp">
+            <div class="inv-inner">
+              <div class="inv-front">
+                <p class="inv-eyebrow">Network &amp; C2 Forensics</p>
+                <div class="inv-art"><svg class="rune" viewBox="0 0 120 120" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1"><circle cx="60" cy="60" r="52"/><circle cx="60" cy="60" r="38" stroke-dasharray="7 4"/><polygon points="60.0,24.0 96.0,60.0 60.0,96.0 24.0,60.0"/><polygon points="77.0,43.0 77.0,77.0 43.0,77.0 43.0,43.0"/><circle cx="60" cy="60" r="7"/></svg></div>
+                <h3 class="inv-name">DanaBot Loader &amp; Encrypted C2</h3>
+                <p class="inv-id">CASE-002 · DanaBot</p>
+                <p class="seal">CyberDefenders</p>
+                <div class="inv-foot">
+                <ul class="tech-chips" aria-label="Key techniques"><li>JavaScript Loader</li><li>Obfuscation</li><li>Encrypted C2</li><li class="more">+4 more</li></ul>
+                <button type="button" class="flip-btn" aria-label="Flip card: DanaBot Loader &amp; Encrypted C2">Flip</button>
+                </div>
+              </div>
+              <div class="inv-back">
+                <p class="inv-back-title">DanaBot Loader &amp; Encrypted C2</p>
+                <dl><div><dt>Signal</dt><dd>A web download delivered an obfuscated script that fetched a DLL, followed by encrypted traffic and an upload of about 923 KB.</dd></div><div><dt>Verdict</dt><dd>True Positive: DanaBot infection and active C2 confirmed. Escalated to L2 (simulated).</dd></div><div><dt>Key Tools</dt><dd>Wireshark, JavaScript deobfuscation, VirusTotal, AbuseIPDB</dd></div></dl>
+                <p class="map-head">MITRE ATT&amp;CK</p>
+                <ul class="map-list"><li><span class="map-name">Execution — Malicious File Execution (Likely)</span> <span class="map-id">T1204.002</span></li><li><span class="map-name">Execution — JavaScript Execution</span> <span class="map-id">T1059.007</span></li><li><span class="map-name">Stealth — Obfuscated Payload</span> <span class="map-id">T1027</span></li><li><span class="map-name">Command &amp; Control — Payload Download</span> <span class="map-id">T1105</span></li><li><span class="map-name">Stealth — Rundll32 Proxy Execution (Inferred)</span> <span class="map-id">T1218.011</span></li><li><span class="map-name">Command &amp; Control — Encrypted C2 Channel</span> <span class="map-id">T1573</span></li><li><span class="map-name">Exfiltration — Exfiltration Over C2 (Suspected)</span> <span class="map-id">T1041</span></li></ul>
+                <p class="back-actions"><button type="button" class="btn btn-primary open-report">View Incident Report</button><button type="button" class="btn btn-secondary unflip">Turn back</button></p>
+              </div>
+            </div>
+            <details class="report-src">
+              <summary>Incident Report: DanaBot Loader &amp; Encrypted C2</summary>
+              <div class="report-body"><p class="report-meta">CASE-002 (IR-002) · CyberDefenders · 24 Nov 2026 (IR-002 v1.0) · Network Forensics (PCAP)</p><h4>Executive Summary</h4><ul><li>True Positive: confirmed DanaBot infection and active C2 (High, lab convention; escalate to Critical if exfiltration is confirmed). Escalated to L2 (simulated).</li><li>Tools: Wireshark, JS deobfuscation, sha256sum, md5sum, VirusTotal, AbuseIPDB, Unit 42 Intel.</li></ul><h4>Attack Timeline (UTC)</h4><ul><li>16:25:54: DNS portfolio[.]serveirc[.]com → 62[.]173[.]142[.]148 and GET /login.php (Edge UA, it-IT), saved via Content-Disposition as allegato_708.js (5,558 B)</li><li>16:26:50: SmartScreen check</li><li>16:26:55–58: GET /resources.dll from soundata[.]top (Cloudflare, MSIE 7.0 XMLHTTP UA), 11,922,432 B PE32 DLL exporting start</li><li>16:28:20: SYN/RST to 62[.]173[.]146[.]41:443</li><li>16:28:30–50: ~923 KB uploaded to 195[.]133[.]88[.]98:443 (plus ~6 min check-ins at 16:34, 16:40, 16:47)</li><li>16:28:34–16:50:17: long session to 91[.]201[.]67[.]85:443</li></ul><h4>Indicators of Compromise</h4><ul><li>portfolio[.]serveirc[.]com, 62[.]173[.]142[.]148 (AS34300, RU; VirusTotal 1/92, AbuseIPDB 0% at Nov 2026 lookup)</li><li>soundata[.]top (block the domain; shared Cloudflare IP)</li><li>C2 IPs: 195[.]133[.]88[.]98, 91[.]201[.]67[.]85, 62[.]173[.]146[.]41 (Unit 42 DanaBot C2)</li><li>allegato_708.js SHA-256: 847b4ad9...476c4268</li><li>resources.dll SHA-256: 2597322a...934cee0e (MD5 e758e071...b0ffeebe)</li></ul><h4>Evidence &amp; Hashes</h4><p>205-DanaBot.pcap SHA-256 d7624c8b...8915b512; exported payloads analyzed statically only.</p><h4>Assessment Confidence</h4><ul><li>Confirmed: delivery, DLL download and active non-TLS C2.</li><li>Inferred: wscript.exe and rundll32.exe, from the deobfuscated script (no host logs).</li><li>Unknown: content of the encrypted 923 KB upload, logged-in user, lure delivery vector.</li></ul><p><strong>Why not dismissed as a false positive:</strong> An obfuscated script fetched a DLL, and the host then held non-TLS sessions on port 443 to addresses that Unit 42 lists as DanaBot C2.</p><h4>Detection &amp; Tuning</h4><p>Custom lab rule, <code>status: experimental</code>.</p><pre class="rule" tabindex="0" aria-label="case-002-danabot-c2.rules"><code># Lab rules, CASE-002. Suricata 6 or later. Experimental: not validated with a Suricata engine.
+# These contain live (not defanged) indicators from the capture. Indicators age: review before use.
+alert http $HOME_NET any -&gt; $EXTERNAL_NET any (msg:&quot;LAB CASE-002 DanaBot delivery request for login.php&quot;; flow:established,to_server; http.method; content:&quot;GET&quot;; http.host; content:&quot;portfolio.serveirc.com&quot;; http.uri; content:&quot;/login.php&quot;; classtype:trojan-activity; sid:9000001; rev:1; metadata:status experimental;)
+alert http $EXTERNAL_NET any -&gt; $HOME_NET any (msg:&quot;LAB CASE-002 JavaScript file delivered as attachment by HTTP response&quot;; flow:established,to_client; http.header; content:&quot;Content-Disposition&quot;; nocase; content:&quot;attachment&quot;; nocase; distance:0; content:&quot;.js&quot;; nocase; distance:0; within:100; classtype:bad-unknown; sid:9000002; rev:1; metadata:status experimental;)
+alert http $HOME_NET any -&gt; $EXTERNAL_NET any (msg:&quot;LAB CASE-002 DanaBot DLL request with legacy MSIE 7.0 user agent&quot;; flow:established,to_server; http.uri; content:&quot;/resources.dll&quot;; http.host; content:&quot;soundata.top&quot;; http.user_agent; content:&quot;MSIE 7.0&quot;; classtype:trojan-activity; sid:9000003; rev:1; metadata:status experimental;)
+alert tcp $HOME_NET any -&gt; [195.133.88.98,91.201.67.85,62.173.146.41] 443 (msg:&quot;LAB CASE-002 Non-TLS session on 443 to DanaBot C2 address&quot;; flow:established,to_server; app-layer-protocol:!tls; threshold:type limit, track by_src, count 1, seconds 300; classtype:trojan-activity; sid:9000004; rev:1; metadata:status experimental;)</code></pre><p class="rule-actions"><button type="button" class="btn btn-secondary copy-rule">Copy Rule</button> <a class="btn btn-secondary" href="assets/detections/case-002-danabot-c2.rules" download>Download Rule</a> <span class="rule-status" role="status"></span></p><p><strong>False-positive tuning:</strong> Some web applications legitimately serve .js attachments (rule 9000002). Suppress it for known internal and vendor download hosts, and review the address and domain rules as the indicators age.</p><h4>ATT&amp;CK Mapping</h4><ul class="map-list"><li><span class="map-name">Execution — Malicious File Execution (Likely)</span> <span class="map-id">T1204.002</span></li><li><span class="map-name">Execution — JavaScript Execution</span> <span class="map-id">T1059.007</span></li><li><span class="map-name">Stealth — Obfuscated Payload</span> <span class="map-id">T1027</span></li><li><span class="map-name">Command &amp; Control — Payload Download</span> <span class="map-id">T1105</span></li><li><span class="map-name">Stealth — Rundll32 Proxy Execution (Inferred)</span> <span class="map-id">T1218.011</span></li><li><span class="map-name">Command &amp; Control — Encrypted C2 Channel</span> <span class="map-id">T1573</span></li><li><span class="map-name">Exfiltration — Exfiltration Over C2 (Suspected)</span> <span class="map-id">T1041</span></li></ul><h4>Containment Actions</h4><p>Isolate the host, block domains and C2 IPs, reset credentials and sessions, hunt %TEMP% DLL, wscript and rundll32 activity across the fleet, reimage.</p><h4>L2 Escalation Notes</h4><p>Escalated to L2 (simulated).</p><h4>What I&#x27;d Do Differently</h4><p>Correlate the capture with endpoint logs, so that wscript.exe and rundll32.exe execution is confirmed instead of inferred from the script.</p><h4>Scope &amp; Limitations</h4><ul><li>Host: DESKTOP-UR3S9N8 (10.2.14.101, MAC 00:0e:0c:b9:f8:6d).</li><li>Window: 2024-02-14 16:25:54–16:50:17 UTC (13,900 packets, 24m 23s; UTC verified via HTTP Date GMT header).</li><li>No host logs.</li><li>Case notes, IR-002 and walkthrough complete.</li></ul></div>
+            </details>
+          </article>
+          <article class="inv-card" id="card-sysmon" data-short="UAC Bypass" data-cats="windows" data-mitre="T1548.002 T1059.001 T1059.003 T1003 T1550.002 T1105" data-quals="T1003:tool run; dump unobserved|T1550.002:inferred" data-art="card-sysmon.webp">
+            <div class="inv-inner">
+              <div class="inv-front">
+                <p class="inv-eyebrow">Endpoint Log Analysis</p>
+                <div class="inv-art"><svg class="rune" viewBox="0 0 120 120" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1"><circle cx="60" cy="60" r="52"/><circle cx="60" cy="60" r="38" stroke-dasharray="8 4"/><polygon points="60.0,24.0 94.2,48.9 81.2,89.1 38.8,89.1 25.8,48.9"/><polygon points="74.1,40.6 82.8,67.4 60.0,84.0 37.2,67.4 45.9,40.6"/><circle cx="60" cy="60" r="7"/></svg></div>
+                <h3 class="inv-name">UAC Bypass &amp; Credential Tooling</h3>
+                <p class="inv-id">CASE-003 · Sysmon Log Analysis</p>
+                <p class="seal">LetsDefend</p>
+                <div class="inv-foot">
+                <ul class="tech-chips" aria-label="Key techniques"><li>UAC Bypass</li><li>PowerShell</li><li>Credential-Theft Tooling</li><li class="more">+3 more</li></ul>
+                <button type="button" class="flip-btn" aria-label="Flip card: UAC Bypass &amp; Credential Tooling">Flip</button>
+                </div>
+              </div>
+              <div class="inv-back">
+                <p class="inv-back-title">UAC Bypass &amp; Credential Tooling</p>
+                <dl><div><dt>Signal</dt><dd>A disguised executable bypassed UAC, ran Mimikatz and launched a hidden second-stage program.</dd></div><div><dt>Verdict</dt><dd>True Positive: UAC bypass, credential tooling and second stage confirmed. Escalated to L2 (simulated).</dd></div><div><dt>Key Tools</dt><dd>Windows Event Viewer, Sysmon logs, MITRE ATT&amp;CK</dd></div></dl>
+                <p class="map-head">MITRE ATT&amp;CK</p>
+                <ul class="map-list"><li><span class="map-name">Privilege Escalation — UAC Bypass</span> <span class="map-id">T1548.002</span></li><li><span class="map-name">Execution — PowerShell Execution</span> <span class="map-id">T1059.001</span></li><li><span class="map-name">Execution — Windows Command Shell</span> <span class="map-id">T1059.003</span></li><li><span class="map-name">Credential Access — Credential Dumping Tooling (Tool Run; Dump Unobserved)</span> <span class="map-id">T1003</span></li><li><span class="map-name">Lateral Movement — Pass the Hash (Inferred)</span> <span class="map-id">T1550.002</span></li><li><span class="map-name">Command &amp; Control — Second-Stage Download</span> <span class="map-id">T1105</span></li></ul>
+                <p class="back-actions"><button type="button" class="btn btn-primary open-report">View Incident Report</button><button type="button" class="btn btn-secondary unflip">Turn back</button></p>
+              </div>
+            </div>
+            <details class="report-src">
+              <summary>Incident Report: UAC Bypass &amp; Credential Tooling</summary>
+              <div class="report-body"><p class="report-meta">CASE-003 (IR-003) · LetsDefend · 27 Nov 2026 (IR-003 v1.0) · Windows Endpoint Logs (Sysmon)</p><h4>Executive Summary</h4><ul><li>True Positive: confirmed UAC bypass, credential-theft tooling and second-stage execution (High, lab convention). Escalated to L2 (simulated).</li><li>Tools: Windows Event Viewer, Sysmon Event IDs 1, 11, 13, Atomic Red Team, MITRE ATT&amp;CK.</li></ul><h4>Attack Timeline (UTC)</h4><ul><li>19:03:32: C:\Users\Gabr\Desktop\IDM.exe created (metadata: ApacheBench 2.2.14 / ab.exe, PID 1656, Medium integrity)</li><li>19:09:06.123: Sysmon ID 13 sets HKCU\Software\Classes\ms-settings\shell\open\command\(Default) to hidden PowerShell IEX reading sEpQhpkr</li><li>19:09:06: IDM.exe → cmd.exe /c fodhelper.exe → SysWOW64 powershell.exe (IntegrityLevel uncaptured)</li><li>Sysmon ID 11: IDM.exe drops C:\Users\Gabr\Downloads\mimikatz.exe</li><li>19:18:02.687: mimikatz.exe (PID 4988) spawns powershell.exe (PID 2176, High integrity, LogonId 0x6E2267 vs 0x383B2)</li><li>PowerShell downloads and launches hidden 012e382049b8...99dd93d1.exe from hxxp://10[.]0[.]0[.]10:8000</li><li>Repeated WerFault.exe follows</li></ul><h4>Indicators of Compromise</h4><ul><li>IDM.exe (Desktop)</li><li>mimikatz.exe (Downloads)</li><li>012e382049b8...99dd93d1.exe (Downloads)</li><li>HKCU\Software\Classes\ms-settings\shell\open\command\sEpQhpkr</li><li>hxxp://10[.]0[.]0[.]10:8000 (internal source, owner unknown)</li></ul><h4>Evidence &amp; Hashes</h4><p>Hashes were not recorded in the sandbox.</p><h4>Assessment Confidence</h4><ul><li>Confirmed: process chain, registry hijack, file drops, elevated child and 2nd-stage launch.</li><li>Unknown: arrival vector of IDM.exe, whether Mimikatz dumped or passed hashes (no LSASS Event ID 10 or Security log), 2nd-stage behavior, network activity.</li></ul><p><strong>Why not dismissed as a false positive:</strong> An ms-settings registry hijack, then fodhelper.exe, Mimikatz run from Downloads and a hidden second-stage download is not normal software behavior, whatever the executable&#x27;s metadata claims.</p><h4>Detection &amp; Tuning</h4><p>Custom lab rule, <code>status: experimental</code>.</p><pre class="rule" tabindex="0" aria-label="case-003-sysmon-uac-bypass.yml"><code># Lab rules, CASE-003. Sigma over Sysmon events. Experimental.
+title: ms-settings Shell Open Command Registry Hijack
+id: bee30044-daab-4999-9aa2-683dd97e69d8
+status: experimental
+logsource:
+    product: windows
+    category: registry_set
+detection:
+    selection:
+        TargetObject|contains: &#x27;\ms-settings\shell\open\command&#x27;
+    condition: selection
+falsepositives:
+    - Rare software that rewrites the ms-settings handler
+level: high
+---
+title: Shell Spawned by fodhelper.exe
+id: 75e8e5bb-709c-4d7b-a608-650be8631b24
+status: experimental
+logsource:
+    product: windows
+    category: process_creation
+detection:
+    selection:
+        ParentImage|endswith: &#x27;\fodhelper.exe&#x27;
+        Image|endswith:
+            - &#x27;\powershell.exe&#x27;
+            - &#x27;\cmd.exe&#x27;
+    condition: selection
+falsepositives:
+    - None expected; review any hit
+level: high</code></pre><p class="rule-actions"><button type="button" class="btn btn-secondary copy-rule">Copy Rule</button> <a class="btn btn-secondary" href="assets/detections/case-003-sysmon-uac-bypass.yml" download>Download Rule</a> <span class="rule-status" role="status"></span></p><p><strong>False-positive tuning:</strong> A few installers or configuration tools write under ms-settings. After review, exclude them by signed image path, not by registry path.</p><h4>ATT&amp;CK Mapping</h4><ul class="map-list"><li><span class="map-name">Privilege Escalation — UAC Bypass</span> <span class="map-id">T1548.002</span></li><li><span class="map-name">Execution — PowerShell Execution</span> <span class="map-id">T1059.001</span></li><li><span class="map-name">Execution — Windows Command Shell</span> <span class="map-id">T1059.003</span></li><li><span class="map-name">Credential Access — Credential Dumping Tooling (Tool Run; Dump Unobserved)</span> <span class="map-id">T1003</span></li><li><span class="map-name">Lateral Movement — Pass the Hash (Inferred)</span> <span class="map-id">T1550.002</span></li><li><span class="map-name">Command &amp; Control — Second-Stage Download</span> <span class="map-id">T1105</span></li></ul><h4>Containment Actions</h4><p>Isolate the host, reset Gabr and local or exposed accounts, collect disk, memory and hashes, review Sysmon IDs 3, 8 and 10, alert on ms-settings writes and fodhelper-spawned shells, harden UAC and application control.</p><h4>L2 Escalation Notes</h4><p>Escalated to L2 (simulated).</p><h4>What I&#x27;d Do Differently</h4><p>Preserve file hashes before the sandbox closes, and review Sysmon Event IDs 3, 8 and 10 for network activity, injection and LSASS access.</p><h4>Scope &amp; Limitations</h4><ul><li>Host: DESKTOP-0V6VB41.domain.local (Windows 10 build 19041, user Gabr).</li><li>Window: 2024-03-13 19:03:32–19:22:16 UTC (757 events; Event Viewer verified UTC).</li><li>Due to an unstable lab sandbox, analysis was cross-checked against a published community walkthrough and verified independently in Windows Event Viewer. Hashes were not recorded in the sandbox; Event IDs 3, 8 and 10 were not reviewed.</li><li>Case notes, IR-003 and walkthrough complete.</li></ul></div>
+            </details>
+          </article>
+          <article class="inv-card" id="card-psexec" data-short="PsExec" data-cats="network" data-mitre="T1021.002 T1078 T1570 T1569.002 S0029" data-quals="T1569.002:supported" data-art="card-psexec.webp">
+            <div class="inv-inner">
+              <div class="inv-front">
+                <p class="inv-eyebrow">Lateral Movement</p>
+                <div class="inv-art"><svg class="rune" viewBox="0 0 120 120" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1"><circle cx="60" cy="60" r="52"/><circle cx="60" cy="60" r="38" stroke-dasharray="9 4"/><polygon points="60.0,24.0 91.2,42.0 91.2,78.0 60.0,96.0 28.8,78.0 28.8,42.0"/><polygon points="72.0,39.2 84.0,60.0 72.0,80.8 48.0,80.8 36.0,60.0 48.0,39.2"/><circle cx="60" cy="60" r="7"/></svg></div>
+                <h3 class="inv-name">PsExec SMB Lateral Movement</h3>
+                <p class="inv-id">CASE-004 · PsExec Hunt</p>
+                <p class="seal">CyberDefenders</p>
+                <div class="inv-foot">
+                <ul class="tech-chips" aria-label="Key techniques"><li>SMB Admin Shares</li><li>Valid Accounts</li><li>Lateral Tool Transfer</li><li class="more">+2 more</li></ul>
+                <button type="button" class="flip-btn" aria-label="Flip card: PsExec SMB Lateral Movement">Flip</button>
+                </div>
+              </div>
+              <div class="inv-back">
+                <p class="inv-back-title">PsExec SMB Lateral Movement</p>
+                <dl><div><dt>Signal</dt><dd>One workstation used SMB admin shares to place the PsExec service on another. A second attempt failed to log on.</dd></div><div><dt>Verdict</dt><dd>True Positive: lateral movement confirmed. Escalated to L2 (simulated).</dd></div><div><dt>Key Tools</dt><dd>Wireshark: SMB filters, TCP streams, NTLM details</dd></div></dl>
+                <p class="map-head">MITRE ATT&amp;CK</p>
+                <ul class="map-list"><li><span class="map-name">Lateral Movement — SMB/Windows Admin Shares</span> <span class="map-id">T1021.002</span></li><li><span class="map-name">Initial Access, Persistence, Privilege Escalation &amp; Stealth — Valid Accounts</span> <span class="map-id">T1078</span></li><li><span class="map-name">Lateral Movement — Lateral Tool Transfer</span> <span class="map-id">T1570</span></li><li><span class="map-name">Execution — Remote Service Execution (Supported)</span> <span class="map-id">T1569.002</span></li><li><span class="map-name">Software — PsExec</span> <span class="map-id">S0029</span></li></ul>
+                <p class="back-actions"><button type="button" class="btn btn-primary open-report">View Incident Report</button><button type="button" class="btn btn-secondary unflip">Turn back</button></p>
+              </div>
+            </div>
+            <details class="report-src">
+              <summary>Incident Report: PsExec SMB Lateral Movement</summary>
+              <div class="report-body"><p class="report-meta">CASE-004 (IR-004) · CyberDefenders · 29 Nov 2026 (IR-004 v1.0) · Template v4.0 · TLP:CLEAR · Network Forensics (PCAP)</p><h4>Executive Summary</h4><ul><li>True Positive: lateral movement confirmed (High, lab convention; escalate to Critical if accounts are domain-wide or further hosts are reached). Escalated to L2 (simulated handover).</li><li>Detection: IDS alert (PsExec lateral movement); PCAP review.</li><li>Source: HR-PC (10.0.0.130).</li><li>Affected: SALES-PC (10.0.0.133) compromised; MARKETING-PC (10.0.0.131) targeted, logon failed.</li><li>Accounts: ssales (succeeded, local admin on SALES-PC); jdoe (failed).</li><li>Tools: Wireshark, Protocol Hierarchy, smb/smb2 filters, Follow TCP Stream, NTLMSSP details, MITRE ATT&amp;CK.</li></ul><h4>Attack Timeline (capture-relative)</h4><ul><li>39.7 s (frame 25): MARKETING-PC (10.0.0.131) host announcement baseline</li><li>283.377 s (frames 123–125): TCP HR-PC:49696 → SALES-PC:445 (tcp.stream eq 24)</li><li>283.378 s (frames 126–129): SMB Negotiate (SMB1 → SMB2)</li><li>283.409 s (frames 131–133): NTLMSSP_CHALLENGE SALES-PC; AUTH \ssales accepted (Session 0x0000300000000039)</li><li>283.412 s (frame 134): Tree Connect \\10.0.0.133\IPC$</li><li>283.413 s (frame 138): Tree Connect \\10.0.0.133\ADMIN$ (Tree ID 0x5)</li><li>283.416 s (frames 144–146): Create PSEXESVC.exe on ADMIN$; file transfer begins (146+)</li><li>502.788 s (frame 38151): 10.0.0.130 announces itself as HR-PC</li><li>534.413 s (frames 38506–38509): TCP HR-PC:49701 → MARKETING-PC:445 (tcp.stream eq 48; Negotiate frame 38509)</li><li>534.442 s (frames 38514–38515): NTLMSSP_CHALLENGE MARKETING-PC (Windows 10 build 19041); AUTH \jdoe</li><li>534.445 s (frames 38516–38517): STATUS_LOGON_FAILURE; HR-PC sends RST</li></ul><h4>Indicators of Compromise (internal lab assets)</h4><ul><li>10.0.0.130 / HR-PC (internal asset, not an external IOC)</li><li>ssales</li><li>jdoe</li><li>PSEXESVC.exe on \\10.0.0.133\ADMIN$ (C:\Windows; hash not recorded)</li><li>SMB2 TCP/445 Tree Connect pattern to IPC$ and ADMIN$</li></ul><h4>Evidence &amp; Hashes</h4><ul><li>Capture: psexec-hunt.pcapng (40,294 packets, ~8.7 MB; SMB2 93.5% / 37,686 packets inside 37,688 NetBIOS Session Service packets; DCE/RPC Service Control 142 packets).</li><li>PCAP SHA-256 not recorded.</li></ul><h4>Assessment Confidence</h4><ul><li>F-01: SMB sessions started only by HR-PC (High)</li><li>F-02: NTLM CHALLENGE names SALES-PC, Windows 10 build 19041, workgroup (High)</li><li>F-03: ssales auth accepted, empty domain (High on logon / Low on account type)</li><li>F-04: Tree Connect to IPC$ and ADMIN$ plus PSEXESVC.exe write, proving local admin rights (High)</li><li>F-05: 142 DCE/RPC Service Control packets, stream and service start unconfirmed (Medium)</li><li>F-06: jdoe failed logon to MARKETING-PC, STATUS_LOGON_FAILURE and RST (High)</li><li>Confirmed: activity from HR-PC, admin-level SMB logon to SALES-PC as ssales, PSEXESVC.exe written to ADMIN$, failed jdoe logon to MARKETING-PC.</li><li>Suspected: remote command execution on SALES-PC via the PsExec service; ssales and jdoe credentials stolen from HR-PC or elsewhere.</li><li>Unknown: initial compromise of HR-PC, credential source, commands run, data access, other affected hosts or accounts, absolute capture time.</li></ul><p><strong>Why not dismissed as a false positive:</strong> An ADMIN$ write of PSEXESVC.exe can be administration, but here the source was a user workstation, which then tried a second host with a different account and failed.</p><h4>Detection &amp; Tuning</h4><p>Custom lab rule, <code>status: experimental</code>.</p><pre class="rule" tabindex="0" aria-label="case-004-psexec-lateral.yml"><code># Lab rules, CASE-004. Experimental.
+# The case had network evidence only: these target the host events that the observed SMB activity should leave.
+#
+# SPL:  index=windows EventCode=7045 Service_Name=PSEXESVC
+# KQL:  Event | where EventID == 7045 and RenderedDescription has &quot;PSEXESVC&quot;
+title: PsExec Service Installed
+id: 24dbdf87-d805-4fd2-becc-c03c288c8958
+status: experimental
+logsource:
+    product: windows
+    service: system
+detection:
+    selection:
+        Provider_Name: &#x27;Service Control Manager&#x27;
+        EventID: 7045
+        ServiceName: &#x27;PSEXESVC&#x27;
+    condition: selection
+falsepositives:
+    - Approved administration with PsExec
+level: medium
+---
+title: PSEXESVC.exe Written to an ADMIN$ Share
+id: a92d980d-0476-4510-abcb-fb4a6577b248
+status: experimental
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        EventID: 5145
+        ShareName|endswith: &#x27;\ADMIN$&#x27;
+        RelativeTargetName|endswith: &#x27;PSEXESVC.exe&#x27;
+    condition: selection
+falsepositives:
+    - Approved administration with PsExec
+level: high</code></pre><p class="rule-actions"><button type="button" class="btn btn-secondary copy-rule">Copy Rule</button> <a class="btn btn-secondary" href="assets/detections/case-004-psexec-lateral.yml" download>Download Rule</a> <span class="rule-status" role="status"></span></p><p><strong>False-positive tuning:</strong> IT administrators use PsExec. Exclude approved admin jump hosts and service accounts by source host and account together, never by service name alone.</p><h4>ATT&amp;CK Mapping</h4><ul class="map-list"><li><span class="map-name">Lateral Movement — SMB/Windows Admin Shares</span> <span class="map-id">T1021.002</span></li><li><span class="map-name">Initial Access, Persistence, Privilege Escalation &amp; Stealth — Valid Accounts</span> <span class="map-id">T1078</span></li><li><span class="map-name">Lateral Movement — Lateral Tool Transfer</span> <span class="map-id">T1570</span></li><li><span class="map-name">Execution — Remote Service Execution (Supported)</span> <span class="map-id">T1569.002</span></li><li><span class="map-name">Software — PsExec</span> <span class="map-id">S0029</span></li></ul><h4>Containment Actions</h4><ol><li>Isolate HR-PC and SALES-PC; block workstation-to-workstation SMB (TCP 445) from HR-PC.</li><li>Disable and reset ssales and jdoe from a clean device; audit where else they hold admin rights.</li><li>Host forensics on SALES-PC: System Event ID 7045 (PSEXESVC install), Security 4624/4672 for ssales, C:\Windows\PSEXESVC.exe, process history; investigate the initial compromise on HR-PC.</li><li>Scope: hunt SMB ADMIN$/IPC$ connections from HR-PC and PSEXESVC installs fleetwide.</li><li>Harden: enforce LAPS (unique local admin passwords), restrict lateral SMB, alert on PSEXESVC creation and ADMIN$ writes.</li></ol><h4>L2 Escalation Notes</h4><ul><li>Escalated because containment and host forensics exceed L1 scope.</li><li>Decisions needed: approve isolation of HR-PC and SALES-PC, account reset scope, forensic triage vs. reimage.</li><li>Open questions: how HR-PC was compromised, how the ssales and jdoe passwords were obtained, what ran through PsExec on SALES-PC, and whether ssales or jdoe are used elsewhere.</li></ul><h4>What I&#x27;d Do Differently</h4><p>Open Statistics, then Capture File Properties, first, to record the PCAP SHA-256 and absolute timestamps before analysis.</p><h4>Scope &amp; Limitations</h4><ul><li>Window: 283.4 s–534.4 s capture-relative (absolute time and PCAP SHA-256 not recorded).</li><li>Corrected two gaps in the official walkthrough: in the NTLM Host field, HR-PC is the client workstation, not the owner of ssales; frame 38515 reveals a second account, jdoe, that the official walkthrough omits.</li><li>The smb filter matched SMB1 Negotiate packets only (use smb2, or smb || smb2, for full sessions).</li><li>Network evidence only; no host logs; PsExec pipe contents not reviewed. The walkthrough referenced official CyberDefenders screenshots, which are not republished here.</li><li>PCAP SHA-256 and absolute timestamp not recorded (next step: check Statistics → Capture File Properties first).</li><li>T1110 (Brute Force) was considered and not mapped: only one failed logon was seen.</li><li>Case notes, IR-004 and walkthrough complete.</li></ul></div>
+            </details>
+          </article>
+        </div>
+        <dialog class="report" id="report" aria-labelledby="report-title" data-lenis-prevent>
+          <div class="report-head"><div><p class="report-kicker">Incident Report</p><h3 id="report-title">Case</h3></div><button type="button" class="btn btn-secondary" id="report-close">Close (Esc)</button><nav class="report-jump" aria-label="Jump to report section"><button type="button" data-jump="Executive Summary">Summary</button><button type="button" data-jump="Attack Timeline">Timeline</button><button type="button" data-jump="Indicators of Compromise">IOCs</button><button type="button" data-jump="Detection">Detection</button><button type="button" data-jump="Containment Actions">Containment</button></nav></div>
+          <div id="report-content"></div>
+        </dialog>
+      </div>
+    </section>
+    <!-- DECK:END -->
+
+    <!-- ===== ATT&amp;CK COVERAGE ===== -->
+    <!-- ATTACK:START (generated by build_deck.py) -->
+    <section id="attack-map" class="section" aria-labelledby="attack-map-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label" aria-hidden="true">04</span>
+          <h2 id="attack-map-title" class="section-title">MITRE ATT&amp;CK Coverage</h2>
+          <p class="section-subtitle">Observed across lab investigations, SOAR home lab, and DFIR CTF (ATT&amp;CK v20.1).</p>
+        </header>
+        <div class="swim-top">
+          <p class="swim-summary">31 Techniques · 10 Tactics</p>
+          <div class="swim-filters" role="group" aria-label="Highlight by source"><button type="button" class="filter" data-source="all" aria-pressed="true">All</button><button type="button" class="filter" data-source="brutus" aria-pressed="false">Brutus</button><button type="button" class="filter" data-source="danabot" aria-pressed="false">DanaBot</button><button type="button" class="filter" data-source="sysmon" aria-pressed="false">Sysmon</button><button type="button" class="filter" data-source="psexec" aria-pressed="false">PsExec</button><button type="button" class="filter" data-source="soar" aria-pressed="false">SOAR Lab</button><button type="button" class="filter" data-source="dfir" aria-pressed="false">DFIR CTF</button></div>
+        </div>
+        <div class="swim">
+          <div class="swim-row" role="group" aria-label="Initial Access, 3 techniques">
+            <div class="swim-label"><h3>Initial Access</h3><span class="swim-count" aria-hidden="true">3</span><svg class="swim-bar" viewBox="0 0 54 4" aria-hidden="true" focusable="false"><rect x="0" y="0" width="7" height="4" rx="1" class="on"/><rect x="9" y="0" width="7" height="4" rx="1" class="on"/><rect x="18" y="0" width="7" height="4" rx="1" class="on"/><rect x="27" y="0" width="7" height="4" rx="1" class="off"/><rect x="36" y="0" width="7" height="4" rx="1" class="off"/><rect x="45" y="0" width="7" height="4" rx="1" class="off"/></svg></div>
+            <div class="swim-pills"><button type="button" class="tq" aria-pressed="false" data-tech="T1566" data-sources="dfir" data-quals="" data-hints="dfir:Lab 02" data-tactics="Initial Access (TA0001)" data-event="" data-rel="" data-detail="Phishing investigation scenario."><span class="tq-name">Phishing</span></button><button type="button" class="tq" aria-pressed="false" data-tech="T1078" data-sources="psexec soar" data-quals="" data-hints="psexec:PCAP|soar:Windows event log" data-tactics="Initial Access (TA0001), Persistence (TA0003), Privilege Escalation (TA0004), Stealth (TA0005)" data-event="4624" data-rel="Sub-techniques: Valid Local Accounts (Brutus)." data-detail="Use of a legitimate account to log on."><span class="tq-name">Valid Accounts</span><span class="tq-n" aria-label="2 sources">2</span></button><button type="button" class="tq" aria-pressed="false" data-tech="T1078.003" data-sources="brutus" data-quals="" data-hints="brutus:auth.log, wtmp" data-tactics="Initial Access (TA0001), Persistence (TA0003), Privilege Escalation (TA0004), Stealth (TA0005)" data-event="" data-rel="Parent technique: Valid Accounts (PsExec, SOAR Lab)." data-detail="Root session opened after the brute force."><span class="tq-name">Valid Local Accounts</span></button></div>
+          </div>
+          <div class="swim-row" role="group" aria-label="Execution, 6 techniques">
+            <div class="swim-label"><h3>Execution</h3><span class="swim-count" aria-hidden="true">6</span><svg class="swim-bar" viewBox="0 0 54 4" aria-hidden="true" focusable="false"><rect x="0" y="0" width="7" height="4" rx="1" class="on"/><rect x="9" y="0" width="7" height="4" rx="1" class="on"/><rect x="18" y="0" width="7" height="4" rx="1" class="on"/><rect x="27" y="0" width="7" height="4" rx="1" class="on"/><rect x="36" y="0" width="7" height="4" rx="1" class="on"/><rect x="45" y="0" width="7" height="4" rx="1" class="on"/></svg></div>
+            <div class="swim-pills"><button type="button" class="tq tq-soft" aria-pressed="false" data-tech="T1204.002" data-sources="danabot" data-quals="danabot:Likely" data-hints="danabot:PCAP" data-tactics="Execution (TA0002)" data-event="" data-rel="" data-detail="A downloaded JavaScript file was likely run by the user."><span class="tq-name">Malicious File</span></button><button type="button" class="tq" aria-pressed="false" data-tech="T1059" data-sources="soar" data-quals="" data-hints="soar:Windows event log" data-tactics="Execution (TA0002)" data-event="4688" data-rel="Sub-techniques: PowerShell (Sysmon, DFIR CTF); Windows Command Shell (Sysmon); JavaScript (DanaBot)." data-detail="Process creation events."><span class="tq-name">Command &amp; Scripting</span></button><button type="button" class="tq" aria-pressed="false" data-tech="T1059.001" data-sources="sysmon dfir" data-quals="" data-hints="sysmon:Sysmon|dfir:Lab 02" data-tactics="Execution (TA0002)" data-event="" data-rel="Parent technique: Command &amp; Scripting (SOAR Lab)." data-detail="PowerShell used to run or download code."><span class="tq-name">PowerShell</span><span class="tq-n" aria-label="2 sources">2</span></button><button type="button" class="tq" aria-pressed="false" data-tech="T1059.003" data-sources="sysmon" data-quals="" data-hints="sysmon:Sysmon" data-tactics="Execution (TA0002)" data-event="" data-rel="Parent technique: Command &amp; Scripting (SOAR Lab)." data-detail="cmd.exe launched fodhelper.exe."><span class="tq-name">Windows Command Shell</span></button><button type="button" class="tq" aria-pressed="false" data-tech="T1059.007" data-sources="danabot" data-quals="" data-hints="danabot:PCAP" data-tactics="Execution (TA0002)" data-event="" data-rel="Parent technique: Command &amp; Scripting (SOAR Lab)." data-detail="Obfuscated JavaScript loader."><span class="tq-name">JavaScript</span></button><button type="button" class="tq tq-soft" aria-pressed="false" data-tech="T1569.002" data-sources="psexec" data-quals="psexec:Supported" data-hints="psexec:PCAP" data-tactics="Execution (TA0002)" data-event="" data-rel="" data-detail="PsExec service pattern over SMB; execution not confirmed."><span class="tq-name">Remote Service Execution</span></button></div>
+          </div>
+          <div class="swim-row" role="group" aria-label="Persistence, 4 techniques">
+            <div class="swim-label"><h3>Persistence</h3><span class="swim-count" aria-hidden="true">4</span><svg class="swim-bar" viewBox="0 0 54 4" aria-hidden="true" focusable="false"><rect x="0" y="0" width="7" height="4" rx="1" class="on"/><rect x="9" y="0" width="7" height="4" rx="1" class="on"/><rect x="18" y="0" width="7" height="4" rx="1" class="on"/><rect x="27" y="0" width="7" height="4" rx="1" class="on"/><rect x="36" y="0" width="7" height="4" rx="1" class="off"/><rect x="45" y="0" width="7" height="4" rx="1" class="off"/></svg></div>
+            <div class="swim-pills"><button type="button" class="tq" aria-pressed="false" data-tech="T1053.005" data-sources="soar dfir" data-quals="" data-hints="soar:Windows event log|dfir:Lab 02" data-tactics="Execution (TA0002), Persistence (TA0003), Privilege Escalation (TA0004)" data-event="4698" data-rel="" data-detail="Scheduled task creation."><span class="tq-name">Scheduled Task</span><span class="tq-n" aria-label="2 sources">2</span></button><button type="button" class="tq" aria-pressed="false" data-tech="T1136.001" data-sources="brutus soar" data-quals="" data-hints="brutus:auth.log|soar:Windows event log" data-tactics="Persistence (TA0003)" data-event="4720" data-rel="" data-detail="A new local account was created."><span class="tq-name">Create Local Account</span><span class="tq-n" aria-label="2 sources">2</span></button><button type="button" class="tq" aria-pressed="false" data-tech="T1098.007" data-sources="brutus" data-quals="" data-hints="brutus:auth.log" data-tactics="Persistence (TA0003), Privilege Escalation (TA0004)" data-event="" data-rel="" data-detail="The new account was added to sudo."><span class="tq-name">Add to Privileged Group</span></button><button type="button" class="tq" aria-pressed="false" data-tech="T1547.001" data-sources="dfir" data-quals="" data-hints="dfir:Lab 05" data-tactics="Persistence (TA0003), Privilege Escalation (TA0004)" data-event="" data-rel="" data-detail="Registry Run key and startup persistence."><span class="tq-name">Run Keys / Startup Folder</span></button></div>
+          </div>
+          <div class="swim-row" role="group" aria-label="Privilege Escalation, 2 techniques">
+            <div class="swim-label"><h3>Privilege Escalation</h3><span class="swim-count" aria-hidden="true">2</span><svg class="swim-bar" viewBox="0 0 54 4" aria-hidden="true" focusable="false"><rect x="0" y="0" width="7" height="4" rx="1" class="on"/><rect x="9" y="0" width="7" height="4" rx="1" class="on"/><rect x="18" y="0" width="7" height="4" rx="1" class="off"/><rect x="27" y="0" width="7" height="4" rx="1" class="off"/><rect x="36" y="0" width="7" height="4" rx="1" class="off"/><rect x="45" y="0" width="7" height="4" rx="1" class="off"/></svg></div>
+            <div class="swim-pills"><button type="button" class="tq" aria-pressed="false" data-tech="T1548.002" data-sources="sysmon" data-quals="" data-hints="sysmon:Sysmon" data-tactics="Privilege Escalation (TA0004)" data-event="" data-rel="" data-detail="Registry hijack used with fodhelper.exe."><span class="tq-name">UAC Bypass</span></button><button type="button" class="tq" aria-pressed="false" data-tech="T1055" data-sources="dfir" data-quals="" data-hints="dfir:Lab 07" data-tactics="Privilege Escalation (TA0004), Stealth (TA0005)" data-event="" data-rel="" data-detail="Injected memory in a memory forensics scenario."><span class="tq-name">Process Injection</span></button></div>
+          </div>
+          <div class="swim-row" role="group" aria-label="Stealth, 4 techniques">
+            <div class="swim-label"><h3>Stealth</h3><span class="swim-count" aria-hidden="true">4</span><svg class="swim-bar" viewBox="0 0 54 4" aria-hidden="true" focusable="false"><rect x="0" y="0" width="7" height="4" rx="1" class="on"/><rect x="9" y="0" width="7" height="4" rx="1" class="on"/><rect x="18" y="0" width="7" height="4" rx="1" class="on"/><rect x="27" y="0" width="7" height="4" rx="1" class="on"/><rect x="36" y="0" width="7" height="4" rx="1" class="off"/><rect x="45" y="0" width="7" height="4" rx="1" class="off"/></svg></div>
+            <div class="swim-pills"><button type="button" class="tq" aria-pressed="false" data-tech="T1027" data-sources="danabot" data-quals="" data-hints="danabot:PCAP" data-tactics="Stealth (TA0005)" data-event="" data-rel="Sub-techniques: Steganography (DFIR CTF)." data-detail="Obfuscated JavaScript."><span class="tq-name">Obfuscated Payload</span></button><button type="button" class="tq" aria-pressed="false" data-tech="T1027.003" data-sources="dfir" data-quals="" data-hints="dfir:Lab 04" data-tactics="Stealth (TA0005)" data-event="" data-rel="Parent technique: Obfuscated Payload (DanaBot)." data-detail="Data hidden in image and audio files."><span class="tq-name">Steganography</span></button><button type="button" class="tq tq-soft" aria-pressed="false" data-tech="T1218.011" data-sources="danabot" data-quals="danabot:Inferred" data-hints="danabot:Script analysis" data-tactics="Stealth (TA0005)" data-event="" data-rel="" data-detail="Rundll32 launch read from the deobfuscated script."><span class="tq-name">Rundll32 Proxy Execution</span></button><button type="button" class="tq" aria-pressed="false" data-tech="T1070.004" data-sources="dfir" data-quals="" data-hints="dfir:Labs 01 and 09" data-tactics="Stealth (TA0005)" data-event="" data-rel="" data-detail="Recovering deleted files."><span class="tq-name">File Deletion</span></button></div>
+          </div>
+          <div class="swim-row" role="group" aria-label="Credential Access, 4 techniques">
+            <div class="swim-label"><h3>Credential Access</h3><span class="swim-count" aria-hidden="true">4</span><svg class="swim-bar" viewBox="0 0 54 4" aria-hidden="true" focusable="false"><rect x="0" y="0" width="7" height="4" rx="1" class="on"/><rect x="9" y="0" width="7" height="4" rx="1" class="on"/><rect x="18" y="0" width="7" height="4" rx="1" class="on"/><rect x="27" y="0" width="7" height="4" rx="1" class="on"/><rect x="36" y="0" width="7" height="4" rx="1" class="off"/><rect x="45" y="0" width="7" height="4" rx="1" class="off"/></svg></div>
+            <div class="swim-pills"><button type="button" class="tq" aria-pressed="false" data-tech="T1110" data-sources="soar" data-quals="" data-hints="soar:Windows event log" data-tactics="Credential Access (TA0006)" data-event="4625" data-rel="Sub-techniques: Password Guessing (Brutus)." data-detail="Failed logon events."><span class="tq-name">Brute Force</span></button><button type="button" class="tq" aria-pressed="false" data-tech="T1110.001" data-sources="brutus" data-quals="" data-hints="brutus:auth.log" data-tactics="Credential Access (TA0006)" data-event="" data-rel="Parent technique: Brute Force (SOAR Lab)." data-detail="48 failed SSH logins in about 11 seconds."><span class="tq-name">Password Guessing</span></button><button type="button" class="tq tq-soft" aria-pressed="false" data-tech="T1003" data-sources="sysmon" data-quals="sysmon:Dump unobserved" data-hints="sysmon:Sysmon" data-tactics="Credential Access (TA0006)" data-event="" data-rel="Sub-techniques: Shadow File Access (Brutus)." data-detail="Mimikatz was run; a dump was not observed."><span class="tq-name">Credential Dumping Tool</span></button><button type="button" class="tq tq-soft" aria-pressed="false" data-tech="T1003.008" data-sources="brutus" data-quals="brutus:Attempted" data-hints="brutus:auth.log" data-tactics="Credential Access (TA0006)" data-event="" data-rel="Parent technique: Credential Dumping Tool (Sysmon)." data-detail="Attempted read of the shadow file."><span class="tq-name">Shadow File Access</span></button></div>
+          </div>
+          <div class="swim-row" role="group" aria-label="Lateral Movement, 3 techniques">
+            <div class="swim-label"><h3>Lateral Movement</h3><span class="swim-count" aria-hidden="true">3</span><svg class="swim-bar" viewBox="0 0 54 4" aria-hidden="true" focusable="false"><rect x="0" y="0" width="7" height="4" rx="1" class="on"/><rect x="9" y="0" width="7" height="4" rx="1" class="on"/><rect x="18" y="0" width="7" height="4" rx="1" class="on"/><rect x="27" y="0" width="7" height="4" rx="1" class="off"/><rect x="36" y="0" width="7" height="4" rx="1" class="off"/><rect x="45" y="0" width="7" height="4" rx="1" class="off"/></svg></div>
+            <div class="swim-pills"><button type="button" class="tq" aria-pressed="false" data-tech="T1021.002" data-sources="psexec" data-quals="" data-hints="psexec:PCAP" data-tactics="Lateral Movement (TA0008)" data-event="" data-rel="" data-detail="Connections to IPC$ and ADMIN$."><span class="tq-name">SMB Admin Shares</span></button><button type="button" class="tq tq-soft" aria-pressed="false" data-tech="T1550.002" data-sources="sysmon" data-quals="sysmon:Inferred" data-hints="sysmon:Lab answer" data-tactics="Lateral Movement (TA0008)" data-event="" data-rel="" data-detail="The lab&#x27;s answer; not observed in the logs."><span class="tq-name">Pass the Hash</span></button><button type="button" class="tq" aria-pressed="false" data-tech="T1570" data-sources="psexec" data-quals="" data-hints="psexec:PCAP" data-tactics="Lateral Movement (TA0008)" data-event="" data-rel="" data-detail="PsExec service file written to an admin share."><span class="tq-name">Lateral Tool Transfer</span></button></div>
+          </div>
+          <div class="swim-row" role="group" aria-label="Exfiltration, 2 techniques">
+            <div class="swim-label"><h3>Exfiltration</h3><span class="swim-count" aria-hidden="true">2</span><svg class="swim-bar" viewBox="0 0 54 4" aria-hidden="true" focusable="false"><rect x="0" y="0" width="7" height="4" rx="1" class="on"/><rect x="9" y="0" width="7" height="4" rx="1" class="on"/><rect x="18" y="0" width="7" height="4" rx="1" class="off"/><rect x="27" y="0" width="7" height="4" rx="1" class="off"/><rect x="36" y="0" width="7" height="4" rx="1" class="off"/><rect x="45" y="0" width="7" height="4" rx="1" class="off"/></svg></div>
+            <div class="swim-pills"><button type="button" class="tq tq-soft" aria-pressed="false" data-tech="T1041" data-sources="danabot" data-quals="danabot:Suspected" data-hints="danabot:PCAP" data-tactics="Exfiltration (TA0010)" data-event="" data-rel="" data-detail="About 923 KB uploaded over the C2 channel; content unknown."><span class="tq-name">Exfiltration Over C2</span></button><button type="button" class="tq" aria-pressed="false" data-tech="T1052.001" data-sources="dfir" data-quals="" data-hints="dfir:Lab 03" data-tactics="Exfiltration (TA0010)" data-event="" data-rel="" data-detail="Confidential files copied to a USB drive."><span class="tq-name">Exfiltration Over USB</span></button></div>
+          </div>
+          <div class="swim-row" role="group" aria-label="Command &amp; Control, 2 techniques">
+            <div class="swim-label"><h3>Command &amp; Control</h3><span class="swim-count" aria-hidden="true">2</span><svg class="swim-bar" viewBox="0 0 54 4" aria-hidden="true" focusable="false"><rect x="0" y="0" width="7" height="4" rx="1" class="on"/><rect x="9" y="0" width="7" height="4" rx="1" class="on"/><rect x="18" y="0" width="7" height="4" rx="1" class="off"/><rect x="27" y="0" width="7" height="4" rx="1" class="off"/><rect x="36" y="0" width="7" height="4" rx="1" class="off"/><rect x="45" y="0" width="7" height="4" rx="1" class="off"/></svg></div>
+            <div class="swim-pills"><button type="button" class="tq" aria-pressed="false" data-tech="T1105" data-sources="brutus danabot sysmon" data-quals="brutus:Attempted" data-hints="brutus:auth.log|danabot:PCAP|sysmon:Sysmon" data-tactics="Command &amp; Control (TA0011)" data-event="" data-rel="" data-detail="A tool or payload was fetched onto the host."><span class="tq-name">Tool Download</span><span class="tq-n" aria-label="3 sources">3</span></button><button type="button" class="tq" aria-pressed="false" data-tech="T1573" data-sources="danabot" data-quals="" data-hints="danabot:PCAP" data-tactics="Command &amp; Control (TA0011)" data-event="" data-rel="" data-detail="Non-TLS encrypted traffic on TCP/443."><span class="tq-name">Encrypted C2 Channel</span></button></div>
+          </div>
+          <div class="swim-row" role="group" aria-label="Impact, 1 techniques">
+            <div class="swim-label"><h3>Impact</h3><span class="swim-count" aria-hidden="true">1</span><svg class="swim-bar" viewBox="0 0 54 4" aria-hidden="true" focusable="false"><rect x="0" y="0" width="7" height="4" rx="1" class="on"/><rect x="9" y="0" width="7" height="4" rx="1" class="off"/><rect x="18" y="0" width="7" height="4" rx="1" class="off"/><rect x="27" y="0" width="7" height="4" rx="1" class="off"/><rect x="36" y="0" width="7" height="4" rx="1" class="off"/><rect x="45" y="0" width="7" height="4" rx="1" class="off"/></svg></div>
+            <div class="swim-pills"><button type="button" class="tq" aria-pressed="false" data-tech="T1498" data-sources="dfir" data-quals="" data-hints="dfir:Lab 06" data-tactics="Impact (TA0040)" data-event="" data-rel="" data-detail="SYN flood packet analysis."><span class="tq-name">Network Denial of Service</span></button></div>
+          </div>
+        </div>
+        <div class="swim-legend"><span>Dashed: attempted, inferred, or likely</span><span>Number: multiple sources</span><span class="swim-soft">Software / Tools Observed: <button type="button" class="tq" aria-pressed="false" data-tech="S0029" data-sources="psexec" data-quals="" data-hints="psexec:PsExec Hunt" data-tactics="Software" data-event="" data-rel="" data-detail="Software used for remote execution over SMB/admin shares."><span class="tq-name">PsExec</span></button></span></div>
+        <div class="attack-detail" id="attack-detail" aria-live="polite">
+          <p class="attack-detail-empty">Select a technique to see its ATT&amp;CK ID, tactics and sources.</p>
+          <div class="attack-detail-body" hidden>
+            <strong class="attack-detail-title"></strong>
+            <span class="attack-detail-meta"></span>
+            <span class="attack-detail-badge"></span>
+            <span class="attack-detail-logic"></span>
+            <span class="attack-detail-sources"></span>
+            <button type="button" id="attack-clear"><span aria-hidden="true">×</span> Clear</button>
+          </div>
+        </div>
+        <span hidden data-src="brutus" data-label="Brutus" data-target="card-brutus"></span><span hidden data-src="danabot" data-label="DanaBot" data-target="card-danabot"></span><span hidden data-src="sysmon" data-label="Sysmon" data-target="card-sysmon"></span><span hidden data-src="psexec" data-label="PsExec" data-target="card-psexec"></span><span hidden data-src="soar" data-label="SOAR Lab" data-target="proj-soar"></span><span hidden data-src="dfir" data-label="DFIR CTF" data-target="proj-dfir"></span>
+      </div>
+    </section>
+    <!-- ATTACK:END -->
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label" aria-hidden="true">05</span>
+          <h2 id="skills-title" class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">Five domains, each linked to related projects</p>
+        </header>
+        <nav class="domain-strip" aria-label="Skill domains"><a href="#skill-soc" class="domain-pill">SOC Operations &amp; Investigation</a><a href="#skill-siem" class="domain-pill">SIEM &amp; Log Analysis</a><a href="#skill-net" class="domain-pill">Network Monitoring &amp; PCAP Analysis</a><a href="#skill-dfir" class="domain-pill">Endpoint &amp; Digital Forensics</a><a href="#skill-soar" class="domain-pill">SOAR &amp; Automation</a></nav>
+        <div class="skills-grid">
+          <div class="skill-group" id="skill-soc">
+            <h3 class="skill-group-label">SOC Operations &amp; Investigation</h3>
+            <div class="skill-chips"><span class="chip">Alert Triage</span><span class="chip">Incident Investigation</span><span class="chip">True/False Positive Analysis</span><span class="chip">Log Correlation</span><span class="chip">IOC Enrichment (VirusTotal, AbuseIPDB)</span><span class="chip">MITRE ATT&amp;CK Mapping</span><span class="chip">Escalation</span><span class="chip">Incident Reporting</span></div>
+            <p class="skill-proof">Used in: <a href="work/soar-ir-automation.html">SOAR Automation Lab</a>, <a href="work/dfir-lab-suite.html">DFIR CTF Platform</a></p>
+          </div>
+          <div class="skill-group" id="skill-siem">
+            <h3 class="skill-group-label">SIEM &amp; Log Analysis</h3>
+            <div class="skill-chips"><span class="chip">Splunk</span><span class="chip">Wazuh</span><span class="chip">Windows &amp; Active Directory Event Logs</span><span class="chip">Sysmon</span><span class="chip">Linux auth.log &amp; syslog</span></div>
+            <p class="skill-proof">Used in: <a href="work/soar-ir-automation.html">SOAR Automation Lab</a>, <a href="work/dfir-lab-suite.html">DFIR CTF Platform</a></p>
+          </div>
+          <div class="skill-group" id="skill-net">
+            <h3 class="skill-group-label">Network Monitoring &amp; PCAP Analysis</h3>
+            <div class="skill-chips"><span class="chip">Wireshark</span><span class="chip">Suricata</span><span class="chip">Zeek</span><span class="chip">Nmap</span><span class="chip">SMB/DNS/HTTP Traffic Analysis</span><span class="chip">C2 Detection</span></div>
+            <p class="skill-proof">Used in: <a href="work/ai-l1-triage-nids.html">Hybrid NIDS &amp; AI Triage</a>, <a href="work/dfir-lab-suite.html">DFIR CTF Platform</a></p>
+          </div>
+          <div class="skill-group" id="skill-dfir">
+            <h3 class="skill-group-label">Endpoint &amp; Digital Forensics</h3>
+            <div class="skill-chips"><span class="chip">Autopsy</span><span class="chip">FTK Imager</span><span class="chip">Volatility</span><span class="chip">Registry Forensics</span><span class="chip">Memory Analysis</span><span class="chip">Evidence Handling</span></div>
+            <p class="skill-proof">Used in: <a href="work/dfir-lab-suite.html">DFIR CTF Platform</a></p>
+          </div>
+          <div class="skill-group" id="skill-soar">
+            <h3 class="skill-group-label">SOAR &amp; Automation</h3>
+            <div class="skill-chips"><span class="chip">Shuffle (SOAR)</span><span class="chip">n8n</span><span class="chip">DFIR-IRIS</span><span class="chip">Python</span><span class="chip">Bash</span><span class="chip">VirusTotal API</span></div>
+            <p class="skill-proof">Used in: <a href="work/soar-ir-automation.html">SOAR Automation Lab</a>, <a href="work/ai-l1-triage-nids.html">Hybrid NIDS &amp; AI Triage</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION &amp; CERTS ===== -->
+    <section id="education" class="section" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label" aria-hidden="true">06</span>
+          <h2 id="education-title" class="section-title">Certifications &amp; Education</h2>
+          <p class="section-subtitle">Industry credentials and formal education</p>
+        </header>
+        <div class="edu-grid">
+          <article class="edu-card cert-card">
+            <h3>CompTIA Security+ (SY0-701)</h3>
+
+            <p class="cert-verify"><a href="https://cp.certmetrics.com/CompTIA/en/public/verify/credential/7Y4BHRQ5TMQQQC5M" target="_blank" rel="noopener noreferrer" aria-label="Verify CompTIA Security+ credential (opens in a new tab)">Verify credential ↗</a></p>
+            <p class="edu-meta">Valid through Dec 2027</p>
+          </article>
+          <article class="edu-card cert-card">
+            <h3>Google Cybersecurity Professional Certificate</h3>
+            <p class="edu-meta">Coursera · 2024</p>
+          </article>
+          <article class="edu-card">
+            <h3>M.Tech, Artificial Intelligence &amp; Machine Learning</h3>
+            <p class="edu-meta">BITS Pilani (WILP) · Apr 2026 – Present</p>
+          </article>
+          <article class="edu-card">
+            <h3>B.E, Computer Science</h3>
+            <p class="edu-meta">Maharaja Institute of Technology, Mysore · Jul 2024 · GPA 7.2</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label" aria-hidden="true">07</span>
+          <h2 id="contact-title" class="section-title">Contact</h2>
+          <p class="section-subtitle">Open to IR / SOC roles · Mysore, Karnataka · Remote/Hybrid</p>
+          <p class="section-subtitle">Languages: Tamil, Kannada, English, Hindi</p>
+        </header>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <h3>Email</h3>
+            <button type="button" class="btn btn-secondary copy-email" data-email="abhiramtg506@gmail.com" aria-label="abhiramtg506@gmail.com, copy to clipboard">abhiramtg506@gmail.com</button>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="16" r="1"></circle>
+              </svg>
+            </div>
+            <h3>LinkedIn</h3>
+            <a href="https://linkedin.com/in/tgabhiram" target="_blank" rel="noopener noreferrer">linkedin.com/in/tgabhiram</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+            </div>
+            <h3>GitHub</h3>
+            <a href="https://github.com/ABRM2002" target="_blank" rel="noopener noreferrer">github.com/ABRM2002</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <h3>Location</h3>
+            <p>Mysore, Karnataka, India</p>
+            <small>Remote / Hybrid Friendly</small>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <line x1="10" y1="9" x2="8" y2="9"></line>
+              </svg>
+            </div>
+            <h3>Resume</h3>
+            <a href="assets/Abhiram_T_G_Resume.pdf" class="btn btn-secondary" download>Download PDF</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-social">
+        <a href="mailto:abhiramtg506@gmail.com" class="social-link" aria-label="Email">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </a>
+        <a href="https://linkedin.com/in/tgabhiram" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect x="2" y="9" width="4" height="12"></rect>
+            <circle cx="4" cy="16" r="1"></circle>
+          </svg>
+        </a>
+        <a href="https://github.com/ABRM2002" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+          </svg>
+        </a>
+      </div>
+      <p>&copy; 2026 Abhiram TG. No trackers or analytics.</p>
+      <p>SOC &amp; DFIR Analyst · Security Automation · AI-assisted triage</p>
+      <p><a href="https://github.com/ABRM2002/AbhiramTG.github.io" target="_blank" rel="noopener noreferrer">Repository</a> · <a href=".well-known/security.txt">security.txt</a></p>
     </div>
+  </footer>
 
-    <!-- Hacker Console Simulation for About -->
-    <div class="hacker-console">
-        <pre id="aboutConsole"></pre>
+  <!-- Command palette (⌘K) -->
+  <div id="cmd-palette" data-lenis-prevent class="cmd-palette" role="dialog" aria-modal="false" aria-label="Command palette" inert>
+    <div class="cmd-inner">
+      <label for="cmd-input" class="visually-hidden">Command search</label>
+      <input id="cmd-input" class="cmd-input" type="search" autocomplete="off" placeholder="Type a command…" aria-autocomplete="list" aria-controls="cmd-results" aria-expanded="false">
+      <div id="cmd-results" class="cmd-results" role="listbox"></div>
+      <div class="cmd-foot"><span>↑↓ navigate</span><span>Enter run</span><span>Esc close</span></div>
     </div>
-</section>
-        
+  </div>
 
-        <!-- Skills Section -->
-        <section id="skills" class="section">
-            <div class="section-container">
-                <div class="section-header">
-                    <h2 class="section-title">Technical Expertise</h2>
-                    <p class="section-subtitle">
-                        Comprehensive skill set spanning security operations, threat detection, and incident response
-                    </p>
-                </div>
-                
-                <div class="skills-grid">
-                    <div class="skill-category">
-                        <div class="skill-header">
-                            <div class="skill-icon">
-                                <i class="fas fa-shield-alt"></i>
-                            </div>
-                            <h3>SIEM & Monitoring</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span class="tag">Splunk</span>
-                            <span class="tag">Wazuh</span>
-                        </div>
-                    </div>
-                    
-                    <div class="skill-category">
-                        <div class="skill-header">
-                            <div class="skill-icon">
-                                <i class="fas fa-search"></i>
-                            </div>
-                            <h3>Threat Detection & EDR</h3>
-                        </div>
-                        <div class="skill-tags">
-                           
-                            
-                            <span class="tag">Zeek/Suricata</span>
-                            <span class="tag">Snort IDS</span>
-                            
-                            
-                        </div>
-                    </div>
-                    
-                    <div class="skill-category">
-                        <div class="skill-header">
-                            <div class="skill-icon">
-                                <i class="fas fa-bug"></i>
-                            </div>
-                            <h3>Penetration Testing</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span class="tag">Burp Suite</span>
-                            <span class="tag">OWASP ZAP</span>
-                            <span class="tag">Metasploit</span>
-                            <span class="tag">Nmap</span>
-                            <span class="tag">Wireshark</span>
-                        </div>
-                    </div>
-                    
-                    <div class="skill-category">
-                        <div class="skill-header">
-                            <div class="skill-icon">
-                                <i class="fas fa-code"></i>
-                            </div>
-                            <h3>Programming & Scripting</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">Bash</span>
-                            
-                        </div>
-                    </div>
-                    
-                    <div class="skill-category">
-                        <div class="skill-header">
-                            <div class="skill-icon">
-                                <i class="fas fa-desktop"></i>
-                            </div>
-                            <h3>Operating Systems</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span class="tag">Linux</span>
-                            <span class="tag">Kali Linux</span>
-                            <span class="tag">Ubuntu</span>
-                            <span class="tag">Windows</span>
-                        </div>
-                    </div>
-                    
-                    <div class="skill-category">
-                        <div class="skill-header">
-                            <div class="skill-icon">
-                                <i class="fas fa-layer-group"></i>
-                            </div>
-                            <h3>Frameworks & Standards</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span class="tag">MITRE ATT&CK</span>
-                            <span class="tag">NIST CSF</span>
-                            <span class="tag">CIS Controls</span>
-                            <span class="tag">OWASP</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <!-- Toast container -->
+  <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
 
-        <!-- Experience Section -->
-        <section id="experience" class="section">
-            <div class="section-container">
-                <div class="section-header">
-                    <h2 class="section-title">Professional Experience</h2>
-                    <p class="section-subtitle">
-                        Journey through cybersecurity roles focusing on SOC operations and threat detection
-                    </p>
-                </div>
-                
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-header">
-                            <div>
-                                <h3>Cyber Security Analyst</h3>
-                                <div class="company">CyberLancers Pvt Ltd (Cyberverse Foundation)</div>
-                            </div>
-                            <div class="duration">September 2025 - Present</div>
-                        </div>
-                        <ul>
-                            <li>Performing advanced SOC L1/L2 monitoring and triage operations</li>
-                            <li>Conducting threat hunting and hypothesis-driven investigations</li>
-                            <li>Implementing detection engineering and rule tuning for enhanced security posture</li>
-                            <li>Creating log enrichment, timelines, and evidence-driven reporting aligned to NIST CSF</li>
-                        </ul>
-                    </div>
-                    
-                    <div class="timeline-item">
-                        <div class="timeline-header">
-                            <div>
-                                <h3>SOC Trainee</h3>
-                                <div class="company">Cyberverse Foundation</div>
-                            </div>
-                            <div class="duration">February 2025 - August 2025</div>
-                        </div>
-                        <ul>
-                            <li>Performed initial triage of security incidents, categorizing and escalating to senior analysts</li>
-                            <li>Gained hands-on experience with SIEM backend configuration and custom dashboards creation</li>
-                            <li>Developed Python scripts using soc-faker for simulated security log generation</li>
-                            <li>Configured custom decoders and rules within SIEM for accurate parsing and alerting</li>
-                            <li>Contributed to SIEM functionality testing, focusing on improving alert fidelity</li>
-                            <li>Developed comprehensive educational content on Kali Linux with lab exercises</li>
-                        </ul>
-                    </div>
-                    
-                    <div class="timeline-item">
-                        <div class="timeline-header">
-                            <div>
-                                <h3>Cyber Security Intern</h3>
-                                <div class="company">Future Interns</div>
-                            </div>
-                            <div class="duration">January 2025 - February 2025</div>
-                        </div>
-                        <ul>
-                            <li>Performed Web Application Security Testing identifying SQL injection, XSS, and authentication flaws</li>
-                            <li>Built Password Strength Analyzer Tool using Python with comprehensive algorithm documentation</li>
-                            <li>Analyzed and responded to simulated cybersecurity incidents with detailed IR reports</li>
-                            <li>Utilized Splunk and Wireshark for incident analysis and evidence collection</li>
-                        </ul>
-                    </div>
-                    
-                    <div class="timeline-item">
-                        <div class="timeline-header">
-                            <div>
-                                <h3>IAM Developer - Virtual Experience</h3>
-                                <div class="company">Tata Consultancy Services (TCS) via Forage</div>
-                            </div>
-                            <div class="duration">June 2024 - July 2024</div>
-                        </div>
-                        <ul>
-                            <li>Completed job simulation involving Identity and Access Management (IAM)</li>
-                            <li>Acquired expertise in IAM principles and cybersecurity best practices</li>
-                            <li>Delivered comprehensive documentation showcasing technical communication skills</li>
-                            <li>Collaborated with Cybersecurity Consulting team on strategic business alignment</li>
-                        </ul>
-                    </div>
-                    
-                    <div class="timeline-item">
-                        <div class="timeline-header">
-                            <div>
-                                <h3>Cybersecurity Intern - Virtual Experience</h3>
-                                <div class="company">Commonwealth Bank via Forage</div>
-                            </div>
-                            <div class="duration">May 2024 - June 2024</div>
-                        </div>
-                        <ul>
-                            <li>Specialized in fraud detection and prevention for cybersecurity operations</li>
-                            <li>Developed Splunk dashboards for customer data analysis and fraud pattern detection</li>
-                            <li>Conducted penetration testing and provided comprehensive remediation recommendations</li>
-                            <li>Enhanced security awareness through infographics based on Australian Cybersecurity Centre guidance</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <!-- GSAP (self-hosted, version-pinned) -->
+  <script defer src="assets/vendor/gsap.min.js"></script>
+  <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="assets/vendor/lenis.min.js"></script>
 
-        <!-- Projects Section -->
-        <section id="projects" class="section">
-            <div class="section-container">
-                <div class="section-header">
-                    <h2 class="section-title">Security Projects</h2>
-                    <p class="section-subtitle">
-                        Hands-on cybersecurity projects demonstrating practical skills and technical expertise
-                    </p>
-                </div>
-                
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Basic Home Lab</h3>
-                            <div class="project-type">Lab Setup</div>
-                        </div>
-                        <p class="project-tech"><strong>Tools:</strong> VirtualBox, Kali Linux, Nmap, Metasploit, Splunk, Sysmon</p>
-                        <ul>
-                            <li>Built comprehensive virtual environment with Windows 10 target and Kali Linux attacker</li>
-                            <li>Configured both VMs for advanced malware analysis capabilities</li>
-                            <li>Implemented Splunk and Sysmon for comprehensive log collection and analysis</li>
-                            <li>Conducted malware creation using Meterpreter reverse shells with MSFvenom</li>
-                            <li>Successfully bypassed Windows real-time protection for penetration testing</li>
-                            <li>Detected and analyzed telemetry data in Splunk for effective threat detection</li>
-                        </ul>
-                    </div>
-                    
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Ethical Penetration Testing</h3>
-                            <div class="project-type">Red Team</div>
-                        </div>
-                        <p class="project-tech"><strong>Tools:</strong> Metasploit, Nmap, Google Dorking</p>
-                        <ul>
-                            <li>Performed comprehensive port scans and vulnerability identification using Nmap</li>
-                            <li>Conducted advanced vulnerability research using Google dorks and OSINT techniques</li>
-                            <li>Loaded and executed Metasploit modules to exploit identified vulnerabilities</li>
-                            <li>Monitored systems for unauthorized backdoor accounts and persistent threats</li>
-                            <li>Created detailed penetration testing reports with actionable remediation steps</li>
-                            <li>Helped organizations address critical security vulnerabilities through structured reporting</li>
-                        </ul>
-                    </div>
-                    
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Malware Analysis Lab</h3>
-                            <div class="project-type">Blue Team</div>
-                        </div>
-                        <p class="project-tech"><strong>Tools:</strong> Metasploit, Nmap, Custom Analysis Tools</p>
-                        <ul>
-                            <li>Developed controlled environment for safe malware behavior analysis</li>
-                            <li>Analyzed various attack vectors and payload delivery mechanisms</li>
-                            <li>Documented Indicators of Compromise (IOCs) for threat intelligence purposes</li>
-                            <li>Created attack pattern documentation for detection rule development</li>
-                            <li>Implemented network traffic analysis for malware communication patterns</li>
-                            <li>Developed custom scripts for automated malware sample processing</li>
-                        </ul>
-                    </div>
-                    
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Password Strength Analyzer</h3>
-                            <div class="project-type">Tool Development</div>
-                        </div>
-                        <p class="project-tech"><strong>Tools:</strong> Python, GUI Libraries, Security Algorithms</p>
-                        <ul>
-                            <li>Built user-friendly interface for password strength assessment</li>
-                            <li>Implemented advanced algorithms for password complexity analysis</li>
-                            <li>Created comprehensive reporting on algorithm effectiveness</li>
-                            <li>Integrated dictionary attacks and common password pattern detection</li>
-                            <li>Provided actionable recommendations for password improvement</li>
-                            <li>Demonstrated understanding of authentication security principles</li>
-                        </ul>
-                    </div>
-                    
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>SIEM Configuration & Tuning</h3>
-                            <div class="project-type">SOC Operations</div>
-                        </div>
-                        <p class="project-tech"><strong>Tools:</strong> Wazuh, Splunk, soc-faker, Python</p>
-                        <ul>
-                            <li>Configured custom decoders and rules for accurate log parsing</li>
-                            <li>Developed Python scripts for simulated security log generation</li>
-                            <li>Created custom dashboards for enhanced threat visibility</li>
-                            <li>Implemented alert tuning to reduce false positives</li>
-                            <li>Designed rule sets for specific log entry types and threat patterns</li>
-                            <li>Validated SIEM configurations through comprehensive testing</li>
-                        </ul>
-                    </div>
-                    
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Web Application Security Testing</h3>
-                            <div class="project-type">Vulnerability Assessment</div>
-                        </div>
-                        <p class="project-tech"><strong>Tools:</strong> Burp Suite, OWASP ZAP, Nmap</p>
-                        <ul>
-                            <li>Identified critical vulnerabilities including SQL injection and XSS</li>
-                            <li>Performed comprehensive authentication and authorization testing</li>
-                            <li>Analyzed web application architecture for security weaknesses</li>
-                            <li>Created detailed vulnerability reports with risk assessments</li>
-                            <li>Provided remediation guidance following industry best practices</li>
-                            <li>Demonstrated practical application of OWASP Top 10 principles</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Certifications Section -->
-        <section id="certifications" class="section">
-            <div class="section-container">
-                <div class="section-header">
-                    <h2 class="section-title">Certifications & Achievements</h2>
-                    <p class="section-subtitle">
-                        Professional certifications validating expertise in cybersecurity domains
-                    </p>
-                </div>
-                
-                <div class="cert-grid">
-                    <div class="cert-card">
-                        <div class="cert-icon">
-                            <i class="fas fa-shield-alt"></i>
-                        </div>
-                        <h3>CompTIA Security+</h3>
-                        <p>CompTIA</p>
-                        <div style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-secondary);">
-                            Industry-standard certification covering network security, compliance, and operational security
-                        </div>
-                    </div>
-                    
-                    <div class="cert-card">
-                        <div class="cert-icon">
-                            <i class="fab fa-google"></i>
-                        </div>
-                        <h3>Google Cybersecurity Professional Certificate</h3>
-                        <p>Google via Coursera</p>
-                        <div style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-secondary);">
-                            Comprehensive program covering cybersecurity fundamentals and practical skills
-                        </div>
-                    </div>
-                    
-                    <div class="cert-card">
-                        <div class="cert-icon">
-                            <i class="fas fa-search"></i>
-                        </div>
-                        <h3>Foundation Level Threat Intelligence Analyst</h3>
-                        <p>ArcX</p>
-                        <div style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-secondary);">
-                            Specialized certification in threat intelligence analysis and investigation techniques
-                        </div>
-                    </div>
-                    
-                    
-                </div>
-                
-                <!-- Honors & Awards -->
-                <div style="margin-top: 4rem; text-align: center;">
-                    <h3 style="color: var(--primary-color); margin-bottom: 2rem; font-size: 1.5rem;">Honors & Awards</h3>
-                    <div style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2rem; max-width: 600px; margin: 0 auto;">
-                        <div style="font-size: 1.2rem; color: var(--text-primary); margin-bottom: 0.5rem;">
-                            <i class="fas fa-trophy" style="color: var(--accent-color); margin-right: 0.5rem;"></i>
-                            Letter of Recommendation
-                        </div>
-                        <div style="color: var(--text-secondary);">Future Interns - Cybersecurity Intern Program</div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="section">
-            <div class="section-container">
-                <div class="section-header">
-                    <h2 class="section-title">Let's Connect</h2>
-                    <p class="section-subtitle">
-                        Ready to collaborate on practical blue-team defenses, red-team attacks, detections, and IR playbooks
-                    </p>
-                </div>
-                
-                <div class="contact-grid">
-                    <div class="contact-card">
-                        <div class="contact-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <h3>Email</h3>
-                        <a href="mailto:abhiramtg506@gmail.com">abhiramtg506@gmail.com</a>
-                    </div>
-                    
-                    <div class="contact-card">
-                        <div class="contact-icon">
-                            <i class="fas fa-phone"></i>
-                        </div>
-                        <h3>Phone</h3>
-                        <a href="tel:+919482606828">+91 9482606828</a>
-                    </div>
-                    
-                    <div class="contact-card">
-                        <div class="contact-icon">
-                            <i class="fab fa-linkedin"></i>
-                        </div>
-                        <h3>LinkedIn</h3>
-                        <a href="https://www.linkedin.com/in/tgabhiram" target="_blank">linkedin.com/in/tgabhiram</a>
-                    </div>
-                    
-                    <div class="contact-card">
-                        <div class="contact-icon">
-                            <i class="fab fa-medium"></i>
-                        </div>
-                        <h3>Blog</h3>
-                        <a href="https://medium.com/@abhiramtg506" target="_blank">medium.com/@abhiramtg506</a>
-                    </div>
-                    
-                    <div class="contact-card">
-                        <div class="contact-icon">
-                            <i class="fab fa-github"></i>
-                        </div>
-                        <h3>GitHub</h3>
-                        <a href="#" target="_blank">github.com/abhiramtg</a>
-                    </div>
-                    
-                    <div class="contact-card">
-                        <div class="contact-icon">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <h3>Location</h3>
-                        <p>Mysuru, Karnataka, India</p>
-                        <small style="color: var(--text-secondary);">Remote/Hybrid Friendly</small>
-                    </div>
-                </div>
-                
-                <!-- Additional Info -->
-                <div style="text-align: center; margin-top: 3rem; padding: 2rem; background: var(--card-bg); border-radius: 16px; border: 1px solid var(--border-color);">
-                    <h4 style="color: var(--primary-color); margin-bottom: 1rem;">Interests & Continuous Learning</h4>
-                    <p style="color: var(--text-secondary); line-height: 1.6;">
-                        Active in CTF challenges on OverTheWire, LetsDefend, and HackTheBox • 
-                        Documenting security walkthroughs on Medium • 
-                        Participating in AI bootcamps and cybersecurity conferences • 
-                        Available for immediate joining as Tier 1 SOC Analyst
-                    </p>
-                    <div style="margin-top: 1.5rem;">
-                        <span style="background: rgba(0, 212, 255, 0.1); color: var(--primary-color); padding: 0.5rem 1rem; border-radius: 20px; margin: 0 0.5rem; font-size: 0.9rem;">Available for Immediate Joining</span>
-                        <span style="background: rgba(0, 255, 136, 0.1); color: var(--accent-color); padding: 0.5rem 1rem; border-radius: 20px; margin: 0 0.5rem; font-size: 0.9rem;">Remote/Hybrid Friendly</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Footer -->
-        <footer class="footer">
-            <div class="footer-content">
-                <div class="footer-social">
-                    <a href="mailto:abhiramtg506@gmail.com" class="social-link">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/tgabhiram" target="_blank" class="social-link">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://medium.com/@abhiramtg506" target="_blank" class="social-link">
-                        <i class="fab fa-medium"></i>
-                    </a>
-                    <a href="#" target="_blank" class="social-link">
-                        <i class="fab fa-github"></i>
-                    </a>
-                </div>
-                
-                <div style="color: var(--text-secondary); margin-bottom: 1rem;">
-                    <p>&copy; 2025 Abhiram TG. All rights reserved.</p>
-                    <p>Cybersecurity Analyst | SOC Operations | Threat Detection & Incident Response</p>
-                </div>
-                
-                <div style="font-size: 0.9rem; color: var(--text-secondary);">
-                    <p>Built with passion for cybersecurity • Designed for professional excellence</p>
-                </div>
-            </div>
-        </footer>
-    </div>
-
-    <script src="script.js"></script>
+  <!-- App entry -->
+  <script type="module" src="assets/js/main.js"></script>
 </body>
 </html>

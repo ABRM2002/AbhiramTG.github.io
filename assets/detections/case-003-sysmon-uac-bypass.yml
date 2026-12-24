@@ -1,0 +1,31 @@
+# Lab rules, CASE-003. Sigma over Sysmon events. Experimental.
+title: ms-settings Shell Open Command Registry Hijack
+id: bee30044-daab-4999-9aa2-683dd97e69d8
+status: experimental
+logsource:
+    product: windows
+    category: registry_set
+detection:
+    selection:
+        TargetObject|contains: '\ms-settings\shell\open\command'
+    condition: selection
+falsepositives:
+    - Rare software that rewrites the ms-settings handler
+level: high
+---
+title: Shell Spawned by fodhelper.exe
+id: 75e8e5bb-709c-4d7b-a608-650be8631b24
+status: experimental
+logsource:
+    product: windows
+    category: process_creation
+detection:
+    selection:
+        ParentImage|endswith: '\fodhelper.exe'
+        Image|endswith:
+            - '\powershell.exe'
+            - '\cmd.exe'
+    condition: selection
+falsepositives:
+    - None expected; review any hit
+level: high

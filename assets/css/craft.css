@@ -1,0 +1,74 @@
+/* craft.css: surface ladder, the background rain, restrained interaction and reading polish.
+   Colour tokens are screen-only so that the print rules in deck.css stay in charge on paper. */
+@media screen {
+  :root:not([data-theme="light"]) {
+    --surface-0: #07080D; --surface-1: #0D1018; --surface-2: #121623; --surface-3: #1A1F2F;
+    --bg: var(--surface-0); --bg-raised: var(--surface-1); --surface: var(--surface-2); --bg-elevated: var(--surface-3);
+  }
+  :root {
+    --border: color-mix(in srgb, var(--text) 10%, transparent);
+    --border-strong: color-mix(in srgb, var(--text) 18%, transparent);
+    --accent-glow: color-mix(in srgb, var(--accent) 12%, transparent);
+    --glass-border: color-mix(in srgb, var(--text) 10%, transparent);
+    --glass-shadow: 0 8px 22px -16px rgba(0, 0, 0, 0.45);
+  }
+}
+body { font-variant-numeric: tabular-nums; line-height: 1.6; }
+h1, h2, h3, .section-title, .hero-name { letter-spacing: -0.02em; }
+::selection { background: color-mix(in srgb, var(--accent) 32%, transparent); color: var(--text); }
+.hero-glow { display: none; }
+
+/* section index markers sit on a hairline beside the number */
+.section-label { display: flex; align-items: center; gap: 0.6rem; }
+.section-label::after { content: ""; width: 3rem; height: 1px; background: var(--border-strong); }
+
+/* scroll-spy indicator */
+@media (min-width: 901px) {
+  .nav-links { position: relative; }
+  .nav-links::after { content: ""; position: absolute; left: 0; bottom: -6px; height: 2px; width: var(--ind-w, 0px);
+    transform: translateX(var(--ind-x, 0px)); background: var(--accent); border-radius: 1px;
+    transition: transform var(--dur) var(--ease-out), width var(--dur) var(--ease-out); }
+}
+
+/* ATT&CK: readable qualified pills, eased filtering, a detail bar that does not jump */
+#attack-map { padding-block: 1.5rem; }
+.tq-soft { color: var(--text); }
+.tq, .swim-bar rect { transition: opacity var(--dur) var(--ease-out), background-color var(--dur-fast), border-color var(--dur-fast), fill var(--dur) var(--ease-out); }
+.tq:hover { background: var(--bg-elevated); }
+.attack-detail { min-height: 4.9rem; display: flex; align-items: center; }
+.attack-detail > p { flex: 1; }
+.attack-detail-body { flex: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.75rem; font-size: var(--step--2); line-height: 1.5; }
+.attack-detail-body[hidden], .attack-detail-empty[hidden] { display: none; }
+.attack-detail-sources { display: inline-flex; flex-wrap: wrap; gap: 0.3rem; }
+.source-chip { background: var(--accent); color: var(--bg); font-weight: 600; padding: 2px 12px; }
+#attack-clear { margin-left: auto; font: inherit; font-family: var(--font-mono); background: none; border: 0; color: var(--text-muted); cursor: pointer; padding: 2px 4px; white-space: nowrap; }
+.attack-detail-body.is-entering, .inv-card.is-entering { animation: enter var(--dur) var(--ease-out); }
+@keyframes enter { from { opacity: 0; translate: 0 6px; } }
+
+/* tactile cards: a hairline of light that follows the pointer round the border */
+.inv-front::after { padding: 1px;
+  background: radial-gradient(220px circle at var(--mx, 50%) var(--my, 0%), color-mix(in srgb, var(--accent) 90%, white), transparent 70%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); mask-composite: exclude; }
+.inv-card:hover .inv-front, .inv-card:focus-within .inv-front { box-shadow: 0 14px 30px -20px rgba(0, 0, 0, 0.8); }
+
+/* incident report: entrance, sticky jump strip, reading measure */
+.report[open] { opacity: 1; translate: 0 0; transition: opacity var(--dur) var(--ease-out), translate var(--dur) var(--ease-out); }
+@starting-style { .report[open] { opacity: 0; translate: 0 10px; } }
+.report-head { flex-wrap: wrap; row-gap: 0.5rem; padding-bottom: 0.6rem; }
+.report-jump { display: flex; flex-wrap: wrap; gap: 0.3rem; width: 100%; }
+.report-jump button { font: inherit; font-family: var(--font-mono); font-size: var(--step--2); color: var(--text-muted); background: none; border: var(--hairline) solid var(--border-strong); border-radius: 999px; padding: 2px 10px; cursor: pointer; }
+.report-jump button:hover { color: var(--text); border-color: var(--accent); }
+.report-body p, .report-body li { max-width: 66ch; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0s !important; scroll-behavior: auto !important; }
+}
+@media print { .report-jump { display: none; } }
+
+/* hex rain: clearest down the sides, dimmer behind the reading column */
+.bg-rain { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: -2; pointer-events: none; opacity: 0.4;
+  -webkit-mask-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, 0.45) 24%, rgba(0, 0, 0, 0.45) 76%, #000 100%);
+  mask-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, 0.45) 24%, rgba(0, 0, 0, 0.45) 76%, #000 100%); }
+[data-theme="light"] .bg-rain { opacity: 0.14; }
+@media print { .bg-rain { display: none; } }

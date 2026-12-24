@@ -1,0 +1,24 @@
+{
+  "name": "Abhiram TG \u00b7 SOC & DFIR Analyst",
+  "short_name": "Abhiram TG",
+  "description": "SOC & DFIR Analyst \u00b7 Security Automation \u00b7 AI-assisted triage",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0A0C0F",
+  "theme_color": "#0A0C0F",
+  "icons": [
+    {
+      "src": "assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "scope": "./"
+}

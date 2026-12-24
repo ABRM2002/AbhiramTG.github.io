@@ -1,0 +1,72 @@
+# Lab rule, CASE-001. Sigma with correlation rules. Experimental: not tested against a live SIEM.
+# The pipeline must extract src_ip and hostname from auth.log for the group-by fields.
+title: SSH Failed Password
+id: 759831ca-063e-4e4d-b5ae-c7afe22fc4e7
+name: lab_ssh_failed_password
+status: experimental
+logsource:
+    product: linux
+    service: auth
+detection:
+    keywords:
+        - 'Failed password for'
+    condition: keywords
+level: low
+---
+title: SSH Password Login Accepted for root
+id: 63446f2e-dfb5-417c-9c65-1d0f30055d4d
+name: lab_ssh_root_login
+status: experimental
+logsource:
+    product: linux
+    service: auth
+detection:
+    keywords:
+        - 'Accepted password for root from'
+    condition: keywords
+level: low
+---
+title: Local User Created or Added to sudo
+id: 92c06583-1e60-47ca-ac2e-4a62abcd2c31
+name: lab_linux_account_change
+status: experimental
+logsource:
+    product: linux
+    service: auth
+detection:
+    keywords:
+        - 'new user: name='
+        - "to group 'sudo'"
+    condition: keywords
+level: low
+---
+title: SSH Authentication Failure Burst
+id: 41901269-52a1-4104-b395-8d88bc229962
+name: lab_ssh_failure_burst
+status: experimental
+correlation:
+    type: event_count
+    rules:
+        - lab_ssh_failed_password
+    group-by:
+        - src_ip
+    timespan: 1m
+    condition:
+        gte: 10
+level: medium
+---
+title: SSH Failure Burst, root Login, then New Privileged Account
+id: 6b939b47-ad4f-47de-81b9-3714be8dc0cc
+status: experimental
+correlation:
+    type: temporal_ordered
+    rules:
+        - lab_ssh_failure_burst
+        - lab_ssh_root_login
+        - lab_linux_account_change
+    group-by:
+        - hostname
+    timespan: 10m
+falsepositives:
+    - Provisioning jobs that create accounts shortly after a noisy login period
+level: high

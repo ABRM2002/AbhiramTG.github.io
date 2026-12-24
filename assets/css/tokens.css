@@ -1,0 +1,95 @@
+/* ============================================================
+   tokens.css — design tokens
+   Base URL (change here when moving domains):
+     https://abrm2002.github.io/AbhiramTG.github.io/
+   ============================================================ */
+
+:root {
+  /* ---- Base URL (single source of truth) ---- */
+  --base-url: "https://abrm2002.github.io/AbhiramTG.github.io/";
+
+  /* ---- Palette ---- */
+  --bg:           #0A0C0F;
+  --bg-raised:    #0E1116;
+  --bg-elevated:  #14181F;
+  --surface:      #1A1F2A;
+  --border:       rgba(255, 255, 255, 0.08);
+  --border-strong:rgba(255, 255, 255, 0.16);
+
+  --text:         #E6E8EB;
+  --text-muted:   #8B93A1;
+  --text-dim:     #808998;
+
+  /* One signal accent: phosphor green */
+  --accent:       #3DDC97;
+  --accent-soft:  rgba(61, 220, 151, 0.14);
+  --accent-glow:  rgba(61, 220, 151, 0.30);
+
+  /* Severity scale (semantic only, never decorative) */
+  --sev-critical: #FF5C5C;
+  --sev-high:     #FF8C42;
+  --sev-medium:   #F5C542;
+  --sev-low:      #3DDC97;
+  --sev-info:     #5B9BD5;
+
+  /* ---- Typography ---- */
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --step--2: clamp(0.69rem, 0.66rem + 0.16vw, 0.75rem);
+  --step--1: clamp(0.83rem, 0.80rem + 0.19vw, 0.94rem);
+  --step-0:  clamp(1rem,   0.96rem + 0.24vw, 1.125rem);
+  --step-1:  clamp(1.2rem, 1.15rem + 0.28vw, 1.35rem);
+  --step-2:  clamp(1.44rem, 1.38rem + 0.34vw, 1.62rem);
+  --step-3:  clamp(1.73rem, 1.66rem + 0.41vw, 1.94rem);
+  --step-4:  clamp(2.07rem, 1.99rem + 0.49vw, 2.33rem);
+  --step-5:  clamp(2.49rem, 2.38rem + 0.59vw, 2.79rem);
+  --step-6:  clamp(2.98rem, 2.86rem + 0.71vw, 3.35rem);
+
+  /* ---- Layout ---- */
+  --maxw: 1200px;
+  --gutter: clamp(1rem, 2vw, 2rem);
+  --nav-h: 64px;
+  --section-space: clamp(2.25rem, 5vw, 3.75rem);
+
+  /* ---- Motion ---- */
+  --dur-fast: 180ms;
+  --dur: 400ms;
+  --dur-slow: 600ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-std: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* ---- Radius / borders ---- */
+  --r-sm: 6px;
+  --r: 10px;
+  --r-lg: 16px;
+  --hairline: 1px;
+}
+
+/* ---- Light theme (designed, not inverted) ---- */
+[data-theme="light"] {
+  --bg:           #F6F7F4;
+  --bg-raised:    #FFFFFF;
+  --bg-elevated:  #F0F1ED;
+  --surface:      #FFFFFF;
+  --border:       rgba(10, 12, 15, 0.10);
+  --border-strong:rgba(10, 12, 15, 0.18);
+
+  --text:         #0A0C0F;
+  --text-muted:   #4A5058;
+  --text-dim:     #5A5F67;
+
+  /* darker accent in the light theme so text and links reach 4.5:1 on white and off-white */
+  --accent:       #0A7046;
+  --accent-soft:  rgba(10, 112, 70, 0.12);
+  --accent-glow:  rgba(10, 112, 70, 0.26);
+}
+
+/* Respect OS-level reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur: 0ms;
+    --dur-slow: 0ms;
+  }
+}

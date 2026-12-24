@@ -1,0 +1,36 @@
+# Lab rules, CASE-004. Experimental.
+# The case had network evidence only: these target the host events that the observed SMB activity should leave.
+#
+# SPL:  index=windows EventCode=7045 Service_Name=PSEXESVC
+# KQL:  Event | where EventID == 7045 and RenderedDescription has "PSEXESVC"
+title: PsExec Service Installed
+id: 24dbdf87-d805-4fd2-becc-c03c288c8958
+status: experimental
+logsource:
+    product: windows
+    service: system
+detection:
+    selection:
+        Provider_Name: 'Service Control Manager'
+        EventID: 7045
+        ServiceName: 'PSEXESVC'
+    condition: selection
+falsepositives:
+    - Approved administration with PsExec
+level: medium
+---
+title: PSEXESVC.exe Written to an ADMIN$ Share
+id: a92d980d-0476-4510-abcb-fb4a6577b248
+status: experimental
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        EventID: 5145
+        ShareName|endswith: '\ADMIN$'
+        RelativeTargetName|endswith: 'PSEXESVC.exe'
+    condition: selection
+falsepositives:
+    - Approved administration with PsExec
+level: high

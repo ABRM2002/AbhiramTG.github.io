@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Home-lab SOAR pipeline: Wazuh alerts are enriched, documented and escalated in DFIR-IRIS, with Telegram and email notifications.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0A0C0F" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F6F7F4" media="(prefers-color-scheme: light)">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; object-src 'none'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self';">
+  <title>SOAR Automation Lab · Abhiram TG</title>
+  <link rel="canonical" href="https://abrm2002.github.io/AbhiramTG.github.io/work/soar-ir-automation.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Abhiram T.G">
+  <meta property="og:title" content="SOAR Automation Lab · Abhiram TG">
+  <meta property="og:description" content="Home-lab SOAR pipeline: Wazuh alerts are enriched, documented and escalated in DFIR-IRIS, with Telegram and email notifications.">
+  <meta property="og:url" content="https://abrm2002.github.io/AbhiramTG.github.io/work/soar-ir-automation.html">
+  <meta property="og:image" content="https://abrm2002.github.io/AbhiramTG.github.io/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="../assets/fonts/ibm-plex-sans-latin-400-normal.woff2"
+    integrity="sha384-uyaHkKeULpfVW46F7eUkZGPNUxm+BseEt3CcmX6oGqGKmwqTZ10DMrLIbooBMJ9L">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="../assets/fonts/ibm-plex-sans-latin-700-normal.woff2"
+    integrity="sha384-lpjJoqpHVQz/5PKo+n70B5dFg+UP83qphHWXahqJuoiykMljr404Kskt2hji/8aS">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="../assets/fonts/ibm-plex-mono-latin-500-normal.woff2"
+    integrity="sha384-b+Uo6pJeKR/A/YwE+Ccs8iif7IiYFHIC2IwDufvhPOFzZ7a5QWUIcCnbDPqNAad4">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/monogram.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+</head>
+<body>
+<header class="nav" role="banner">
+    <div class="nav-inner container">
+      <a href="../" class="nav-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true" width="32" height="32">
+          <rect width="200" height="200" rx="28" fill="#0A0C0F"/>
+          <rect x="10" y="10" width="180" height="180" rx="22" fill="none" stroke="#3DDC97" stroke-width="2" opacity="0.9"/>
+          <text x="100" y="128" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-weight="700" font-size="118" letter-spacing="-6" fill="#3DDC97">AT</text>
+        </svg>
+        <span>Abhiram TG</span>
+      </a>
+      <nav class="nav-links" id="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="../#hero" class="nav-link">About</a>
+        <a href="../#experience" class="nav-link">Experience</a>
+        <a href="../#projects" class="nav-link">Projects</a>
+        <a href="../#investigations" class="nav-link">Investigations</a>
+        <a href="../#attack-map" class="nav-link">ATT&amp;CK</a>
+        <a href="../#education" class="nav-link">Certifications</a>
+        <a href="../assets/Abhiram_T_G_Resume.pdf" class="nav-link" download>Resume</a>
+        <a href="../#contact" class="nav-link">Contact</a>
+      </nav>
+      <button type="button" id="theme-toggle" class="btn btn-ghost" aria-label="Switch to light theme" title="Toggle theme">
+        <svg class="theme-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="currentColor"/></svg>
+      </button>
+      <span class="cmd-hint" aria-hidden="true"><kbd>⌘</kbd>K</span>
+      <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="case-page">
+    <article class="case-wrap">
+      <a class="case-back" href="../#projects">← Projects</a>
+      <h1 class="case-h1 vt-soar">SOAR Automation Lab</h1>
+      <p class="case-lede">Wazuh alerts become enriched, documented and escalated cases in DFIR-IRIS, with the team notified on Telegram and email.</p>
+      <dl class="case-meta"><div><dt>Status</dt><dd><span class="case-status status-inprogress">In Progress</span></dd></div><div><dt>Updated</dt><dd>Dec 2026</dd></div><div class="meta-wide"><dt>Stack</dt><dd><span class="stack-list"><span class="tag">Wazuh</span><span class="tag">Shuffle</span><span class="tag">DFIR-IRIS</span><span class="tag">Python</span><span class="tag">VirusTotal API</span><span class="tag">Telegram bot</span></span></dd></div></dl>
+<section class="case-section" aria-labelledby="s01"><h2 id="s01"><span class="num">01</span>What it delivers</h2>
+<div class="outcomes"><div class="outcome"><h3>Detection to containment, automated</h3><p>Simulated incident response across MITRE ATT&amp;CK scenarios using Wazuh, Shuffle and Python.</p></div><div class="outcome"><h3>Threat-intel enrichment</h3><p>IOC classification and threat labelling through the VirusTotal API.</p></div><div class="outcome"><h3>4-tier notifications, L1 to L3 escalation</h3><p>Critical, clean file, containment and failed response, feeding escalation in DFIR-IRIS.</p></div><div class="outcome"><h3>Validated detections</h3><p>Logons <span class="id-tag">(4624)</span> · Failed Logons <span class="id-tag">(4625)</span> · Process Creation <span class="id-tag">(4688)</span> · Scheduled Tasks <span class="id-tag">(4698)</span> · Account Creation <span class="id-tag">(4720)</span>, checked against Wazuh alerts.</p></div></div>
+</section>
+<section class="case-section" aria-labelledby="s02"><h2 id="s02"><span class="num">02</span>Architecture</h2>
+<figure class="dg"><div><svg class="dg-h" viewBox="0 0 900 112" role="img" focusable="false"><title>SOAR pipeline architecture</title><desc>Flow: Log sources then Wazuh then Shuffle / n8n then Threat intel then DFIR-IRIS then Tiered alerting</desc><defs><marker id="soar-ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" class="dg-head"/></marker></defs><rect x="10.0" y="14" width="121.7" height="84" rx="8" class="dg-box"/><text x="70.8" y="46" text-anchor="middle" class="dg-title">Log sources</text><text x="70.8" y="66" text-anchor="middle" class="dg-sub">Windows endpoint</text><text x="70.8" y="80" text-anchor="middle" class="dg-sub">events</text><path d="M134.7 56 L158.7 56" class="dg-arrow" marker-end="url(#soar-ah)"/><rect x="161.7" y="14" width="121.7" height="84" rx="8" class="dg-box accent"/><text x="222.5" y="46" text-anchor="middle" class="dg-title">Wazuh</text><text x="222.5" y="66" text-anchor="middle" class="dg-sub">Detection and</text><text x="222.5" y="80" text-anchor="middle" class="dg-sub">alerting</text><path d="M286.3 56 L310.3 56" class="dg-arrow" marker-end="url(#soar-ah)"/><rect x="313.3" y="14" width="121.7" height="84" rx="8" class="dg-box accent"/><text x="374.2" y="46" text-anchor="middle" class="dg-title">Shuffle / n8n</text><text x="374.2" y="66" text-anchor="middle" class="dg-sub">Orchestration with</text><text x="374.2" y="80" text-anchor="middle" class="dg-sub">Python</text><path d="M438.0 56 L462.0 56" class="dg-arrow" marker-end="url(#soar-ah)"/><rect x="465.0" y="14" width="121.7" height="84" rx="8" class="dg-box"/><text x="525.8" y="46" text-anchor="middle" class="dg-title">Threat intel</text><text x="525.8" y="66" text-anchor="middle" class="dg-sub">VirusTotal API</text><path d="M589.7 56 L613.7 56" class="dg-arrow" marker-end="url(#soar-ah)"/><rect x="616.7" y="14" width="121.7" height="84" rx="8" class="dg-box accent"/><text x="677.5" y="46" text-anchor="middle" class="dg-title">DFIR-IRIS</text><text x="677.5" y="66" text-anchor="middle" class="dg-sub">Case, timeline,</text><text x="677.5" y="80" text-anchor="middle" class="dg-sub">assets, roles</text><path d="M741.3 56 L765.3 56" class="dg-arrow" marker-end="url(#soar-ah)"/><rect x="768.3" y="14" width="121.7" height="84" rx="8" class="dg-box"/><text x="829.2" y="46" text-anchor="middle" class="dg-title">Tiered alerting</text><text x="829.2" y="66" text-anchor="middle" class="dg-sub">Telegram and email</text></svg><svg class="dg-v" viewBox="0 0 360 566" role="img" focusable="false"><title>SOAR pipeline architecture</title><desc>Flow: Log sources then Wazuh then Shuffle / n8n then Threat intel then DFIR-IRIS then Tiered alerting</desc><defs><marker id="soar-av" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" class="dg-head"/></marker></defs><rect x="8" y="8" width="344" height="70" rx="8" class="dg-box"/><text x="180" y="34" text-anchor="middle" class="dg-title">Log sources</text><text x="180" y="54" text-anchor="middle" class="dg-sub">Windows endpoint events</text><path d="M180 81 L180 101" class="dg-arrow" marker-end="url(#soar-av)"/><rect x="8" y="104" width="344" height="70" rx="8" class="dg-box accent"/><text x="180" y="130" text-anchor="middle" class="dg-title">Wazuh</text><text x="180" y="150" text-anchor="middle" class="dg-sub">Detection and alerting</text><path d="M180 177 L180 197" class="dg-arrow" marker-end="url(#soar-av)"/><rect x="8" y="200" width="344" height="70" rx="8" class="dg-box accent"/><text x="180" y="226" text-anchor="middle" class="dg-title">Shuffle / n8n</text><text x="180" y="246" text-anchor="middle" class="dg-sub">Orchestration with Python</text><path d="M180 273 L180 293" class="dg-arrow" marker-end="url(#soar-av)"/><rect x="8" y="296" width="344" height="70" rx="8" class="dg-box"/><text x="180" y="322" text-anchor="middle" class="dg-title">Threat intel</text><text x="180" y="342" text-anchor="middle" class="dg-sub">VirusTotal API</text><path d="M180 369 L180 389" class="dg-arrow" marker-end="url(#soar-av)"/><rect x="8" y="392" width="344" height="70" rx="8" class="dg-box accent"/><text x="180" y="418" text-anchor="middle" class="dg-title">DFIR-IRIS</text><text x="180" y="438" text-anchor="middle" class="dg-sub">Case, timeline, assets, roles</text><path d="M180 465 L180 485" class="dg-arrow" marker-end="url(#soar-av)"/><rect x="8" y="488" width="344" height="70" rx="8" class="dg-box"/><text x="180" y="514" text-anchor="middle" class="dg-title">Tiered alerting</text><text x="180" y="534" text-anchor="middle" class="dg-sub">Telegram and email</text></svg></div><figcaption class="dg-caption">Simplified left to right. Shuffle orchestrates enrichment, case creation and notification; the move to n8n is in progress.</figcaption></figure>
+</section>
+<section class="case-section" aria-labelledby="s03"><h2 id="s03"><span class="num">03</span>How it works</h2>
+<div class="table-wrap" role="region" aria-label="Pipeline stages" tabindex="0"><table class="case-table"><thead><tr><th scope="col">Stage</th><th scope="col">What happens</th></tr></thead><tbody><tr><td>Detect</td><td>Wazuh raises the alert from Windows endpoint telemetry.</td></tr><tr><td>Enrich</td><td>IOCs are classified and labelled through the VirusTotal API.</td></tr><tr><td>Notify</td><td>A 4-tier message (critical, clean file, containment, failed response) reaches the team on Telegram and email.</td></tr><tr><td>Escalate</td><td>The case moves through L1 to L3 escalation in DFIR-IRIS.</td></tr><tr><td>Document</td><td>IRIS holds the case with role-based access, a timeline and asset tracking.</td></tr></tbody></table></div>
+</section>
+<section class="case-section" aria-labelledby="s04"><h2 id="s04"><span class="num">04</span>Try it: triage this alert</h2>
+<p>A walkthrough of the pipeline using four invented alerts. Nothing is sent anywhere, and each sample ends in one tier.</p><div class="triage" id="triage"><div class="triage-head"><h3>Triage this alert</h3><span class="sim-badge">Simulated: sample data, no network calls</span></div><div class="triage-body"><div class="triage-col"><fieldset><legend>1. Pick a sample alert</legend><label class="scn"><input type="radio" name="scn" value="brute" checked><span>Repeated failed logons from an external address (Event ID 4625)</span></label><label class="scn"><input type="radio" name="scn" value="clean"><span>New file with a clean reputation (file integrity alert)</span></label><label class="scn"><input type="radio" name="scn" value="contain"><span>Suspicious process, containment succeeds (Event ID 4688)</span></label><label class="scn"><input type="radio" name="scn" value="failed"><span>Scheduled task from a malicious file, containment fails (Event ID 4698)</span></label></fieldset><figure class="code-block"><header><span>Sample alert (simulated, sanitised)</span><button type="button" class="copy-btn" data-copy-target="triage-json">Copy</button></header><pre tabindex="0"><code id="triage-json"></code></pre></figure><div class="triage-actions"><button type="button" class="btn btn-primary" id="triage-run">Run playbook</button><button type="button" class="btn btn-secondary" id="triage-reset">Reset</button></div></div><div class="triage-col"><ol class="steps" id="triage-steps"></ol><div class="result" id="triage-result" aria-live="polite">Pick a sample alert and press Run playbook.</div></div></div><noscript><p class="callout">This demo needs JavaScript.</p></noscript></div>
+</section>
+<section class="case-section" aria-labelledby="s05"><h2 id="s05"><span class="num">05</span>ATT&amp;CK mapping</h2>
+<div class="table-wrap" role="region" aria-label="MITRE ATT&amp;CK mapping" tabindex="0"><table class="case-table"><thead><tr><th scope="col">Technique</th><th scope="col">Evidence</th><th scope="col">ID</th></tr></thead><tbody><tr><td>Valid Accounts</td><td>Logons (4624)</td><td>T1078</td></tr><tr><td>Brute Force</td><td>Failed Logons (4625)</td><td>T1110</td></tr><tr><td>Command and Scripting Interpreter</td><td>Process Creation (4688)</td><td>T1059</td></tr><tr><td>Scheduled Task</td><td>Scheduled Tasks (4698)</td><td>T1053.005</td></tr><tr><td>Create Local Account</td><td>Account Creation (4720)</td><td>T1136.001</td></tr></tbody></table></div>
+</section>
+<section class="case-section" aria-labelledby="s06"><h2 id="s06"><span class="num">06</span>Status</h2>
+<div class="status-cols"><div class="status-col done"><h3>Done</h3><ul><li>Wazuh, Shuffle and DFIR-IRIS pipeline with enrichment, 4-tier notification and L1 to L3 escalation</li></ul></div><div class="status-col doing"><h3>In progress</h3><ul><li>Migrating orchestration from Shuffle to n8n (see the <a href="ai-l1-triage-nids.html">Hybrid NIDS project</a>)</li></ul></div><div class="status-col next"><h3>Next</h3><ul><li>Public repository with a README</li></ul></div></div>
+</section>
+      <nav class="case-nav" aria-label="Project navigation"><a class="prev" href="../#projects"><span class="dir">← All projects</span><span class="ttl">Projects</span></a><a class="next" href="ai-l1-triage-nids.html"><span class="dir">Next project →</span><span class="ttl">Hybrid NIDS &amp; AI L1 Triage</span></a></nav>
+      <p>Questions about this project? <button type="button" class="btn btn-secondary copy-email" data-email="abhiramtg506@gmail.com" aria-label="abhiramtg506@gmail.com, copy to clipboard">abhiramtg506@gmail.com</button></p>
+    </article>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-social">
+        <a href="mailto:abhiramtg506@gmail.com" class="social-link" aria-label="Email">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </a>
+        <a href="https://linkedin.com/in/tgabhiram" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect x="2" y="9" width="4" height="12"></rect>
+            <circle cx="4" cy="16" r="1"></circle>
+          </svg>
+        </a>
+        <a href="https://github.com/ABRM2002" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+          </svg>
+        </a>
+      </div>
+      <p>&copy; 2026 Abhiram TG. No trackers or analytics.</p>
+      <p>SOC &amp; DFIR Analyst · Security Automation · AI-assisted triage</p>
+      <p><a href="https://github.com/ABRM2002/AbhiramTG.github.io" target="_blank" rel="noopener noreferrer">Repository</a> · <a href="../.well-known/security.txt">security.txt</a></p>
+    </div>
+  </footer>
+
+  <div id="cmd-palette" data-lenis-prevent class="cmd-palette" role="dialog" aria-modal="false" aria-label="Command palette" inert>
+    <div class="cmd-inner">
+      <label for="cmd-input" class="visually-hidden">Command search</label>
+      <input id="cmd-input" class="cmd-input" type="search" autocomplete="off" placeholder="Type a command…" aria-autocomplete="list" aria-controls="cmd-results" aria-expanded="false">
+      <div id="cmd-results" class="cmd-results" role="listbox"></div>
+      <div class="cmd-foot"><span>↑↓ navigate</span><span>Enter run</span><span>Esc close</span></div>
+    </div>
+  </div>
+
+  <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script defer src="../assets/vendor/gsap.min.js"></script>
+  <script defer src="../assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="../assets/vendor/lenis.min.js"></script>
+  <script type="module" src="../assets/js/main.js"></script>
+  <script type="module" src="../assets/js/triage-demo.js"></script>
+</body>
+</html>

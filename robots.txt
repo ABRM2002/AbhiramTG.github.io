@@ -1,0 +1,5 @@
+# robots.txt for GitHub Pages project site
+User-agent: *
+Allow: /
+
+Sitemap: https://abrm2002.github.io/AbhiramTG.github.io/sitemap.xml

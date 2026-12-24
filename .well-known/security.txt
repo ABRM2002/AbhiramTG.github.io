@@ -1,0 +1,10 @@
+# RFC 9116 security.txt
+Contact: mailto:abhiramtg506@gmail.com
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://abrm2002.github.io/AbhiramTG.github.io/.well-known/security.txt
+
+# Note: This file only takes effect at a domain root.
+# When served from a GitHub Pages project site (subpath), browsers/security tools
+# will not find it at the expected location.
+# For production use, deploy to a root domain or configure a redirect at the domain root.

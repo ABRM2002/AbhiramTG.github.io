@@ -1,0 +1,33 @@
+# ---- Working files: never commit these (CLAUDE.md instruction) ----
+CLAUDE.md
+REDESIGN_BRIEF.md
+RISKY_PHRASES.md
+
+# ---- Tooling / build artifacts ----
+package.json
+package-lock.json
+node_modules/
+screenshots.mjs
+screenshots/
+process_portfolio_assets.py
+
+# ---- Editor / OS ----
+.DS_Store
+Thumbs.db
+*.swp
+# ---- Internal / working files (repo is public) ----
+PROGRESS.md
+memory/
+.claude/
+check-console.mjs
+verify*.mjs
+*.mjs
+build_cases*.py
+_*.html
+make-brand-assets.mjs
+
+# Old site backups and old resume (contain a phone number and retired content); kept locally only
+archive/
+build_deck.py
+build_css.py
+_snapshot-before-phase4/

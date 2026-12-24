@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ten hands-on digital forensics CTF labs built from scratch for client trainees, with 100 challenges, evidence, hints and scoring.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0A0C0F" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F6F7F4" media="(prefers-color-scheme: light)">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; object-src 'none'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self';">
+  <title>DFIR CTF Platform · Abhiram TG</title>
+  <link rel="canonical" href="https://abrm2002.github.io/AbhiramTG.github.io/work/dfir-lab-suite.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Abhiram T.G">
+  <meta property="og:title" content="DFIR CTF Platform · Abhiram TG">
+  <meta property="og:description" content="Ten hands-on digital forensics CTF labs built from scratch for client trainees, with 100 challenges, evidence, hints and scoring.">
+  <meta property="og:url" content="https://abrm2002.github.io/AbhiramTG.github.io/work/dfir-lab-suite.html">
+  <meta property="og:image" content="https://abrm2002.github.io/AbhiramTG.github.io/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="../assets/fonts/ibm-plex-sans-latin-400-normal.woff2"
+    integrity="sha384-uyaHkKeULpfVW46F7eUkZGPNUxm+BseEt3CcmX6oGqGKmwqTZ10DMrLIbooBMJ9L">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="../assets/fonts/ibm-plex-sans-latin-700-normal.woff2"
+    integrity="sha384-lpjJoqpHVQz/5PKo+n70B5dFg+UP83qphHWXahqJuoiykMljr404Kskt2hji/8aS">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="../assets/fonts/ibm-plex-mono-latin-500-normal.woff2"
+    integrity="sha384-b+Uo6pJeKR/A/YwE+Ccs8iif7IiYFHIC2IwDufvhPOFzZ7a5QWUIcCnbDPqNAad4">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/monogram.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+</head>
+<body>
+<header class="nav" role="banner">
+    <div class="nav-inner container">
+      <a href="../" class="nav-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true" width="32" height="32">
+          <rect width="200" height="200" rx="28" fill="#0A0C0F"/>
+          <rect x="10" y="10" width="180" height="180" rx="22" fill="none" stroke="#3DDC97" stroke-width="2" opacity="0.9"/>
+          <text x="100" y="128" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-weight="700" font-size="118" letter-spacing="-6" fill="#3DDC97">AT</text>
+        </svg>
+        <span>Abhiram TG</span>
+      </a>
+      <nav class="nav-links" id="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="../#hero" class="nav-link">About</a>
+        <a href="../#experience" class="nav-link">Experience</a>
+        <a href="../#projects" class="nav-link">Projects</a>
+        <a href="../#investigations" class="nav-link">Investigations</a>
+        <a href="../#attack-map" class="nav-link">ATT&amp;CK</a>
+        <a href="../#education" class="nav-link">Certifications</a>
+        <a href="../assets/Abhiram_T_G_Resume.pdf" class="nav-link" download>Resume</a>
+        <a href="../#contact" class="nav-link">Contact</a>
+      </nav>
+      <button type="button" id="theme-toggle" class="btn btn-ghost" aria-label="Switch to light theme" title="Toggle theme">
+        <svg class="theme-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="currentColor"/></svg>
+      </button>
+      <span class="cmd-hint" aria-hidden="true"><kbd>⌘</kbd>K</span>
+      <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="case-page">
+    <article class="case-wrap">
+      <a class="case-back" href="../#projects">← Projects</a>
+      <h1 class="case-h1 vt-dfir">DFIR CTF Platform</h1>
+      <p class="case-lede">Ten hands-on digital forensics CTF labs I built from scratch for client trainees, each a realistic case with evidence, hints and scoring, 100 challenges in all.</p>
+      <dl class="case-meta"><div><dt>Status</dt><dd><span class="case-status status-complete">Complete</span></dd></div><div><dt>Updated</dt><dd>Dec 2026</dd></div><div class="meta-wide"><dt>Stack</dt><dd><span class="stack-list"><span class="tag">Autopsy</span><span class="tag">FTK Imager</span><span class="tag">Sleuth Kit</span><span class="tag">Wireshark</span><span class="tag">ExifTool</span><span class="tag">Volatility</span></span></dd></div></dl>
+<section class="case-section" aria-labelledby="s01"><h2 id="s01"><span class="num">01</span>What it delivers</h2>
+<div class="outcomes"><div class="outcome"><h3>Ten self-contained cases</h3><p>Deleted files, phishing, USB, steganography, registry, packet analysis, memory, carving, call records and server-breach tracing.</p></div><div class="outcome"><h3>Beginner to intermediate</h3><p>A progression that lets trainees build evidence-handling skills step by step.</p></div><div class="outcome"><h3>Evidence integrity built in</h3><p>Every lab ships a SHA-256 manifest, and students verify the hash before they start.</p></div><div class="outcome"><h3>Runs offline, no paid tools</h3><p>The case web app opens straight from disk, with progressive hints and scoring.</p></div></div>
+</section>
+<section class="case-section" aria-labelledby="s02"><h2 id="s02"><span class="num">02</span>How a lab works</h2>
+<figure class="dg"><div><svg class="dg-h" viewBox="0 0 900 112" role="img" focusable="false"><title>Lab flow</title><desc>Flow: Case briefing then Evidence bundle then Investigation then Answers + scoring then Timeline</desc><defs><marker id="dfir-ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" class="dg-head"/></marker></defs><rect x="10.0" y="14" width="152.0" height="84" rx="8" class="dg-box"/><text x="86.0" y="46" text-anchor="middle" class="dg-title">Case briefing</text><text x="86.0" y="66" text-anchor="middle" class="dg-sub">Scenario and questions</text><path d="M165.0 56 L189.0 56" class="dg-arrow" marker-end="url(#dfir-ah)"/><rect x="192.0" y="14" width="152.0" height="84" rx="8" class="dg-box accent"/><text x="268.0" y="46" text-anchor="middle" class="dg-title">Evidence bundle</text><text x="268.0" y="66" text-anchor="middle" class="dg-sub">ZIP with SHA-256</text><text x="268.0" y="80" text-anchor="middle" class="dg-sub">manifest</text><path d="M347.0 56 L371.0 56" class="dg-arrow" marker-end="url(#dfir-ah)"/><rect x="374.0" y="14" width="152.0" height="84" rx="8" class="dg-box accent"/><text x="450.0" y="46" text-anchor="middle" class="dg-title">Investigation</text><text x="450.0" y="66" text-anchor="middle" class="dg-sub">Forensic tools</text><path d="M529.0 56 L553.0 56" class="dg-arrow" marker-end="url(#dfir-ah)"/><rect x="556.0" y="14" width="152.0" height="84" rx="8" class="dg-box"/><text x="632.0" y="46" text-anchor="middle" class="dg-title">Answers + scoring</text><text x="632.0" y="66" text-anchor="middle" class="dg-sub">Local web app</text><path d="M711.0 56 L735.0 56" class="dg-arrow" marker-end="url(#dfir-ah)"/><rect x="738.0" y="14" width="152.0" height="84" rx="8" class="dg-box"/><text x="814.0" y="46" text-anchor="middle" class="dg-title">Timeline</text><text x="814.0" y="66" text-anchor="middle" class="dg-sub">Reconstruct what</text><text x="814.0" y="80" text-anchor="middle" class="dg-sub">happened</text></svg><svg class="dg-v" viewBox="0 0 360 470" role="img" focusable="false"><title>Lab flow</title><desc>Flow: Case briefing then Evidence bundle then Investigation then Answers + scoring then Timeline</desc><defs><marker id="dfir-av" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" class="dg-head"/></marker></defs><rect x="8" y="8" width="344" height="70" rx="8" class="dg-box"/><text x="180" y="34" text-anchor="middle" class="dg-title">Case briefing</text><text x="180" y="54" text-anchor="middle" class="dg-sub">Scenario and questions</text><path d="M180 81 L180 101" class="dg-arrow" marker-end="url(#dfir-av)"/><rect x="8" y="104" width="344" height="70" rx="8" class="dg-box accent"/><text x="180" y="130" text-anchor="middle" class="dg-title">Evidence bundle</text><text x="180" y="150" text-anchor="middle" class="dg-sub">ZIP with SHA-256 manifest</text><path d="M180 177 L180 197" class="dg-arrow" marker-end="url(#dfir-av)"/><rect x="8" y="200" width="344" height="70" rx="8" class="dg-box accent"/><text x="180" y="226" text-anchor="middle" class="dg-title">Investigation</text><text x="180" y="246" text-anchor="middle" class="dg-sub">Forensic tools</text><path d="M180 273 L180 293" class="dg-arrow" marker-end="url(#dfir-av)"/><rect x="8" y="296" width="344" height="70" rx="8" class="dg-box"/><text x="180" y="322" text-anchor="middle" class="dg-title">Answers + scoring</text><text x="180" y="342" text-anchor="middle" class="dg-sub">Local web app</text><path d="M180 369 L180 389" class="dg-arrow" marker-end="url(#dfir-av)"/><rect x="8" y="392" width="344" height="70" rx="8" class="dg-box"/><text x="180" y="418" text-anchor="middle" class="dg-title">Timeline</text><text x="180" y="438" text-anchor="middle" class="dg-sub">Reconstruct what happened</text></svg></div><figcaption class="dg-caption">Every lab follows the same flow. Instructor walkthroughs stay separate from the student package.</figcaption></figure>
+</section>
+<section class="case-section" aria-labelledby="s03"><h2 id="s03"><span class="num">03</span>The ten labs</h2>
+<div class="table-wrap" role="region" aria-label="The ten labs" tabindex="0"><table class="case-table"><thead><tr><th scope="col">Lab</th><th scope="col">Case</th><th scope="col">Skills and tools</th></tr></thead><tbody><tr><td>01 Deleted Files</td><td>An analyst deletes client campaign files before leaving</td><td>Autopsy, deleted files, Recycle Bin, EXIF, browser artifacts, Prefetch, LNK</td></tr><tr><td>02 Phishing</td><td>A finance manager opens a phishing email with a fake PDF shortcut</td><td>Email headers, LNK, PowerShell history, browser downloads, proxy logs, scheduled-task persistence, IOCs</td></tr><tr><td>03 USB Exfiltration</td><td>An analyst copies confidential files to a USB drive after hours</td><td>USBRip, USBSTOR, copy logs, LNK, ShellBags, timeline</td></tr><tr><td>04 Steganography</td><td>A contractor hides courier instructions in image and audio files</td><td>Metadata, Steghide, LSB, Sonic Visualizer spectrograms, reversed audio</td></tr><tr><td>05 Registry Persistence</td><td>A workstation persists through a Run key and a startup binary that needs hex repair</td><td>Sleuth Kit (mmls, fls, istat, icat), registry (Run, RecentDocs, USBSTOR), hex editor</td></tr><tr><td>06 Packet Analysis</td><td>Four captures: Aurora, Blaster, DoS and EvilProgram traffic</td><td>Wireshark filters, Follow TCP Stream, conversations, DNS and HTTP IOCs</td></tr><tr><td>07 Memory Forensics</td><td>A RAM forensics case</td><td>Volatility workflow: process trees, command lines, sockets, injected memory</td></tr><tr><td>08 File Carving</td><td>A recovery and carving case</td><td>FTK Imager, deleted-file export, carved JPEG and PDF, slack strings, hash verification</td></tr><tr><td>09 Call Records</td><td>A call-record and journaling case</td><td>CDR analysis, IMEI, cell-tower mapping, call patterns, USN rename and delete chain</td></tr><tr><td>10 Server Breach &amp; Data Exfiltration</td><td>A restricted commercial package is staged on an application server and sent to an external collector</td><td>Browser history database, email review, protected ZIP, SHA-256, PCAP login analysis (Wireshark), server audit logs, Base64 command decoding, clock correction</td></tr></tbody></table></div>
+</section>
+<section class="case-section" aria-labelledby="s04"><h2 id="s04"><span class="num">04</span>ATT&amp;CK coverage</h2>
+<p>Behaviours the scenarios teach investigators to recognise.</p><div class="table-wrap" role="region" aria-label="ATT&amp;CK techniques the labs teach investigators to recognise" tabindex="0"><table class="case-table"><thead><tr><th scope="col">Technique</th><th scope="col">Lab</th><th scope="col">ID</th></tr></thead><tbody><tr><td>Phishing</td><td>02</td><td>T1566</td></tr><tr><td>PowerShell</td><td>02</td><td>T1059.001</td></tr><tr><td>Scheduled Task</td><td>02</td><td>T1053.005</td></tr><tr><td>Exfiltration Over USB</td><td>03</td><td>T1052.001</td></tr><tr><td>Steganography</td><td>04</td><td>T1027.003</td></tr><tr><td>Registry Run Keys / Startup Folder</td><td>05</td><td>T1547.001</td></tr><tr><td>Network Denial of Service (SYN flood)</td><td>06</td><td>T1498</td></tr><tr><td>Process Injection</td><td>07</td><td>T1055</td></tr><tr><td>File Deletion</td><td>01, 09</td><td>T1070.004</td></tr><tr><td>Brute Force</td><td>10</td><td>T1110</td></tr></tbody></table></div>
+</section>
+<section class="case-section" aria-labelledby="s05"><h2 id="s05"><span class="num">05</span>Status</h2>
+<div class="status-cols"><div class="status-col done"><h3>Done</h3><ul><li>Ten labs and 100 challenges built and used to train client analysts at Cyber Lancers</li></ul></div><div class="status-col doing"><h3>In progress</h3><ul><li>Lab 07 ships simulated artifacts that teach the workflow; moving it to artifacts the real tools can open</li></ul></div><div class="status-col next"><h3>Next</h3><ul><li>Stricter answer validation</li><li>Public repository with a README</li></ul></div></div>
+</section>
+      <nav class="case-nav" aria-label="Project navigation"><a class="prev" href="ai-l1-triage-nids.html"><span class="dir">← Previous project</span><span class="ttl">Hybrid NIDS &amp; AI L1 Triage</span></a><a class="next" href="../#projects"><span class="dir">All projects →</span><span class="ttl">Projects</span></a></nav>
+      <p>Questions about this project? <button type="button" class="btn btn-secondary copy-email" data-email="abhiramtg506@gmail.com" aria-label="abhiramtg506@gmail.com, copy to clipboard">abhiramtg506@gmail.com</button></p>
+    </article>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-social">
+        <a href="mailto:abhiramtg506@gmail.com" class="social-link" aria-label="Email">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </a>
+        <a href="https://linkedin.com/in/tgabhiram" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect x="2" y="9" width="4" height="12"></rect>
+            <circle cx="4" cy="16" r="1"></circle>
+          </svg>
+        </a>
+        <a href="https://github.com/ABRM2002" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+          </svg>
+        </a>
+      </div>
+      <p>&copy; 2026 Abhiram TG. No trackers or analytics.</p>
+      <p>SOC &amp; DFIR Analyst · Security Automation · AI-assisted triage</p>
+      <p><a href="https://github.com/ABRM2002/AbhiramTG.github.io" target="_blank" rel="noopener noreferrer">Repository</a> · <a href="../.well-known/security.txt">security.txt</a></p>
+    </div>
+  </footer>
+
+  <div id="cmd-palette" data-lenis-prevent class="cmd-palette" role="dialog" aria-modal="false" aria-label="Command palette" inert>
+    <div class="cmd-inner">
+      <label for="cmd-input" class="visually-hidden">Command search</label>
+      <input id="cmd-input" class="cmd-input" type="search" autocomplete="off" placeholder="Type a command…" aria-autocomplete="list" aria-controls="cmd-results" aria-expanded="false">
+      <div id="cmd-results" class="cmd-results" role="listbox"></div>
+      <div class="cmd-foot"><span>↑↓ navigate</span><span>Enter run</span><span>Esc close</span></div>
+    </div>
+  </div>
+
+  <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script defer src="../assets/vendor/gsap.min.js"></script>
+  <script defer src="../assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="../assets/vendor/lenis.min.js"></script>
+  <script type="module" src="../assets/js/main.js"></script>
+</body>
+</html>

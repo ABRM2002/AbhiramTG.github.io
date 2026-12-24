@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="In progress: a RAG assistant on n8n that automates the L1 analyst loop, plus a hybrid AI-based NIDS on Suricata with MITRE-organised rules.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0A0C0F" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F6F7F4" media="(prefers-color-scheme: light)">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; object-src 'none'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self';">
+  <title>Hybrid NIDS &amp; AI Triage · Abhiram TG</title>
+  <link rel="canonical" href="https://abrm2002.github.io/AbhiramTG.github.io/work/ai-l1-triage-nids.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Abhiram T.G">
+  <meta property="og:title" content="Hybrid NIDS &amp; AI Triage · Abhiram TG">
+  <meta property="og:description" content="In progress: a RAG assistant on n8n that automates the L1 analyst loop, plus a hybrid AI-based NIDS on Suricata with MITRE-organised rules.">
+  <meta property="og:url" content="https://abrm2002.github.io/AbhiramTG.github.io/work/ai-l1-triage-nids.html">
+  <meta property="og:image" content="https://abrm2002.github.io/AbhiramTG.github.io/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="../assets/fonts/ibm-plex-sans-latin-400-normal.woff2"
+    integrity="sha384-uyaHkKeULpfVW46F7eUkZGPNUxm+BseEt3CcmX6oGqGKmwqTZ10DMrLIbooBMJ9L">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="../assets/fonts/ibm-plex-sans-latin-700-normal.woff2"
+    integrity="sha384-lpjJoqpHVQz/5PKo+n70B5dFg+UP83qphHWXahqJuoiykMljr404Kskt2hji/8aS">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="../assets/fonts/ibm-plex-mono-latin-500-normal.woff2"
+    integrity="sha384-b+Uo6pJeKR/A/YwE+Ccs8iif7IiYFHIC2IwDufvhPOFzZ7a5QWUIcCnbDPqNAad4">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/monogram.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+</head>
+<body>
+<header class="nav" role="banner">
+    <div class="nav-inner container">
+      <a href="../" class="nav-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true" width="32" height="32">
+          <rect width="200" height="200" rx="28" fill="#0A0C0F"/>
+          <rect x="10" y="10" width="180" height="180" rx="22" fill="none" stroke="#3DDC97" stroke-width="2" opacity="0.9"/>
+          <text x="100" y="128" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-weight="700" font-size="118" letter-spacing="-6" fill="#3DDC97">AT</text>
+        </svg>
+        <span>Abhiram TG</span>
+      </a>
+      <nav class="nav-links" id="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="../#hero" class="nav-link">About</a>
+        <a href="../#experience" class="nav-link">Experience</a>
+        <a href="../#projects" class="nav-link">Projects</a>
+        <a href="../#investigations" class="nav-link">Investigations</a>
+        <a href="../#attack-map" class="nav-link">ATT&amp;CK</a>
+        <a href="../#education" class="nav-link">Certifications</a>
+        <a href="../assets/Abhiram_T_G_Resume.pdf" class="nav-link" download>Resume</a>
+        <a href="../#contact" class="nav-link">Contact</a>
+      </nav>
+      <button type="button" id="theme-toggle" class="btn btn-ghost" aria-label="Switch to light theme" title="Toggle theme">
+        <svg class="theme-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="currentColor"/></svg>
+      </button>
+      <span class="cmd-hint" aria-hidden="true"><kbd>⌘</kbd>K</span>
+      <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="case-page">
+    <article class="case-wrap">
+      <a class="case-back" href="../#projects">← Projects</a>
+      <h1 class="case-h1 vt-nids">Hybrid NIDS &amp; AI Triage</h1>
+      <p class="case-lede">A RAG assistant on n8n that automates L1 triage, backed by a hybrid Suricata NIDS with MITRE-organised rules.</p>
+      <dl class="case-meta"><div><dt>Status</dt><dd><span class="case-status status-inprogress">In Progress</span></dd></div><div><dt>Updated</dt><dd>Dec 2026</dd></div><div class="meta-wide"><dt>Stack</dt><dd><span class="stack-list"><span class="tag">n8n</span><span class="tag">Suricata</span><span class="tag">RAG</span><span class="tag">Python</span></span></dd></div></dl>
+<div class="callout"><strong>In progress.</strong> This project is under active development. The page shows what exists, what I am building and what comes next.</div>
+<section class="case-section" aria-labelledby="s01"><h2 id="s01"><span class="num">01</span>What it will do</h2>
+<div class="outcomes"><div class="outcome"><h3>Investigation</h3><p>Gathers context on each alert before an analyst opens it.</p></div><div class="outcome"><h3>CVE mapping</h3><p>Matches findings to known vulnerabilities.</p></div><div class="outcome"><h3>Reporting</h3><p>Drafts the case summary.</p></div><div class="outcome"><h3>Escalation</h3><p>Hands the case to the next tier with the reasoning attached.</p></div></div>
+</section>
+<section class="case-section" aria-labelledby="s02"><h2 id="s02"><span class="num">02</span>Planned architecture</h2>
+<figure class="dg"><div><svg class="dg-h" viewBox="0 0 900 112" role="img" focusable="false"><title>Planned architecture</title><desc>Flow: Traffic and logs then Suricata then RAG triage then Analyst queue</desc><defs><marker id="nids-ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" class="dg-head"/></marker></defs><rect x="10.0" y="14" width="197.5" height="84" rx="8" class="dg-box planned"/><text x="108.8" y="46" text-anchor="middle" class="dg-title">Traffic and logs</text><text x="108.8" y="66" text-anchor="middle" class="dg-sub">Network and host data</text><path d="M210.5 56 L234.5 56" class="dg-arrow" marker-end="url(#nids-ah)"/><rect x="237.5" y="14" width="197.5" height="84" rx="8" class="dg-box planned"/><text x="336.2" y="46" text-anchor="middle" class="dg-title">Suricata</text><text x="336.2" y="66" text-anchor="middle" class="dg-sub">MITRE-organised rulesets</text><path d="M438.0 56 L462.0 56" class="dg-arrow" marker-end="url(#nids-ah)"/><rect x="465.0" y="14" width="197.5" height="84" rx="8" class="dg-box planned"/><text x="563.8" y="46" text-anchor="middle" class="dg-title">RAG triage</text><text x="563.8" y="66" text-anchor="middle" class="dg-sub">AI assistant on n8n, with</text><text x="563.8" y="80" text-anchor="middle" class="dg-sub">guardrails</text><path d="M665.5 56 L689.5 56" class="dg-arrow" marker-end="url(#nids-ah)"/><rect x="692.5" y="14" width="197.5" height="84" rx="8" class="dg-box planned"/><text x="791.2" y="46" text-anchor="middle" class="dg-title">Analyst queue</text><text x="791.2" y="66" text-anchor="middle" class="dg-sub">Report and escalate to L2/L3</text></svg><svg class="dg-v" viewBox="0 0 360 374" role="img" focusable="false"><title>Planned architecture</title><desc>Flow: Traffic and logs then Suricata then RAG triage then Analyst queue</desc><defs><marker id="nids-av" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" class="dg-head"/></marker></defs><rect x="8" y="8" width="344" height="70" rx="8" class="dg-box planned"/><text x="180" y="34" text-anchor="middle" class="dg-title">Traffic and logs</text><text x="180" y="54" text-anchor="middle" class="dg-sub">Network and host data</text><path d="M180 81 L180 101" class="dg-arrow" marker-end="url(#nids-av)"/><rect x="8" y="104" width="344" height="70" rx="8" class="dg-box planned"/><text x="180" y="130" text-anchor="middle" class="dg-title">Suricata</text><text x="180" y="150" text-anchor="middle" class="dg-sub">MITRE-organised rulesets</text><path d="M180 177 L180 197" class="dg-arrow" marker-end="url(#nids-av)"/><rect x="8" y="200" width="344" height="70" rx="8" class="dg-box planned"/><text x="180" y="226" text-anchor="middle" class="dg-title">RAG triage</text><text x="180" y="246" text-anchor="middle" class="dg-sub">AI assistant on n8n, with guardrails</text><path d="M180 273 L180 293" class="dg-arrow" marker-end="url(#nids-av)"/><rect x="8" y="296" width="344" height="70" rx="8" class="dg-box planned"/><text x="180" y="322" text-anchor="middle" class="dg-title">Analyst queue</text><text x="180" y="342" text-anchor="middle" class="dg-sub">Report and escalate to L2/L3</text></svg></div><figcaption class="dg-caption">Dashed outlines mark components that are in progress, not finished.</figcaption></figure>
+</section>
+<section class="case-section" aria-labelledby="s03"><h2 id="s03"><span class="num">03</span>Detection</h2>
+<p>A hybrid, AI-based network intrusion detection system on Suricata, with additional signature rulesets organised by MITRE tactics and techniques. The rulesets and the AI component are both in progress.</p>
+</section>
+<section class="case-section" aria-labelledby="s04"><h2 id="s04"><span class="num">04</span>Status</h2>
+<div class="status-cols"><div class="status-col done"><h3>Done</h3><ul><li>SOAR baseline on Wazuh, Shuffle and DFIR-IRIS (see the <a href="soar-ir-automation.html">SOAR pipeline</a>)</li></ul></div><div class="status-col doing"><h3>In progress</h3><ul><li>Migration from Shuffle to n8n</li><li>RAG assistant for the L1 loop</li><li>Hybrid AI-based NIDS with MITRE-organised signature rulesets</li></ul></div><div class="status-col next"><h3>Next</h3><ul><li>Automate investigation, CVE mapping, reporting and escalation end to end</li><li>Public repository with a README</li></ul></div></div>
+</section>
+      <nav class="case-nav" aria-label="Project navigation"><a class="prev" href="soar-ir-automation.html"><span class="dir">← Previous project</span><span class="ttl">SOAR Incident Response Automation</span></a><a class="next" href="dfir-lab-suite.html"><span class="dir">Next project →</span><span class="ttl">DFIR CTF Training Platform</span></a></nav>
+      <p>Questions about this project? <button type="button" class="btn btn-secondary copy-email" data-email="abhiramtg506@gmail.com" aria-label="abhiramtg506@gmail.com, copy to clipboard">abhiramtg506@gmail.com</button></p>
+    </article>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-social">
+        <a href="mailto:abhiramtg506@gmail.com" class="social-link" aria-label="Email">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </a>
+        <a href="https://linkedin.com/in/tgabhiram" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect x="2" y="9" width="4" height="12"></rect>
+            <circle cx="4" cy="16" r="1"></circle>
+          </svg>
+        </a>
+        <a href="https://github.com/ABRM2002" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+          </svg>
+        </a>
+      </div>
+      <p>&copy; 2026 Abhiram TG. No trackers or analytics.</p>
+      <p>SOC &amp; DFIR Analyst · Security Automation · AI-assisted triage</p>
+      <p><a href="https://github.com/ABRM2002/AbhiramTG.github.io" target="_blank" rel="noopener noreferrer">Repository</a> · <a href="../.well-known/security.txt">security.txt</a></p>
+    </div>
+  </footer>
+
+  <div id="cmd-palette" data-lenis-prevent class="cmd-palette" role="dialog" aria-modal="false" aria-label="Command palette" inert>
+    <div class="cmd-inner">
+      <label for="cmd-input" class="visually-hidden">Command search</label>
+      <input id="cmd-input" class="cmd-input" type="search" autocomplete="off" placeholder="Type a command…" aria-autocomplete="list" aria-controls="cmd-results" aria-expanded="false">
+      <div id="cmd-results" class="cmd-results" role="listbox"></div>
+      <div class="cmd-foot"><span>↑↓ navigate</span><span>Enter run</span><span>Esc close</span></div>
+    </div>
+  </div>
+
+  <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script defer src="../assets/vendor/gsap.min.js"></script>
+  <script defer src="../assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="../assets/vendor/lenis.min.js"></script>
+  <script type="module" src="../assets/js/main.js"></script>
+</body>
+</html>
